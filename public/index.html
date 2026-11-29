@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1410">
+<title>Kim Bu Futbolcu? – Ücretsiz Futbolcu Tahmin Oyunu</title>
+<meta name="description" content="Büyük 4 lig ve Süper Lig yıldızlarından gizli futbolcuyu 8 tahminde bul. Kulüp, uyruk, mevki, yaş ve forma numarası ipuçlarıyla ücretsiz Türkçe futbolcu tahmin oyunu.">
+<link rel="canonical" href="https://yusufkoroglu99.github.io/kim-bu-futbolcu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kim Bu Futbolcu?">
+<meta property="og:title" content="Kim Bu Futbolcu? – Ücretsiz Futbolcu Tahmin Oyunu">
+<meta property="og:description" content="Gizli futbolcuyu 8 tahminde bul! Her yanlışta yeni bir ipucu açılır.">
+<meta property="og:url" content="https://yusufkoroglu99.github.io/kim-bu-futbolcu/">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary">
+<meta name="author" content="Yusuf Köroğlu">
+<!-- ADSENSE (1/3) DOĞRULAMA KODU:
+     Yöntem A (önerilen, çerez onayına uyumlu): Aşağıdaki JS bölümünde ADSENSE_CLIENT değişkenine kendi yayıncı kimliğini
+     yaz: const ADSENSE_CLIENT="ca-pub-1234567890123456"; Script yalnızca kullanıcı reklam çerezlerine onay verdiyse yüklenir.
+     Yöntem B (AdSense site doğrulaması için <head> içinde kod görmek isterse): AdSense’in verdiği satırı AŞAĞIYA yapıştır
+     (siteyi onaylatma aşamasında geçici olarak kullan, sonra silip Yöntem A’ya dön):
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1234567890123456" crossorigin="anonymous"></script> -->
+<style>
+:root{--bg:#0c1410;--panel:#142019;--panel2:#1b2c22;--line:#27402f;--tx:#e9f3ec;--mu:#8fa798;--gr:#1f9d55;--grt:#fff;--am:#d99a1c;--amt:#1a1200;--gy:#3a4640;--gyt:#c4d0c8;--ac:#7CFFB0;--ac2:#0c1410;--bad:#e5534b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef4ef;--panel:#fff;--panel2:#e3ede6;--line:#c6d6cb;--tx:#10201a;--mu:#53695d;--gy:#cfd8d2;--gyt:#34443b;--ac:#0e7a43;--ac2:#fff;color-scheme:light}}
+:root[data-theme="light"]{--bg:#eef4ef;--panel:#fff;--panel2:#e3ede6;--line:#c6d6cb;--tx:#10201a;--mu:#53695d;--gy:#cfd8d2;--gyt:#34443b;--ac:#0e7a43;--ac2:#fff;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Barlow Condensed","Arial Narrow",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;min-height:100vh;background-image:repeating-linear-gradient(90deg,transparent 0 79px,rgba(127,255,176,.035) 79px 80px)}
+.wrap{max-width:860px;margin:0 auto;padding:18px 14px 40px}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+h1{font-size:clamp(28px,6vw,40px);margin:0;letter-spacing:.5px;font-weight:800;line-height:1}
+h1 small{display:block;font-size:15px;font-weight:500;color:var(--mu);letter-spacing:0;margin-top:4px}
+.btn{font:inherit;font-weight:700;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;background:var(--ac);color:var(--ac2);font-size:16px}
+.btn.alt{background:var(--panel2);color:var(--tx);border:1px solid var(--line)}
+.btn:focus-visible,input:focus-visible,.opt:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:12px}
+.dots{display:flex;gap:6px}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--panel2);border:1px solid var(--line)}
+.dot.used{background:var(--bad);border-color:var(--bad)}
+.dot.win{background:var(--gr);border-color:var(--gr)}
+.stat{margin-left:auto;color:var(--mu);font-size:15px}
+.search{position:relative;margin-bottom:14px}
+.search input{width:100%;font:inherit;font-size:18px;padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--tx)}
+.search input:focus{border-color:var(--ac)}
+.list{position:absolute;left:0;right:0;top:calc(100% + 4px);background:var(--panel);border:1px solid var(--line);border-radius:12px;z-index:20;max-height:320px;overflow:auto;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.opt{display:flex;justify-content:space-between;gap:8px;padding:10px 14px;cursor:pointer;border-bottom:1px solid var(--line)}
+.opt:last-child{border:0}
+.opt.on,.opt:hover{background:var(--panel2)}
+.opt span{color:var(--mu);font-size:15px}
+.scroll{overflow-x:auto;margin-bottom:16px}
+.grid{min-width:560px;display:grid;grid-template-columns:1.5fr 1.3fr 1fr .8fr .7fr .7fr;gap:5px}
+.hd{color:var(--mu);font-size:14px;padding:0 4px 2px;font-weight:600}
+.c{border-radius:8px;padding:9px 6px;text-align:center;font-weight:700;display:flex;flex-direction:column;justify-content:center;min-height:52px;line-height:1.15;animation:pop .35s ease both}
+.c small{font-weight:500;font-size:12px;opacity:.85}
+.c.n{background:var(--panel2);text-align:left;padding-left:10px}
+.g{background:var(--gr);color:var(--grt)}.a{background:var(--am);color:var(--amt)}.x{background:var(--gy);color:var(--gyt)}
+.arr{font-size:20px;margin-left:4px}
+@keyframes pop{from{transform:scale(.9);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.c{animation:none}}
+.empty{grid-column:1/-1;text-align:center;color:var(--mu);padding:18px;border:1px dashed var(--line);border-radius:10px}
+.file{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.file h2{margin:0 0 10px;font-size:20px}
+.file ol{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.file li{background:var(--panel2);border-left:4px solid var(--ac);border-radius:6px;padding:9px 12px;animation:pop .35s ease both}
+.file li b{color:var(--ac);margin-right:6px}
+.file li.lock{border-left-color:var(--line);color:var(--mu);font-style:italic;background:transparent;border:1px dashed var(--line)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.ov.show{display:flex}
+.modal{background:var(--panel);border:2px solid var(--line);border-radius:16px;max-width:440px;width:100%;padding:22px;text-align:center}
+.modal.w{border-color:var(--gr)}.modal.l{border-color:var(--bad)}
+.modal h2{margin:0 0 4px;font-size:30px}
+.modal .pn{font-size:34px;font-weight:800;color:var(--ac);margin:8px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:8px 0 14px}
+.tags span{background:var(--panel2);border-radius:999px;padding:4px 12px;font-size:15px}
+.sum{color:var(--mu);margin:0 0 16px}
+.modal{max-height:92vh;overflow:auto}
+.btn.big{font-size:22px;padding:16px 44px;border-radius:14px}
+.hero{text-align:center;padding:30px 0 6px}
+.hero .ball{font-size:54px;line-height:1}
+.hero h1{font-size:clamp(38px,10vw,64px);margin:8px 0 6px}
+.hero p{max-width:560px;margin:0 auto 20px;color:var(--mu);font-size:19px;line-height:1.4}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:22px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.card b{display:block;font-size:19px;margin-bottom:4px;color:var(--ac)}
+.card span{color:var(--mu);font-size:16px;line-height:1.35}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 22px}
+.chips span{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:15px;color:var(--mu)}
+.chips b{color:var(--tx)}
+.hbtns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.ad-slot{margin:34px auto;width:100%;max-width:100%;min-height:100px;border:1px dashed var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mu);font-size:14px;overflow:hidden;padding:8px;background:transparent}
+.ad-slot.rect{max-width:336px;min-height:250px;margin:26px auto 4px}
+.ad-slot ins{display:block;width:100%}
+.info{margin-top:30px}
+.info h2{font-size:24px;margin:26px 0 8px}
+.info p,.info li{color:var(--mu);line-height:1.5;font-size:17px}
+.info ul{padding-left:20px;margin:6px 0}
+.info details{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0}
+.info summary{cursor:pointer;font-weight:700;color:var(--tx)}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);text-align:center;color:var(--mu);font-size:15px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;margin-bottom:10px}
+footer a{color:var(--ac);text-decoration:none;font-weight:600}
+footer a:hover{text-decoration:underline}
+.modal.doc{max-width:640px;text-align:left}
+.modal.doc h2{font-size:28px;margin-bottom:10px}
+.modal.doc h3{margin:16px 0 4px;font-size:19px;color:var(--ac)}
+.modal.doc p,.modal.doc li{color:var(--tx);line-height:1.5;font-size:16px;margin:4px 0}
+.modal.doc a{color:var(--ac)}
+.modal.doc .x{float:right}
+.cb{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--panel);border-top:2px solid var(--ac);padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 30px rgba(0,0,0,.35)}
+.cb[hidden]{display:none}
+.cb p{margin:0 auto 10px;max-width:860px;font-size:15px;line-height:1.4}
+.cb .btns{max-width:860px;margin:0 auto}
+.tg{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tg input{width:22px;height:22px;margin-top:2px;accent-color:#1f9d55}
+/* ===== Yumuşak cam efekti ===== */
+:root{--gl:rgba(20,32,25,.58);--gl2:rgba(20,32,25,.86);--gb:rgba(255,255,255,.12);--sh:0 8px 32px rgba(0,0,0,.35)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--gl:rgba(255,255,255,.62);--gl2:rgba(255,255,255,.9);--gb:rgba(16,32,26,.12);--sh:0 8px 28px rgba(16,40,28,.12)}}
+:root[data-theme="light"]{--gl:rgba(255,255,255,.62);--gl2:rgba(255,255,255,.9);--gb:rgba(16,32,26,.12);--sh:0 8px 28px rgba(16,40,28,.12)}
+body{background-image:radial-gradient(ellipse at 15% 0%,rgba(31,157,85,.22),transparent 55%),radial-gradient(ellipse at 90% 30%,rgba(217,154,28,.10),transparent 50%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(127,255,176,.035) 79px 80px);background-attachment:fixed}
+.bar,.card,.file,.info details,.ad-slot,.chips span,.search input{background:var(--gl);border:1px solid var(--gb);box-shadow:var(--sh);-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%)}
+.card,.file,.bar{border-radius:16px}
+.list{background:var(--gl2);border:1px solid var(--gb);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+.modal,.cb{background:var(--gl2);border:1px solid var(--gb);box-shadow:0 20px 60px rgba(0,0,0,.45);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%)}
+.modal{border-radius:20px}
+.modal.w{border-color:var(--gr)}.modal.l{border-color:var(--bad)}
+.ov{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.c.n{background:var(--gl);border:1px solid var(--gb);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.file li{background:var(--gl2);animation:none}
+.card{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px)}
+.btn{transition:transform .15s ease,filter .15s ease}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn:active{transform:scale(.97)}
+/* ===== Mikro animasyonlar ===== */
+@keyframes shake{0%,100%{transform:translateX(0)}15%{transform:translateX(-7px)}30%{transform:translateX(6px)}45%{transform:translateX(-5px)}60%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+@keyframes flashBad{0%{box-shadow:0 0 0 0 rgba(229,83,75,.8)}100%{box-shadow:0 0 0 14px rgba(229,83,75,0)}}
+@keyframes glowWin{0%{transform:scale(.94);box-shadow:0 0 0 0 rgba(124,255,176,.8)}50%{transform:scale(1.05)}100%{transform:scale(1);box-shadow:0 0 0 18px rgba(124,255,176,0)}}
+@keyframes slideIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes modalIn{from{opacity:0;transform:translateY(12px) scale(.96)}to{opacity:1;transform:none}}
+.scroll.shake{animation:shake .5s ease}
+.c.n.bad{border-color:var(--bad);color:var(--bad);animation:pop .35s ease both,flashBad .8s ease-out}
+.c.n.win{border-color:var(--gr);color:var(--ac);animation:glowWin .9s ease-out}
+.file li.new{animation:slideIn .5s cubic-bezier(.2,.8,.2,1) both}
+.ov.show .modal{animation:modalIn .3s ease both}
+.ov.show .modal.w{animation:modalIn .3s ease both,glowWin 1s ease-out .15s}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== Mobil / dokunmatik iyileştirmeler ===== */
+html,body{overflow-x:clip}
+body{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+@supports (height:100dvh){body{min-height:100dvh}}
+.btn,.opt,summary,footer a,.tg{touch-action:manipulation}
+.btn{min-height:44px}
+input,select,textarea{font-size:16px}
+.sbox{display:flex;gap:8px}
+.sbox input{flex:1;min-width:0}
+.sbox .btn{flex:none}
+.c::before{content:none}
+.row{display:contents}
+.file li,.card span,.modal p,.info p{overflow-wrap:anywhere}
+@media (hover:none){.card:hover,.btn:hover{transform:none;filter:none}}
+@media (max-width:640px){
+  .wrap{padding:14px 12px 24px}
+  /* Tahmin geçmişi: tablo yerine kart düzeni, yatay kaydırma yok */
+  .scroll{overflow:visible}
+  .grid{display:block;min-width:0}
+  .hd{display:none}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--gl);border:1px solid var(--gb);border-radius:14px;padding:8px;margin-bottom:10px;box-shadow:var(--sh)}
+  .row .c{min-height:52px;font-size:17px;align-items:center;text-align:center}
+  .row .c::before{content:attr(data-l);display:block;font-size:11px;font-weight:600;opacity:.8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
+  .row .c.n{grid-column:1/-1;align-items:flex-start;text-align:left;font-size:20px;min-height:48px}
+  .row .c.n::before{content:none}
+  .row .c:nth-child(2){grid-column:1/-1}
+  .empty{padding:16px}
+  /* Başparmak bölgesi: arama ve Tahmin Et butonu ekranın altında sabit */
+  #game{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+  .search{position:fixed;left:0;right:0;bottom:0;z-index:30;margin:0;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--gl2);border-top:1px solid var(--gb);box-shadow:0 -8px 24px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .search input{min-height:52px;padding:10px 14px;background:var(--panel);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .sbox .btn{min-height:52px;padding:0 16px}
+  .list{top:auto;bottom:calc(100% + 6px);left:8px;right:8px;max-height:min(46dvh,340px);-webkit-overflow-scrolling:touch}
+  .opt{min-height:52px;align-items:center;padding:10px 14px;font-size:18px}
+  .opt span{font-size:14px;text-align:right}
+  header{flex-direction:column;align-items:stretch}
+  header .btns .btn{flex:1;min-height:48px}
+  .bar{padding:10px 12px}
+  .stat{width:100%;margin:0}
+  .btn.big{width:100%;max-width:420px;min-height:56px}
+  .cards{grid-template-columns:1fr 1fr;gap:8px}
+  .info summary{min-height:44px;display:flex;align-items:center}
+  footer nav{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  footer a{display:flex;align-items:center;justify-content:center;min-height:48px;background:var(--gl);border:1px solid var(--gb);border-radius:10px;padding:0 8px}
+  /* Modallar: başparmakla ulaşılan alt panel (bottom sheet) */
+  .ov{align-items:flex-end;padding:0}
+  .modal{max-width:100%;max-height:92dvh;border-radius:20px 20px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+  .modal .btn{min-height:52px}
+  #again{width:100%}
+  .modal .btns{flex-direction:column}
+  .modal .btns .btn{width:100%}
+  .modal.doc .x{position:sticky;top:0;min-height:44px;z-index:2}
+  .tg{padding:14px 0;gap:14px}
+  .tg input{width:28px;height:28px;flex:none}
+  /* Çerez bandı */
+  .cb{max-height:72dvh;overflow:auto}
+  .cb .btns{flex-direction:column}
+  .cb .btn{width:100%;min-height:48px}
+  /* Buzlu cam: mobilde daha hafif blur (performans) */
+  .bar,.card,.file,.info details,.ad-slot,.chips span{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .modal,.cb{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+  .ov{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+  .c.n{-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (max-width:360px){.cards{grid-template-columns:1fr}.sbox .btn{padding:0 12px}}
+/* ===== 3D katman, geçişler, tipografi ===== */
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;transition:opacity .6s ease}
+body[data-mode="home"] #gl{opacity:.95}
+body[data-mode="game"] #gl{opacity:.4}
+.wrap{position:relative;z-index:1}
+body.gl-on .hero .ball{display:none}
+.hero{position:relative}
+.hero .pl{position:absolute;left:0;right:0;top:50%;margin:-130px auto 0;width:min(100%,560px);opacity:.13;z-index:-1;fill:none;stroke:var(--tx);stroke-width:2}
+.hero h1{text-transform:uppercase;letter-spacing:1px;color:var(--tx);text-shadow:0 1px 0 #cfe9d8,0 2px 0 #9fc8b0,0 3px 0 #6f9a80,0 4px 0 #4b7a5f,0 12px 22px rgba(0,0,0,.45)}
+h1{font-family:"Barlow Condensed","Oswald","Arial Narrow",system-ui,sans-serif}
+@keyframes viewIn{from{opacity:0;transform:translateY(20px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes viewOut{to{opacity:0;transform:translateY(-14px) scale(.985)}}
+@keyframes flipIn{from{opacity:0;transform:perspective(700px) rotateX(-80deg) translateY(10px)}to{opacity:1;transform:perspective(700px) rotateX(0)}}
+@keyframes dotPop{0%{transform:scale(.3)}60%{transform:scale(1.5)}100%{transform:scale(1)}}
+.view-in>*:not(.search){animation:viewIn .55s cubic-bezier(.2,.8,.2,1) both}
+.view-in>*:nth-child(2){animation-delay:.06s}.view-in>*:nth-child(3){animation-delay:.12s}.view-in>*:nth-child(4){animation-delay:.18s}.view-in>*:nth-child(5){animation-delay:.24s}
+.view-out>*:not(.search){animation:viewOut .23s ease-in both}
+.cards .card{animation:viewIn .6s cubic-bezier(.2,.8,.2,1) backwards}
+.cards .card:nth-child(2){animation-delay:.07s}.cards .card:nth-child(3){animation-delay:.14s}.cards .card:nth-child(4){animation-delay:.21s}
+.row.fresh .c:not(.n){animation:flipIn .55s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 0}
+.row.fresh .c:nth-child(2){animation-delay:.06s}.row.fresh .c:nth-child(3){animation-delay:.12s}.row.fresh .c:nth-child(4){animation-delay:.18s}.row.fresh .c:nth-child(5){animation-delay:.24s}.row.fresh .c:nth-child(6){animation-delay:.3s}
+.dot.fresh{animation:dotPop .45s ease}
+.btn.big{box-shadow:0 10px 30px rgba(31,157,85,.35);transition:transform .15s ease,box-shadow .2s ease}
+.btn.big:hover{box-shadow:0 14px 38px rgba(31,157,85,.5)}
+@media (max-width:640px){body[data-mode="home"] #gl{opacity:.55}.hero h1{text-shadow:0 1px 0 #9fc8b0,0 2px 0 #4b7a5f,0 8px 16px rgba(0,0,0,.45)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.view-in>*,.cards .card,.row.fresh .c{opacity:1!important;transform:none!important}}
+/* ===== Arkadaşınla Oyna ===== */
+.mpbar{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin-bottom:12px}
+.mpbar[hidden]{display:none}
+body.mp-on #skip,body.mp-on .bar{display:none}
+.pc{background:var(--gl);border:1px solid var(--gb);border-radius:16px;padding:10px 12px;text-align:center;box-shadow:var(--sh);transition:border-color .25s,box-shadow .25s,transform .25s;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.pc span{display:block;font-weight:700;overflow-wrap:anywhere}
+.pc b{display:block;font-size:40px;line-height:1.05;color:var(--ac)}
+.pc small{color:var(--mu);font-size:13px}
+.pc.turn{border-color:var(--ac);box-shadow:0 0 0 3px rgba(124,255,176,.25),var(--sh);transform:translateY(-2px)}
+.pc.off{opacity:.55}
+.mid{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:92px;gap:6px}
+.tmr{font-size:38px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.tbar{width:100%;height:8px;border-radius:99px;background:var(--panel2);overflow:hidden}
+.tbar i{display:block;height:100%;width:100%;background:var(--ac);transition:width .12s linear}
+.tbar.low i{background:var(--bad)}
+.tbar.low~small,.mid .tmr{transition:color .2s}
+.mid small{color:var(--mu);font-size:12px}
+.mpmsg{grid-column:1/-1;text-align:center;min-height:1.4em;color:var(--tx);font-weight:600}
+.code{font-size:clamp(38px,12vw,56px);font-weight:800;letter-spacing:8px;text-align:center;color:var(--ac);margin:4px 0 14px;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.mpbar{grid-template-columns:1fr 1fr}.mid{grid-column:1/-1;order:3}.pc b{font-size:34px}.mpmsg{order:4}}
+</style>
+</head>
+<body data-mode="home">
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="wrap">
+<section id="home" aria-label="Karşılama ekranı">
+<div class="hero"><svg class="pl" viewBox="0 0 400 240" aria-hidden="true"><rect x="4" y="4" width="392" height="232"/><line x1="200" y1="4" x2="200" y2="236"/><circle cx="200" cy="120" r="38"/><rect x="4" y="68" width="62" height="104"/><rect x="334" y="68" width="62" height="104"/></svg><div class="ball" aria-hidden="true">⚽</div>
+<h1>Kim Bu Futbolcu?</h1>
+<p>Hoş geldin! Gizli futbolcuyu 8 tahminde bul. Her yanlış tahminde renk ve oklarla yaklaşırsın, üstüne Oyuncu Dosyası’nda yeni bir ipucu açılır.</p>
+<div class="hbtns"><button class="btn big" id="play" type="button">Oyna</button></div></div>
+<div class="cards">
+<div class="card"><b>1. Tahmin et</b><span>Arama kutusuna bir futbolcu yaz, listeden seç.</span></div>
+<div class="card"><b>2. Renkleri oku</b><span>Yeşil tam eşleşme, sarı aynı lig, gri farklı demektir.</span></div>
+<div class="card"><b>3. Oklara bak</b><span>Yaş ve forma numarasında ↑ gizli oyuncunun daha büyük, ↓ daha küçük olduğunu gösterir.</span></div>
+<div class="card"><b>4. İpucu aç</b><span>Her yanlışta Oyuncu Dosyası’na yeni bir bilgi eklenir.</span></div>
+</div>
+<div class="chips" aria-label="Oturum istatistikleri"><span>Oynanan <b id="hP">0</b></span><span>Kazanılan <b id="hW">0</b></span><span>Seri <b id="hS">0</b></span><span>Havuz <b id="hN">0</b> oyuncu</span></div>
+<!-- ===== REKLAM ALANI 1: GİRİŞ EKRANI ALTI (yatay) ===== ADSENSE (2/3): Yatay/duyarlı reklam birimi.
+     AdSense’te "Görüntülü reklam > Duyarlı" birimi oluşturun, birim numarasını (slot ID) aşağıdaki data-ad-unit değerine yazın.
+     ADSENSE_CLIENT dolu ve kullanıcı onay verdiyse reklam otomatik yüklenir, bu yer tutucu kaybolur.
+     Elle kod yapıştırmak isterseniz bu div’in içindeki yer tutucuyu silip AdSense’in verdiği <ins class="adsbygoogle"> kodunu koyun. -->
+<div class="ad-slot" data-ad-unit="" aria-label="Reklam alanı"><div class="ad-ph">Reklam alanı (yatay, duyarlı)</div></div>
+</section>
+<div id="game" hidden>
+<header>
+<h1>Kim Bu Futbolcu?<small>Büyük 4 lig ve yıldızlar · 8 tahmin hakkın var</small></h1>
+<div class="btns"><button class="btn alt" id="homeBtn" type="button">Ana Sayfa</button><button class="btn alt" id="skip" type="button">Yeni oyuncu</button></div>
+</header>
+<div class="mpbar" id="mpbar" hidden>
+<div class="pc" id="pc0"></div>
+<div class="mid"><div class="tmr" id="tmr" aria-label="Kalan süre">30</div><div class="tbar" id="tbar"><i id="tfill"></i></div><small id="mproom"></small></div>
+<div class="pc" id="pc1"></div>
+<div class="mpmsg" id="mpmsg" role="status" aria-live="polite"></div>
+</div>
+<div class="bar"><div class="dots" id="dots" aria-label="Kalan haklar"></div><div id="left" aria-live="polite"></div><div class="stat" id="stat"></div></div>
+<div class="search" id="sbar">
+<div class="sbox"><input id="q" type="text" inputmode="search" enterkeyhint="send" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Futbolcu veya kulüp adı yaz…" aria-label="Futbolcu ara"><button class="btn" id="go" type="button">Tahmin Et</button></div>
+<div class="list" id="list" role="listbox" hidden></div>
+</div>
+<div class="scroll"><div class="grid" id="grid"></div></div>
+<section class="file"><h2>Oyuncu dosyası</h2><ol id="hints"></ol></section>
+<!-- ===== REKLAM ALANI 2: OYUN EKRANI ALTI, footer üstü (yatay) ===== ADSENSE (2/3): footer’ın hemen üstünde yatay/duyarlı alan; yukarıdaki giriş reklamıyla aynı yöntemle doldurulur. -->
+<div class="ad-slot" data-ad-unit="" aria-label="Reklam alanı"><div class="ad-ph">Reklam alanı (yatay, duyarlı)</div></div>
+</div>
+<section class="info" aria-label="Oyun rehberi">
+<h2>Oyun kuralları</h2>
+<ul><li>Her turda havuzdan rastgele ve daha önce sorulmamış bir futbolcu seçilir; havuz bitene kadar aynı oyuncu tekrar gelmez.</li>
+<li>Toplam 8 tahmin hakkın var. Gizli oyuncuyu bulursan tur kazanılır, hakların biterse kaybedilir.</li>
+<li>Kulüp: aynı kulüp yeşil, aynı ligdeki başka kulüp sarı, farklı lig gridir. Uyruk ve mevki aynıysa yeşil, değilse gridir.</li>
+<li>Yaş ve forma numarası eşitse yeşildir; değilse ok, gizli oyuncunun değerinin büyük (↑) ya da küçük (↓) olduğunu söyler.</li></ul>
+<h2>Puan ve ipucu mantığı</h2>
+<p>Oyunda ayrı bir puan tablosu yok; başarıyı oturum istatistiklerinden izlersin: oynanan tur, kazanılan tur ve üst üste kazanma serisi. Her yanlış tahmin Oyuncu Dosyası’nda yeni bir ipucu açar (en fazla 7). Ne kadar az tahminde bilirsen o kadar az ipucuna ihtiyaç duymuş olursun. İpuçları önce oyuncunun kariyerinden bir ayrıntı verir, sonra isim uzunluğu, soyadı harfi, doğum yılı aralığı, lig ve baş harfler gibi daha doğrudan bilgilere geçer.</p>
+<h2>Sıkça sorulan sorular</h2>
+<details><summary>Oyun ücretsiz mi, üyelik gerekiyor mu?</summary><p>Tamamen ücretsizdir ve üyelik istemez. Site reklamlarla desteklenebilir.</p></details>
+<details><summary>Hangi oyuncular havuzda?</summary><p>Premier Lig, La Liga, Serie A, Ligue 1, Bundesliga ve Süper Lig’in yanı sıra Suudi Pro Lig ve MLS’ten Lionel Messi, Cristiano Ronaldo gibi dünya yıldızlarını da içeren yüzlerce futbolcu yer alır.</p></details>
+<details><summary>Kulüp, yaş veya forma numarası yanlış görünüyor, ne yapmalıyım?</summary><p>Transferler hızlı değiştiği için bazı bilgiler güncelliğini yitirmiş olabilir. İletişim sayfasındaki e-posta adresinden bildirirsen düzeltiriz.</p></details>
+<details><summary>İstatistiklerim kaydediliyor mu?</summary><p>İstatistikler yalnızca açık sekmede, oturum süresince tutulur. Sayfayı yenilediğinde sıfırlanır. Tarayıcında yalnızca çerez tercihin saklanır.</p></details>
+<details><summary>Tahmin listesinde istediğim oyuncuyu bulamıyorum.</summary><p>Aramayı oyuncunun soyadıyla veya kulübüyle dene; aksanlı harfler fark etmez. Oyuncu havuzda yoksa İletişim sayfasından önerebilirsin.</p></details>
+</section>
+<footer>
+<nav aria-label="Alt menü"><a href="#" data-doc="gizlilik">Gizlilik Politikası</a><a href="#" data-doc="cerez">Çerez Politikası</a><a href="#" data-doc="kosullar">Kullanım Koşulları</a><a href="#" data-doc="hakkinda">Hakkında</a><a href="#" data-doc="iletisim">İletişim</a><a href="#" data-doc="cerezayar">Çerez Ayarları</a></nav>
+<div>© 2026 Kim Bu Futbolcu? · Yusuf Köroğlu tarafından yönetilen kişisel bir projedir. Resmî olarak hiçbir futbol kulübü, lig veya oyuncuyla bağlantılı değildir.</div>
+</footer>
+</div>
+<div class="ov" id="md"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="mdT"><h2 id="mdT">Nasıl oynamak istersin?</h2>
+<div class="btns"><button class="btn big" id="mSolo" type="button">Tek Kişi</button><button class="btn big alt" id="mFriend" type="button">Arkadaşınla Oyna</button></div>
+<p style="color:var(--mu)">Arkadaşınla Oyna: aynı gizli futbolcuyu sırayla tahmin edersiniz. Her tahmin için 30 saniyen var, ilk 3 puana ulaşan kazanır.</p>
+<button class="btn alt" id="mX" type="button">Vazgeç</button></div></div>
+<div class="ov" id="lb"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="lbT"><button class="btn alt x" id="lbX" type="button">Kapat</button><h2 id="lbT">Arkadaşınla Oyna</h2>
+<div id="lbForm"><label for="mpNick"><b>Takma adın</b></label><input id="mpNick" type="text" maxlength="16" autocomplete="off" placeholder="Örn. Yusuf" style="width:100%;margin:6px 0 14px;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--tx)">
+<button class="btn" id="mpCreate" type="button" style="width:100%">Oda Oluştur</button>
+<p style="text-align:center;color:var(--mu)">veya oda koduyla katıl</p>
+<div class="sbox"><input id="mpCode" type="text" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="ODA KODU" aria-label="Oda kodu" style="text-transform:uppercase;letter-spacing:4px;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--tx)"><button class="btn alt" id="mpJoin" type="button">Katıl</button></div></div>
+<div id="lbWait" hidden><p>Oda kodun</p><div class="code" id="mpCodeShow"></div>
+<div class="btns"><button class="btn" id="mpCopyCode" type="button">Kodu Kopyala</button><button class="btn alt" id="mpCopyLink" type="button">Davet Bağlantısını Kopyala</button></div>
+<p style="color:var(--mu)">Arkadaşın kodu girdiğinde maç otomatik başlar. Rakip bekleniyor…</p><button class="btn alt" id="mpCancel" type="button">Odadan Çık</button></div>
+<p id="mpErr" role="alert" style="color:var(--bad);min-height:1.2em"></p></div></div>
+<div class="ov" id="me"><div class="modal" id="meBox" role="dialog" aria-modal="true" aria-labelledby="meT"><h2 id="meT"></h2><div class="pn" id="meN"></div><p class="sum" id="meS"></p>
+<div class="btns"><button class="btn" id="meAgain" type="button">Tekrar Oyna</button><button class="btn alt" id="meNew" type="button">Yeni Oda</button></div></div></div>
+<div class="cb" id="cb" role="region" aria-label="Çerez bilgilendirmesi" hidden>
+<p>Bu site, oyunun çalışması için zorunlu çerezleri ve onay vermen halinde Google AdSense gibi üçüncü taraf reklam çerezlerini kullanır. Ayrıntılar için <a href="#" data-doc="cerez" style="color:var(--ac)">Çerez Politikası</a> ve <a href="#" data-doc="gizlilik" style="color:var(--ac)">Gizlilik Politikası</a> sayfalarına bakabilirsin.</p>
+<div class="btns"><button class="btn" id="cAll" type="button">Tümünü Kabul Et</button><button class="btn alt" id="cNec" type="button">Yalnızca Zorunlu Çerezler</button><button class="btn alt" id="cPref" type="button">Tercihleri Yönet</button></div></div>
+<div class="ov" id="lg"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="lgT"><button class="btn alt x" id="lgX" type="button">Kapat</button><h2 id="lgT"></h2><div id="lgB"></div></div></div>
+<div class="ov" id="pm"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="pmT"><h2 id="pmT">Çerez tercihleri</h2>
+<div class="tg"><label for="pNec"><b>Zorunlu</b><br>Çerez tercihinin hatırlanması ve sitenin temel işleyişi için gerekir. Kapatılamaz.</label><input type="checkbox" id="pNec" checked disabled></div>
+<div class="tg"><label for="pAds"><b>Reklam</b><br>Google AdSense ve ortakları tarafından reklam gösterimi, kişiselleştirme ve ölçüm için kullanılır. Onay verirsen Google Tag Manager de çalışır.</label><input type="checkbox" id="pAds"></div>
+<div class="tg"><label for="pAn"><b>Analitik</b><br>Google Tag Manager üzerinden çalışan Google Analytics 4 gibi ölçüm etiketleriyle sitenin kullanımını ölçmeye yarar. Onay vermezsen ölçüm yapılmaz.</label><input type="checkbox" id="pAn"></div>
+<div class="btns" style="margin-top:16px"><button class="btn" id="pSave" type="button">Tercihlerimi Kaydet</button><button class="btn alt" id="pAll" type="button">Tümünü Kabul Et</button><button class="btn alt" id="pX" type="button">Vazgeç</button></div></div></div>
+<div class="ov" id="ov"><div class="modal" id="modal" role="dialog" aria-modal="true">
+<h2 id="mt"></h2><div class="pn" id="mn"></div><div class="tags" id="mg"></div><p class="sum" id="ms"></p>
+<button class="btn" id="again" type="button">Yeni rastgele oyuncu</button>
+<!-- ===== REKLAM ALANI 3: EL SONU KARTI ALTI (dikdörtgen) ===== ADSENSE (3/3): Dikdörtgen/duyarlı alan (ör. 300x250 veya 336x280). Slot ID’yi data-ad-unit’e yazın. -->
+<div class="ad-slot rect" data-ad-unit="" aria-label="Reklam alanı"><div class="ad-ph">Reklam alanı (dikdörtgen)</div></div></div></div>
+<script>
+const YEAR=2026,MAX=8;
+const LEAGUES={"Premier Lig":["Manchester City","Liverpool","Arsenal","Chelsea","Manchester United","Tottenham","Newcastle","Aston Villa","Nottingham Forest","West Ham","Sunderland","Brighton","Crystal Palace","Everton"],
+"La Liga":["Real Madrid","Barcelona","Atlético Madrid","Real Sociedad","Athletic Club"],
+"Serie A":["Inter","Milan","Juventus","Napoli","Roma","Atalanta"],
+"Ligue 1":["PSG","Marseille","Lyon","Monaco"],"Bundesliga":["Bayern Münih","Borussia Dortmund","Bayer Leverkusen"],"Süper Lig":["Galatasaray","Trabzonspor","Fenerbahçe","Beşiktaş"],"Suudi Pro Lig":["Al Nassr","Al Hilal"],"MLS":["Inter Miami","LAFC"],"Brasileirão":["Santos"],"Serbest":["Kulüpsüz / Serbest"]};
+const leagueOf={};for(const l in LEAGUES)LEAGUES[l].forEach(c=>leagueOf[c]=l);
+// ad|kulüp|uyruk|mevki|doğum yılı|forma|ipucu1|ipucu2
+const RAW=[
+"Erling Haaland|Manchester City|Norveç|FV|2000|9|Babası da bir dönem Premier Lig’de forma giymiş eski bir futbolcu.|Kariyerine Molde’de başladı, sonra Salzburg ve Dortmund’da oynadı.",
+"Mohamed Salah|Liverpool|Mısır|FV|1992|11|Kariyerinde Roma ve Fiorentina formaları da giydi.|Daha önce Chelsea’de kısa bir dönem geçirdi.",
+"Bukayo Saka|Arsenal|İngiltere|FV|2001|7|Yetiştiği kulüpte A takıma çıkan bir altyapı ürünü.|Nijerya kökenli ve sağ kanatta oynar.",
+"Cole Palmer|Chelsea|İngiltere|OS|2002|10|Manchester City altyapısından yetişti.|Penaltı atışlarındaki soğukkanlılığıyla tanınır.",
+"Bruno Fernandes|Manchester United|Portekiz|OS|1994|8|Sporting CP ve Udinese formalarını da giydi.|Kaptan olarak asist ve penaltı istatistikleriyle öne çıkar.",
+"Harry Kane|Bayern Münih|İngiltere|FV|1993|9|Tottenham’ın tüm zamanların en golcü ismi.|Ligi Bayern’de ilk sezonunda rekor golle bitirdi.",
+"Virgil van Dijk|Liverpool|Hollanda|DF|1991|4|Southampton ve Celtic formalarını da giydi.|Milli takımında kaptanlık yapıyor.",
+"Rodri|Manchester City|İspanya|OS|1996|16|2024 Ballon d’Or ödülünü kazandı.|Atlético Madrid’den transfer oldu.",
+"Phil Foden|Manchester City|İngiltere|OS|2000|47|Stockport doğumlu, kulübün altyapısında yetişti.|Forması sıra dışı bir numara taşıyor.",
+"Martin Ødegaard|Arsenal|Norveç|OS|1998|8|Çok genç yaşta Real Madrid’e transfer olmuştu.|Takımının kaptanı ve oyun kurucusu.",
+"Declan Rice|Arsenal|İngiltere|OS|1999|41|West Ham’de kaptanlık yaptı.|Gençken Chelsea altyapısındaydı, İrlanda’yı da temsil etmişti.",
+"Alexander Isak|Liverpool|İsveç|FV|1999|9|Newcastle’dan çok yüksek bir bedelle ayrıldı.|Real Sociedad ve Dortmund’da da oynadı.",
+"Bryan Mbeumo|Manchester United|Kamerun|FV|1999|19|Brentford’dan yüksek bir bedelle geldi.|Fransa doğumlu, Troyes altyapısından çıktı.",
+"Vinícius Júnior|Real Madrid|Brezilya|FV|2000|7|Flamengo altyapısından yetişti.|Sol kanatta dripling ve hızıyla bilinir.",
+"Jude Bellingham|Real Madrid|İngiltere|OS|2003|5|Birmingham City ve Dortmund’da oynadı.|Real Madrid’e geldiği ilk sezonda La Liga’da çok gol attı.",
+"Kylian Mbappé|Real Madrid|Fransa|FV|1998|10|Monaco ve PSG formalarını giydi.|2018 Dünya Kupası şampiyonu.",
+"Lamine Yamal|Barcelona|İspanya|FV|2007|10|Çok genç yaşta A takıma çıkan La Masia ürünü.|Euro 2024’te turnuvanın en iyi genç oyuncusu seçildi.",
+"Robert Lewandowski|Barcelona|Polonya|FV|1988|9|Dortmund ve Bayern’de gol krallığı yaşadı.|Milli takımının tüm zamanlar en golcü ismi.",
+"Pedri|Barcelona|İspanya|OS|2002|8|Las Palmas’tan Barcelona’ya transfer oldu.|Canarias Adaları doğumlu.",
+"Raphinha|Barcelona|Brezilya|FV|1996|11|Leeds United ve Rennes’te de forma giydi.|Sporting ve Vitória Guimarães’te de oynadı.",
+"Marc-André ter Stegen|Barcelona|Almanya|KL|1992|1|Mönchengladbach’tan Barcelona’ya geldi.|Oyun kurulumundaki ayak becerisiyle tanınır.",
+"Federico Valverde|Real Madrid|Uruguay|OS|1998|8|Bir sezon Deportivo Alavés’te kiralık oynadı.|Peñarol altyapısından yetişti.",
+"Thibaut Courtois|Real Madrid|Belçika|KL|1992|1|Chelsea ve Atlético Madrid’de de kaleyi korudu.|Kariyerine Genk’te başladı.",
+"Julián Álvarez|Atlético Madrid|Arjantin|FV|2000|19|Manchester City’den ayrılarak geldi.|River Plate altyapısından yetişti.",
+"Jan Oblak|Atlético Madrid|Slovenya|KL|1993|13|Benfica’dan Atlético’ya transfer oldu.|Uzun yıllardır takımının ilk kalecisi.",
+"Koke|Atlético Madrid|İspanya|OS|1992|6|Atlético altyapısından yetişti, kaptanlık yapıyor.|Atlético’nun tüm zamanlar en çok maça çıkan isimlerinden.",
+"Lautaro Martínez|Inter|Arjantin|FV|1997|10|Racing Club’dan Avrupa’ya geldi.|Takımının kaptanı.",
+"Nicolò Barella|Inter|İtalya|OS|1997|23|Cagliari’den Inter’e transfer oldu.|Box-to-box oynayan bir orta saha.",
+"Alessandro Bastoni|Inter|İtalya|DF|1999|95|Atalanta altyapısından yetişti.|Sol ayaklı bir stoper.",
+"Marcus Thuram|Inter|Fransa|FV|1997|9|Babası da Fransa milli takımında oynadı.|Mönchengladbach’tan Inter’e geldi.",
+"Hakan Çalhanoğlu|Inter|Türkiye|OS|1994|20|Milan, Leverkusen ve Hamburg’da oynadı.|Duran top ve uzaktan şutlarıyla bilinir.",
+"Rafael Leão|Milan|Portekiz|FV|1999|10|Lille ve Sporting CP’de de oynadı.|Sol kanattaki hızıyla bilinir.",
+"Christian Pulisic|Milan|ABD|FV|1998|11|Dortmund ve Chelsea formalarını da giydi.|Milli takımının en tanınan ismi.",
+"Mike Maignan|Milan|Fransa|KL|1995|16|Lille’den Milan’a transfer oldu.|Kariyerine PSG altyapısında başladı.",
+"Kenan Yıldız|Juventus|Türkiye|FV|2005|10|Bayern Münih altyapısından ayrıldı.|Juventus’ta 10 numarayı taşıyan genç yıldız.",
+"Dušan Vlahović|Juventus|Sırbistan|FV|2000|9|Fiorentina’dan Juventus’a geçti.|Kariyerine Partizan’da başladı.",
+"Paulo Dybala|Roma|Arjantin|FV|1993|21|Palermo ve Juventus’ta da oynadı.|Instituto altyapısından yetişti.",
+"Scott McTominay|Napoli|İskoçya|OS|1996|8|Manchester United altyapısından yetişti.|Napoli’nin Serie A şampiyonluğunda önemli rol oynadı.",
+"Kevin De Bruyne|Napoli|Belçika|OS|1991|11|Uzun yıllar Premier Lig’de asist rekorları kırdı.|Wolfsburg ve Genk’te de oynadı.",
+"Ademola Lookman|Atalanta|Nijerya|FV|1997|11|Europa League finalinde hat-trick yaptı.|Everton, Leicester ve RB Leipzig’de de oynadı.",
+"Khvicha Kvaratskhelia|PSG|Gürcistan|FV|2001|7|Napoli’de Serie A şampiyonluğu yaşadı.|Rubin Kazan’da da forma giydi.",
+"Ousmane Dembélé|PSG|Fransa|FV|1997|10|Rennes, Dortmund ve Barcelona formalarını giydi.|2025 Ballon d’Or ödülünü kazandı.",
+"Achraf Hakimi|PSG|Fas|DF|1998|2|Real Madrid altyapısından yetişti, Inter’de oynadı.|Sağ bekte hızıyla tanınır.",
+"Vitinha|PSG|Portekiz|OS|2000|17|Porto ve Wolverhampton’da da forma giydi.|Takımın orta saha pasör oyuncusu.",
+"Gianluigi Donnarumma|Manchester City|İtalya|KL|1999|25|Milan ve PSG formalarını giydi.|Euro 2020 turnuvasının en iyi oyuncusu seçildi.",
+"Florian Wirtz|Liverpool|Almanya|OS|2003|7|Bayer Leverkusen’den yüksek bir bedelle geldi.|Leverkusen’in tarihi şampiyonluğunda başrol oynadı.",
+"Jamal Musiala|Bayern Münih|Almanya|OS|2003|42|Gençken Chelsea altyapısında oynadı.|İngiltere doğumlu, Almanya’yı seçti.",
+"Joshua Kimmich|Bayern Münih|Almanya|OS|1995|6|RB Leipzig ve Stuttgart altyapısında da yer aldı.|Hem sağ bek hem defansif orta saha oynayabilir.",
+"Michael Olise|Bayern Münih|Fransa|FV|2001|17|Crystal Palace’tan Bayern’e transfer oldu.|Sol ayağıyla sağ kanatta oynar.",
+"Luis Díaz|Bayern Münih|Kolombiya|FV|1997|14|Porto ve Liverpool’da forma giydi.|Copa América’da gol kralı oldu.",
+"Serge Gnabry|Bayern Münih|Almanya|FV|1995|7|Arsenal altyapısında yetişti.|Werder Bremen’de de forma giydi.",
+"Manuel Neuer|Bayern Münih|Almanya|KL|1986|1|Schalke altyapısından yetişti.|Süpürücü kaleci tarzını popülerleştirdi.",
+"Jeremie Frimpong|Liverpool|Hollanda|DF|2000|30|Celtic ve Leverkusen’de de oynadı.|Manchester City altyapısından yetişti.",
+"Mauro Icardi|Galatasaray|Arjantin|FV|1993|9|Inter ve PSG’de forma giydi.|Sampdoria’da gol krallığı yaşadı.",
+"Victor Osimhen|Galatasaray|Nijerya|FV|1998|45|Napoli’de Serie A gol kralı oldu.|Lille ve Charleroi’de de oynadı.",
+"Barış Alper Yılmaz|Galatasaray|Türkiye|FV|2000|53|Galatasaray altyapısından yetişti.|Kanatta güçlü fiziğiyle öne çıkar.",
+"Arda Güler|Real Madrid|Türkiye|OS|2005|15|Fenerbahçe altyapısından yetişti.|Sol ayağıyla yaratıcı paslar yapar.",
+"Ferdi Kadıoğlu|Brighton|Türkiye|DF|1999|24|Fenerbahçe’den Brighton’a geçti.|Hollanda’da doğdu.",
+"Uğurcan Çakır|Trabzonspor|Türkiye|KL|1996|1|Kariyerinin büyük kısmını bordo-mavi formayla geçirdi.|Trabzonspor altyapısından yetişti.",
+"Dominik Szoboszlai|Liverpool|Macaristan|OS|2000|8|RB Leipzig ve RB Salzburg’da oynadı.|Milli takımının kaptanı.",
+"Alexis Mac Allister|Liverpool|Arjantin|OS|1998|10|Brighton’dan Liverpool’a transfer oldu.|2022 Dünya Kupası şampiyonu.",
+"Ryan Gravenberch|Liverpool|Hollanda|OS|2002|38|Ajax ve Bayern formalarını giydi.|Çok genç yaşta Ajax A takımına çıktı.",
+"Alisson Becker|Liverpool|Brezilya|KL|1992|1|Roma ve Internacional’de de oynadı.|Kardeşi de kaleci.",
+"Trent Alexander-Arnold|Real Madrid|İngiltere|DF|1998|12|Liverpool altyapısından yetişti.|Sağ bekten uzun ve isabetli paslarıyla tanınır.",
+"Gabriel Magalhães|Arsenal|Brezilya|DF|1997|6|Lille’den Arsenal’e geldi.|Duran top gollerinde etkili bir stoper.",
+"William Saliba|Arsenal|Fransa|DF|2001|2|Saint-Étienne altyapısından yetişti.|Marsilya’da kiralık oynadı.",
+"Viktor Gyökeres|Arsenal|İsveç|FV|1998|14|Sporting CP’de çok sayıda gol attı.|Coventry City’de de forma giydi.",
+"Kai Havertz|Arsenal|Almanya|FV|1999|29|Leverkusen ve Chelsea’de de oynadı.|Chelsea’de Şampiyonlar Ligi finalinde golü attı.",
+"Eberechi Eze|Arsenal|İngiltere|OS|1998|10|Crystal Palace’tan Arsenal’e geldi.|QPR altyapısında yer aldı.",
+"Enzo Fernández|Chelsea|Arjantin|OS|2001|8|Benfica’dan Chelsea’ye transfer oldu.|2022 Dünya Kupası’nda turnuvanın en iyi genç oyuncusu seçildi.",
+"Moisés Caicedo|Chelsea|Ekvador|OS|2001|25|Brighton’dan Chelsea’ye çok yüksek bedelle geldi.|Independiente del Valle altyapısından çıktı.",
+"João Pedro|Chelsea|Brezilya|FV|2001|20|Brighton ve Watford’da forma giydi.|Fluminense altyapısından yetişti.",
+"Alejandro Garnacho|Chelsea|Arjantin|FV|2004|49|Manchester United altyapısında yetişti.|Madrid doğumlu bir kanat oyuncusu.",
+"Marcus Rashford|Barcelona|İngiltere|FV|1997|14|Manchester United altyapısından yetişti.|Aston Villa’da da forma giydi.",
+"Matheus Cunha|Manchester United|Brezilya|FV|1999|10|Wolverhampton’dan transfer oldu.|Leipzig ve Atlético Madrid’de de oynadı.",
+"James Maddison|Tottenham|İngiltere|OS|1996|10|Leicester City’den transfer oldu.|Norwich City’de gelişti.",
+"Cristian Romero|Tottenham|Arjantin|DF|1998|17|Atalanta ve Juventus’ta da oynadı.|2022 Dünya Kupası şampiyonu.",
+"Bernardo Silva|Manchester City|Portekiz|OS|1994|20|Monaco ve Benfica’da da oynadı.|Takımın en çok koşan isimlerinden.",
+"Rúben Dias|Manchester City|Portekiz|DF|1997|3|Benfica’dan City’ye geldi.|Birçok sezon Premier Lig’de yılın savunmacısı seçildi.",
+"Joško Gvardiol|Manchester City|Hırvatistan|DF|2002|24|RB Leipzig’den transfer oldu.|Dinamo Zagreb altyapısından yetişti.",
+"Ollie Watkins|Aston Villa|İngiltere|FV|1995|11|Brentford ve Exeter City’de de oynadı.|Euro 2024’te yarı finalde kritik bir gol attı.",
+"Emiliano Martínez|Aston Villa|Arjantin|KL|1992|23|Arsenal’de uzun yıllar yedek kalecilik yaptı.|2022 Dünya Kupası’nda Altın Eldiven aldı.",
+"Morgan Rogers|Aston Villa|İngiltere|OS|2002|27|Bournemouth ve Middlesbrough’da kiralık oynadı.|West Bromwich altyapısından yetişti.",
+"Chris Wood|Nottingham Forest|Yeni Zelanda|FV|1991|11|Leicester, Burnley ve Newcastle’da forma giydi.|Milli takımının tüm zamanlar en golcü ismi.",
+"Bruno Guimarães|Newcastle|Brezilya|OS|1997|39|Lyon’dan Newcastle’a transfer oldu.|Paranaense altyapısından çıktı.",
+"Jarrod Bowen|West Ham|İngiltere|FV|1996|20|Hull City’den West Ham’e geldi.|Avrupa Konferans Ligi’ni kazanan takımın golcüsü.",
+"Granit Xhaka|Sunderland|İsviçre|OS|1992|34|Arsenal, Leverkusen ve Mönchengladbach’ta oynadı.|Kosova kökenli.",
+"Nico Williams|Athletic Club|İspanya|FV|2002|10|Kardeşi de aynı kulüpte forma giyiyor.|Euro 2024’te şampiyon olan İspanya’nın sol kanadı.",
+"Mikel Oyarzabal|Real Sociedad|İspanya|FV|1997|10|Euro 2024 finalinde galibiyet golünü attı.|Real Sociedad’ın kaptanı.",
+"Takefusa Kubo|Real Sociedad|Japonya|FV|2001|14|Barcelona altyapısında yetişti.|Real Madrid ve Villarreal’de de oynadı.",
+"Désiré Doué|PSG|Fransa|FV|2005|14|Rennes altyapısından yetişti.|Şampiyonlar Ligi finalinde gol attı.",
+"Gonçalo Ramos|PSG|Portekiz|FV|2001|9|Benfica’dan PSG’ye transfer oldu.|2022 Dünya Kupası’nda hat-trick yaptı.",
+"Marquinhos|PSG|Brezilya|DF|1994|5|Corinthians ve Roma’da da oynadı.|PSG’nin kaptanı.",
+"Mason Greenwood|Marseille|İngiltere|FV|2001|10|Manchester United altyapısında yetişti.|Getafe’de kiralık oynadı.",
+"Alexandre Lacazette|Lyon|Fransa|FV|1991|10|Arsenal’de de forma giydi.|Kariyerine Lyon altyapısında başladı.",
+"Lionel Messi|Inter Miami|Arjantin|FV|1987|10|8 kez Ballon d’Or kazandı ve 2022 Dünya Kupası’nı kaldırdı.|Barcelona ve PSG formalarını giydi.",
+"Cristiano Ronaldo|Al Nassr|Portekiz|FV|1985|7|5 kez Ballon d’Or kazandı.|Manchester United, Real Madrid ve Juventus’ta oynadı.",
+"Neymar|Santos|Brezilya|FV|1992|10|Barcelona ve PSG’de forma giydi.|Kariyerine Santos’ta başladı ve oraya geri döndü.",
+"Luka Modrić|Milan|Hırvatistan|OS|1985|14|2018 Ballon d’Or ödülünü kazandı.|Real Madrid’de uzun yıllar forma giydi.",
+"Son Heung-min|LAFC|Güney Kore|FV|1992|7|Tottenham’ın efsane oyuncularından biri.|Hamburg ve Leverkusen’de de oynadı.",
+"N’Golo Kanté|Fenerbahçe|Fransa|OS|1991|17|Leicester’ın sürpriz şampiyonluğunda oynadı.|Chelsea ile Şampiyonlar Ligi kazandı.",
+"Sadio Mané|Al Nassr|Senegal|FV|1992|10|Liverpool ve Bayern Münih formalarını giydi.|Southampton’da da oynadı.",
+"Rodrygo|Real Madrid|Brezilya|FV|2001|11|Santos altyapısından yetişti.",
+"Eduardo Camavinga|Real Madrid|Fransa|OS|2002|12|Rennes’ten Real Madrid’e geçti.",
+"Aurélien Tchouaméni|Real Madrid|Fransa|OS|1999|14|Monaco’dan Real Madrid’e geçti.",
+"Dani Carvajal|Real Madrid|İspanya|DF|1992|2|Bir sezon Bayer Leverkusen’de de oynadı.",
+"Éder Militão|Real Madrid|Brezilya|DF|1998|3|Porto’dan Real Madrid’e geçti.",
+"Antonio Rüdiger|Real Madrid|Almanya|DF|1993|22|Chelsea ve Roma’da da oynadı.",
+"Franco Mastantuono|Real Madrid|Arjantin|OS|2007|30|River Plate’ten çok genç yaşta transfer oldu.",
+"Dean Huijsen|Real Madrid|İspanya|DF|2005|24|Bournemouth’tan Real Madrid’e geçti.",
+"Ferran Torres|Barcelona|İspanya|FV|2000|7|Valencia ve Manchester City’de de oynadı.",
+"Frenkie de Jong|Barcelona|Hollanda|OS|1997|21|Ajax’tan Barcelona’ya geçti.",
+"Jules Koundé|Barcelona|Fransa|DF|1998|23|Sevilla’dan Barcelona’ya geçti.",
+"Alejandro Balde|Barcelona|İspanya|DF|2003|3|La Masia’dan yetişen sol bek.",
+"Gavi|Barcelona|İspanya|OS|2004|6|La Masia’dan yetişen genç orta saha.",
+"Joan García|Barcelona|İspanya|KL|2001|13|Espanyol’dan Barcelona’ya geçti.",
+"Pau Cubarsí|Barcelona|İspanya|DF|2007|5|La Masia’dan yetişen genç stoper.",
+"Alexander Sørloth|Atlético Madrid|Norveç|FV|1995|9|Villarreal’den Atlético’ya geçti.",
+"Robin Le Normand|Atlético Madrid|İspanya|DF|1996|24|Real Sociedad’dan Atlético’ya geçti.",
+"Conor Gallagher|Atlético Madrid|İngiltere|OS|2000|4|Chelsea’den Atlético’ya geçti.",
+"Iñaki Williams|Athletic Club|Gana|FV|1994|9|Kardeşi Nico ile aynı takımda oynuyor.",
+"Unai Simón|Athletic Club|İspanya|KL|1997|1|Euro 2024’te şampiyon olan İspanya’nın kalecisi.",
+"Jérémy Doku|Manchester City|Belçika|FV|2002|11|Rennes ve Anderlecht’te de oynadı.",
+"Savinho|Manchester City|Brezilya|FV|2004|26|Girona’da oynadıktan sonra City’ye geçti.",
+"Tijjani Reijnders|Manchester City|Hollanda|OS|1998|4|Milan’dan Manchester City’ye geçti.",
+"Rayan Cherki|Manchester City|Fransa|OS|2003|10|Lyon altyapısından yetişti.",
+"Mohammed Kudus|Tottenham|Gana|FV|2000|20|West Ham ve Ajax formalarını giydi.",
+"Xavi Simons|Tottenham|Hollanda|OS|2003|7|Barcelona altyapısında yetişti, PSG ve Leipzig’de oynadı.",
+"Richarlison|Tottenham|Brezilya|FV|1997|9|Everton ve Watford’da da oynadı.",
+"Micky van de Ven|Tottenham|Hollanda|DF|2001|37|Wolfsburg’dan Tottenham’a geçti.",
+"Anthony Gordon|Newcastle|İngiltere|FV|2001|10|Everton altyapısından yetişti.",
+"Nick Woltemade|Newcastle|Almanya|FV|2002|27|Stuttgart’tan Newcastle’a geçti.",
+"Sandro Tonali|Newcastle|İtalya|OS|2000|8|Milan’dan Newcastle’a geçti.",
+"Harvey Barnes|Newcastle|İngiltere|FV|1997|11|Leicester City’den Newcastle’a geçti.",
+"Youri Tielemans|Aston Villa|Belçika|OS|1997|8|Leicester City ve Monaco’da oynadı.",
+"John McGinn|Aston Villa|İskoçya|OS|1994|7|Takımın kaptanı.",
+"Murillo|Nottingham Forest|Brezilya|DF|2002|5|Corinthians altyapısından yetişti.",
+"Morgan Gibbs-White|Nottingham Forest|İngiltere|OS|2000|10|Wolverhampton’dan Forest’a geçti.",
+"Ismaïla Sarr|Crystal Palace|Senegal|FV|1998|7|Watford ve Marsilya’da da oynadı.",
+"Jean-Philippe Mateta|Crystal Palace|Fransa|FV|1997|14|Mainz’dan Crystal Palace’a geçti.",
+"Adam Wharton|Crystal Palace|İngiltere|OS|2004|20|Blackburn Rovers’tan geçti.",
+"Kaoru Mitoma|Brighton|Japonya|FV|1997|22|Union SG’den Brighton’a geçti.",
+"Reece James|Chelsea|İngiltere|DF|2000|24|Chelsea altyapısından yetişti ve takım kaptanlığı yapıyor.",
+"Levi Colwill|Chelsea|İngiltere|DF|2003|6|Brighton’da kiralık oynadı.",
+"Pedro Neto|Chelsea|Portekiz|FV|2000|7|Wolverhampton ve Lille formalarını giydi.",
+"Estêvão|Chelsea|Brezilya|FV|2007|41|Palmeiras’tan Chelsea’ye geçti.",
+"Kobbie Mainoo|Manchester United|İngiltere|OS|2005|37|Manchester United altyapısından yetişti.",
+"Benjamin Šeško|Manchester United|Slovenya|FV|2003|30|RB Leipzig’den Manchester United’a geçti.",
+"Lisandro Martínez|Manchester United|Arjantin|DF|1998|6|Ajax’tan Manchester United’a geçti.",
+"Cody Gakpo|Liverpool|Hollanda|FV|1999|18|PSV Eindhoven’dan Liverpool’a geçti.",
+"Hugo Ekitike|Liverpool|Fransa|FV|2002|22|Eintracht Frankfurt’tan Liverpool’a geçti.",
+"Conor Bradley|Liverpool|Kuzey İrlanda|DF|2003|12|Liverpool altyapısından yetişen sağ bek.",
+"Ibrahima Konaté|Liverpool|Fransa|DF|1999|5|RB Leipzig’den Liverpool’a geçti.",
+"Gabriel Martinelli|Arsenal|Brezilya|FV|2001|11|Ituano’dan Arsenal’e geçti.",
+"Leandro Trossard|Arsenal|Belçika|FV|1994|19|Brighton’dan Arsenal’e geçti.",
+"David Raya|Arsenal|İspanya|KL|1995|22|Brentford’dan Arsenal’e geçti.",
+"Piero Hincapié|Arsenal|Ekvador|DF|2002|5|Bayer Leverkusen’den Arsenal’e geçti.",
+"Noni Madueke|Arsenal|İngiltere|FV|2002|20|Chelsea ve PSV’de oynadı.",
+"Jack Grealish|Everton|İngiltere|FV|1995|18|Aston Villa ve Manchester City’de oynadı.",
+"Jordan Pickford|Everton|İngiltere|KL|1994|1|Sunderland altyapısından yetişti.",
+"Dayot Upamecano|Bayern Münih|Fransa|DF|1998|2|RB Leipzig’den Bayern’e geçti.",
+"Alphonso Davies|Bayern Münih|Kanada|DF|2000|19|Vancouver Whitecaps’ten Avrupa’ya geldi.",
+"Jonathan Tah|Bayern Münih|Almanya|DF|1996|4|Bayer Leverkusen’den Bayern’e geçti.",
+"Aleksandar Pavlović|Bayern Münih|Almanya|OS|2004|45|Bayern altyapısından yetişti.",
+"Serhou Guirassy|Borussia Dortmund|Gine|FV|1996|9|Stuttgart’tan Dortmund’a geçti.",
+"Julian Brandt|Borussia Dortmund|Almanya|OS|1996|19|Bayer Leverkusen’den Dortmund’a geçti.",
+"Gregor Kobel|Borussia Dortmund|İsviçre|KL|1997|1|Stuttgart ve Hoffenheim’da oynadı.",
+"Maximilian Beier|Borussia Dortmund|Almanya|FV|2002|14|Hoffenheim’dan Dortmund’a geçti.",
+"Patrik Schick|Bayer Leverkusen|Çekya|FV|1996|14|Roma ve RB Leipzig’de de oynadı.",
+"Rasmus Højlund|Napoli|Danimarka|FV|2003|19|Manchester United’dan geldi.",
+"Alessandro Buongiorno|Napoli|İtalya|DF|1999|4|Torino’dan Napoli’ye geçti.",
+"Teun Koopmeiners|Juventus|Hollanda|OS|1998|8|Atalanta’dan Juventus’a geçti.",
+"Jonathan David|Juventus|Kanada|FV|2000|30|Lille’den Juventus’a geçti.",
+"Gleison Bremer|Juventus|Brezilya|DF|1997|3|Torino’dan Juventus’a geçti.",
+"Weston McKennie|Juventus|ABD|OS|1998|22|Schalke’den Juventus’a geçti.",
+"Adrien Rabiot|Milan|Fransa|OS|1995|25|PSG ve Juventus’ta da oynadı.",
+"Youssouf Fofana|Milan|Fransa|OS|1999|19|Monaco’dan Milan’a geçti.",
+"Federico Dimarco|Inter|İtalya|DF|1997|32|Inter altyapısından yetişen sol bek.",
+"Yann Sommer|Inter|İsviçre|KL|1988|1|Bayern Münih ve Mönchengladbach’ta oynadı.",
+"Piotr Zieliński|Inter|Polonya|OS|1994|7|Napoli’den Inter’e geçti.",
+"Lorenzo Pellegrini|Roma|İtalya|OS|1996|7|Roma altyapısından yetişti, kaptanlık yaptı.",
+"Artem Dovbyk|Roma|Ukrayna|FV|1997|11|Girona’dan Roma’ya geçti.",
+"Folarin Balogun|Monaco|ABD|FV|2001|9|Arsenal altyapısından yetişti.",
+"Youssef En-Nesyri|Fenerbahçe|Fas|FV|1997|19|Sevilla’dan Fenerbahçe’ye geçti.",
+"Orkun Kökçü|Beşiktaş|Türkiye|OS|2000|10|Feyenoord ve Benfica’da oynadı.",
+"Lucas Torreira|Galatasaray|Uruguay|OS|1996|34|Arsenal ve Fiorentina’da oynadı.",
+"Wilfried Singo|Galatasaray|Fildişi Sahili|DF|2000|90|Torino ve Monaco’da oynadı.",
+"Leroy Sané|Galatasaray|Almanya|FV|1996|10|Schalke, Manchester City ve Bayern’de oynadı.",
+"Zeki Çelik|Roma|Türkiye|DF|1997|19|Lille’den Roma’ya geçti."
+];
+/* Kayıt biçimi: ad|kulüp|uyruk|mevki(KL/DF/OS/FV)|doğum yılı|forma no|ipucu1|ipucu2(isteğe bağlı)
+   Kulüpsüz oyuncu için kulüp alanına "Kulüpsüz / Serbest" yaz. Geçersiz kayıtlar atlanır, oyun çökmez. */
+/* Oyuncu kaydı iki biçimde okunur:
+   1) Yerleşik/yedek: "ad|kulüp|uyruk|mevki(KL/DF/OS/FV)|doğum yılı|forma no|ipucu1|ipucu2"
+   2) search_pool_clean.json şeması (nesne): id, ad, oyun_ad, uyruk, uyruk_tr, yas, mevki, pozisyon, kulup, kulup_oyun, lig (+ isteğe bağlı forma)
+   Forma numarası zorunlu değildir: yoksa num=null olur ve kayıt atlanmaz. */
+function nrm(s){return String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").toLowerCase()}
+const mkey=s=>nrm(s).replace(/[^a-z0-9]/g,"");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const POSKOD={KL:"Kaleci",DF:"Defans",OS:"Orta Saha",FV:"Forvet"};
+const POZ2KOD={"Kaleci":"KL","Stoper":"DF","Sağ Bek":"DF","Sol Bek":"DF","Defans":"DF","Ön Libero":"OS","Orta Saha":"OS","On Numara":"OS","Forvet":"FV","Sağ Kanat":"FV","Sol Kanat":"FV"};
+function finish(p){p.mk=mkey(p.name);if(!p.sk)p.sk=p.mk; // sk: arama havuzu anahtarı (yeniden adlandırılsa da değişmez)
+  p.q=nrm([p.name,p.ad,p.club,p.league,p.pozisyon].join(" "));return p}
+function parseObj(o){
+  const name=String(o.oyun_ad||o.ad||"").trim(),ad=String(o.ad||name).trim(),club=String(o.kulup_oyun||o.kulup||"").trim(),age=Number(o.yas);
+  let nats=Array.isArray(o.uyruk_tr)?o.uyruk_tr:Array.isArray(o.uyruk)?o.uyruk:(typeof o.uyruk==="string"?[o.uyruk]:[]);
+  nats=nats.map(n=>String(n).trim()).filter(Boolean);
+  const poz=String(o.pozisyon||"").trim();let pos=POSKOD[o.mevki]?o.mevki:POZ2KOD[poz];
+  if(!name||!club||!nats.length||!pos||!(age>=14&&age<=50))return null;
+  const f=o.forma!==undefined?o.forma:o.num,n=(f===null||f===undefined||f==="")?NaN:Number(f);
+  return finish({id:String(o.id||mkey(name)),name,ad,club,nats,nat:nats[0],pos,pozisyon:poz||POSKOD[pos],age,by:YEAR-age,
+    num:(Number.isFinite(n)&&n>=0&&n<=99)?n:null,h:Array.isArray(o.ipuclari)?o.ipuclari.filter(Boolean):[],league:String(o.lig||leagueOf[club]||"Diğer"),ext:true});
+}
+function parsePlayer(x){
+  if(x&&typeof x==="object")return parseObj(x);
+  const a=String(x).split("|");if(a.length<7)return null;
+  const by=+a[4],num=+a[5],club=a[1].trim();
+  if(!a[0].trim()||!club||!a[2].trim()||!["KL","DF","OS","FV"].includes(a[3])||!(by>1960&&by<2012)||!(num>=0&&num<=99)||!a[6].trim())return null;
+  const name=a[0].trim();
+  return finish({id:mkey(name),name,ad:name,club,nats:[a[2].trim()],nat:a[2].trim(),pos:a[3],pozisyon:POSKOD[a[3]],by,age:YEAR-by,num,h:[a[6],a[7]].filter(Boolean),league:leagueOf[club]||"Diğer"});
+}
+function parseList(arr){
+  const out=[],seen=new Set();
+  let bad=0;
+  arr.forEach(x=>{const p=parsePlayer(x);if(!p){bad++;if(bad<=5)console.warn("Geçersiz oyuncu kaydı atlandı:",x);return}if(seen.has(p.name))return;seen.add(p.name);out.push(p)});
+  if(bad>5)console.warn("Toplam geçersiz kayıt:",bad);
+  return out;
+}
+let P=parseList(RAW),pendingP=null,targetSet=null,searchSet=null; // targetPool: gizli oyuncu olabilecek adlar, searchPool: tahmin listesinde çıkacak adlar (isteğe bağlı)
+/* ===== Harici veri: players.json (varsa yerleşik listenin üstüne biner, yoksa yerleşik liste kullanılır) =====
+   players.json biçimi: {"surum":"...","oyuncular":["ad|kulüp|..."],"kaldir":["Silinecek Oyuncu Adı"]}
+   Aynı adlı kayıt yerleşik olanı günceller; yeni ad eklenir. Dosya yoksa/bozuksa sessizce yedek liste kullanılır. */
+const VERI={dosya:"players.json",transfermarktDene:false};
+async function loadExternal(){
+  try{
+    const ctl=new AbortController(),t=setTimeout(()=>ctl.abort(),4000);
+    const r=await fetch(VERI.dosya,{cache:"no-cache",signal:ctl.signal});clearTimeout(t);
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    const d=await r.json(),ext=parseList(Array.isArray(d)?d:(d.oyuncular||[]));
+    if(!ext.length)throw new Error("Geçerli kayıt yok");
+    /* Birleştirme anahtarı: aksan/noktalama duyarsız ad. Aynı kişi yerleşik listede varsa kulüp/yaş/uyruk/mevki dış veriden gelir;
+       yerleşik ad, forma numarası ve özel ipuçları korunur. Yaş farkı >2 ise farklı kişi sayılır ve "Ad (Kulüp)" ile ayrılır. */
+    const map=new Map(P.map(p=>[p.mk,p]));
+    ext.forEach(p=>{
+      const old=map.get(p.mk);
+      if(!old){map.set(p.mk,p);return}
+      if(!old.ext&&Math.abs(old.age-p.age)<=2){map.set(p.mk,finish({...p,name:old.name,num:p.num!==null?p.num:old.num,h:old.h.length?old.h:p.h,ext:false}));return}
+      if(old.ext&&old.id===p.id){map.set(p.mk,p);return} // aynı kayıt yeniden yüklendi: üzerine yaz, çoğaltma
+      p.name=p.name+" ("+p.club+")";finish(p);if(!map.has(p.mk))map.set(p.mk,p);
+    });
+    (d.kaldir||[]).forEach(n=>map.delete(mkey(n)));
+    if(d&&!Array.isArray(d)){
+      if(Array.isArray(d.targetPool)&&d.targetPool.length)targetSet=new Set(d.targetPool.map(mkey));
+      if(Array.isArray(d.searchPool)&&d.searchPool.length)searchSet=new Set(d.searchPool.map(mkey));
+    }
+    pendingP=[...map.values()];
+    if(!secret){P=pendingP;pendingP=null;homeStats()} // devam eden tur varsa değişiklik sonraki turda uygulanır
+  }catch(e){console.info("players.json kullanılamadı, yerleşik liste kullanılıyor:",e.message||e)}
+  if(VERI.transfermarktDene)tryTransfermarkt();
+}
+/* Transfermarkt denemesi (varsayılan KAPALI): tarayıcıdan doğrudan çekim CORS/bot koruması nedeniyle genellikle başarısız olur
+   ve ziyaretçinin IP’sini üçüncü tarafa açar. Başarısızlık oyunu etkilemez; veri güncellemesi için players.json kullan. */
+async function tryTransfermarkt(){
+  try{const c=new AbortController(),t=setTimeout(()=>c.abort(),4000);
+    const r=await fetch("https://www.transfermarkt.com.tr/",{mode:"cors",signal:c.signal});clearTimeout(t);
+    console.info("Transfermarkt yanıtı:",r.status,"(otomatik ayrıştırma yok; veriyi players.json ile güncelle)");
+  }catch(e){console.info("Transfermarkt doğrudan çekilemedi (CORS/ağ), yerleşik veri kullanılıyor.")}
+}
+const POS={KL:"Kaleci",DF:"Defans",OS:"Orta saha",FV:"Forvet"};
+const norm=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").toLowerCase();
+const $=id=>document.getElementById(id);
+let secret,guesses=[],hints=[],over=false,sel=-1,matches=[],fx="";
+const seenPlayers=[];let wins=0,played=0,streak=0;
+
+function buildHints(p){
+  const parts=p.ad.split(" ").filter(Boolean),last=parts[parts.length-1],dec=Math.floor(p.by/10)*10;
+  return[...p.h.filter(Boolean),
+    "Adı soyadı boşluklar hariç "+p.ad.replace(/\s/g,"").length+" harften oluşuyor.",
+    "Soyadı “"+last[0].toUpperCase()+"” harfiyle başlıyor.",
+    "Doğum yılı "+dec+"–"+(dec+9)+" aralığında.",
+    "Oynadığı lig: "+p.league+".",
+    "Baş harfleri: "+parts.map(w=>w[0].toUpperCase()+".").join(" "),
+    "Uyruğunun adı “"+p.nats[0][0].toUpperCase()+"” harfiyle başlıyor.",
+    "Ayrıntılı mevkisi: "+p.pozisyon+"."];
+}
+/* Dokunmatik cihazlarda klavye kendiliğinden açılıp ekranı kapatmasın */
+function focusQ(){if(!window.matchMedia("(hover:none)").matches)$("q").focus()}
+let _tcP=null,_tcS=null,_tc=0;
+function targetCount(){if(_tcP!==P||_tcS!==targetSet){_tcP=P;_tcS=targetSet;_tc=targetSet?(P.filter(p=>targetSet.has(p.mk)).length||P.length):P.length}return _tc}
+function newRound(){
+  if(pendingP){P=pendingP;pendingP=null}
+  fx="";
+  let pool=P.map((_,i)=>i).filter(i=>!seenPlayers.includes(P[i].name)&&(!targetSet||targetSet.has(P[i].mk)));
+  if(!pool.length){const last=seenPlayers[seenPlayers.length-1];seenPlayers.length=0;pool=P.map((_,i)=>i).filter(i=>P[i].name!==last&&(!targetSet||targetSet.has(P[i].mk)));}
+  if(!pool.length)pool=P.map((_,i)=>i);
+  const i=pool[Math.floor(Math.random()*pool.length)];
+  seenPlayers.push(P[i].name);secret=P[i];guesses=[];hints=buildHints(secret);over=false;
+  $("ov").classList.remove("show");$("q").value="";$("q").disabled=false;closeList();render();focusQ();
+}
+function cmp(g){
+  const club=g.club===secret.club?"g":g.league===secret.league?"a":"x";
+  const arr=(a,b)=>a===b?"":b>a?"↑":"↓";
+  const common=g.nats.filter(n=>secret.nats.includes(n)).length;
+  const nat=!common?"x":(common===g.nats.length&&common===secret.nats.length?"g":"a"); // tam eşleşme yeşil, kısmi ortaklık sarı
+  const pos=g.pozisyon===secret.pozisyon?"g":g.pos===secret.pos?"a":"x"; // aynı pozisyon yeşil, aynı mevki grubu sarı
+  const both=g.num!==null&&g.num!==undefined&&secret.num!==null&&secret.num!==undefined; // forma yoksa karşılaştırma yapılmaz
+  return{club,nat,pos,age:g.age===secret.age?"g":"x",ageA:arr(g.age,secret.age),
+    num:both?(g.num===secret.num?"g":"x"):"x",numA:both?arr(g.num,secret.num):""};
+}
+function guess(i){
+  if(MP.on)return mpGuess(i);
+  if(over)return;const g=P[i];if(guesses.includes(g))return;
+  guesses.push(g);$("q").value="";closeList();
+  fx=g===secret?"win":"bad";sceneFx(fx);
+  if(g===secret){over=true;wins++;played++;streak++;render();runFx();return end(true);}
+  if(guesses.length>=MAX){over=true;played++;streak=0;render();runFx();return end(false);}
+  render();runFx();
+}
+function runFx(){ // sarsılma efekti: animasyonu yeniden başlatır
+  const sc=document.querySelector(".scroll");if(!sc)return;
+  sc.classList.remove("shake");if(fx==="bad"){void sc.offsetWidth;sc.classList.add("shake")}
+}
+function render(){
+  const wrong=guesses.filter(g=>g!==secret).length;
+  $("dots").innerHTML=Array.from({length:MAX},(_,i)=>`<i class="dot ${i<guesses.length?(over&&guesses[i]===secret?"win":"used"):""} ${i===guesses.length-1?"fresh":""}"></i>`).join("");
+  $("left").textContent=(MAX-guesses.length)+" tahmin hakkı kaldı";
+  $("stat").textContent="Galibiyet "+wins+"/"+played+" · Seri "+streak+" · Havuz "+seenPlayers.length+"/"+targetCount();
+  let h='<div class="hd">Oyuncu</div><div class="hd">Kulüp</div><div class="hd">Uyruk</div><div class="hd">Mevki</div><div class="hd">Yaş</div><div class="hd">Forma</div>';
+  if(!guesses.length)h+='<div class="empty">Henüz tahmin yok. Bir futbolcu seç ve renkleri oku.</div>';
+  for(let k=guesses.length-1;k>=0;k--){const g=guesses[k],c=cmp(g);
+    h+=`<div class="row ${k===guesses.length-1&&fx?"fresh":""}"><div class="c n ${k===guesses.length-1?fx:""}">${esc(g.name)}</div><div class="c ${c.club}" data-l="Kulüp">${esc(g.club)}<small>${esc(g.league)}</small></div><div class="c ${c.nat}" data-l="Uyruk">${esc(g.nats.join(" / "))}</div><div class="c ${c.pos}" data-l="Mevki">${esc(g.pozisyon)}</div><div class="c ${c.age}" data-l="Yaş">${g.age}<span class="arr">${c.ageA}</span></div><div class="c ${c.num}" data-l="Forma">${g.num===null||g.num===undefined?"—":g.num}<span class="arr">${c.numA}</span></div></div>`;}
+  $("grid").innerHTML=h;
+  let l="";
+  for(let i=0;i<hints.length&&i<MAX-1;i++){
+    l+=i<wrong?`<li class="${i===wrong-1&&fx==="bad"?"new":""}"><b>İpucu ${i+1}</b>${hints[i]}</li>`:`<li class="lock">${i===wrong&&!over?"Bir sonraki yanlış tahminde yeni ipucu açılacak.":"Kilitli ipucu"}</li>`;
+  }
+  $("hints").innerHTML=l;homeStats();
+}
+function end(win){
+  const wrong=guesses.filter(g=>g!==secret).length;
+  $("modal").className="modal "+(win?"w":"l");
+  $("mt").textContent=win?"Tebrikler! Bildin 🎉":"Hakların bitti";
+  $("mn").textContent=secret.name;
+  $("mg").innerHTML=[secret.club,secret.league,secret.nats.join(" / "),secret.pozisyon,secret.age+" yaş"].concat(secret.num!==null&&secret.num!==undefined?["Forma "+secret.num]:[]).map(t=>`<span>${esc(t)}</span>`).join("");
+  $("ms").textContent=(win?guesses.length+" tahminde buldun":"8 tahminde bulamadın")+" · Açılan ipucu: "+wrong+"/"+(MAX-1)+" · Kalan hak: "+(MAX-guesses.length);
+  $("q").disabled=true;$("ov").classList.add("show");$("again").focus();
+}
+function closeList(){$("list").hidden=true;sel=-1;matches=[]}
+function search(){
+  const v=nrm($("q").value.trim());if(!v)return closeList();
+  const toks=v.split(/\s+/).filter(Boolean),sc=[];
+  for(let i=0;i<P.length;i++){
+    const p=P[i];
+    if(guesses.includes(p))continue;
+    if(searchSet&&!searchSet.has(p.sk)&&!(targetSet&&targetSet.has(p.mk)))continue;
+    if(!toks.every(t=>p.q.includes(t)))continue; // oyun_ad, ad, kulüp, lig ve pozisyon üzerinden arama
+    const nm=nrm(p.name);
+    sc.push([nm.startsWith(toks[0])?0:nm.includes(" "+toks[0])?1:2,p.name.length,i]);
+  }
+  sc.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  matches=sc.slice(0,8).map(t=>t[2]);
+  sel=matches.length?0:-1;drawList();
+}
+function drawList(){
+  const L=$("list");L.hidden=false;
+  L.innerHTML=matches.length?matches.map((i,k)=>`<div class="opt ${k===sel?"on":""}" role="option" tabindex="-1" data-i="${i}">${esc(P[i].name)}<span>${esc(P[i].club)} · ${esc(P[i].league)}</span></div>`).join(""):'<div class="opt"><span>Eşleşen futbolcu bulunamadı.</span></div>';
+}
+$("q").addEventListener("input",search);
+$("q").addEventListener("keydown",e=>{
+  if(e.key==="ArrowDown"&&matches.length){e.preventDefault();sel=(sel+1)%matches.length;drawList();}
+  else if(e.key==="ArrowUp"&&matches.length){e.preventDefault();sel=(sel-1+matches.length)%matches.length;drawList();}
+  else if(e.key==="Enter"&&sel>=0){e.preventDefault();guess(matches[sel]);}
+  else if(e.key==="Escape")closeList();
+});
+$("go").addEventListener("click",()=>{
+  if(over)return;
+  if(!matches.length)search();
+  if(matches.length&&sel>=0)guess(matches[sel]);else $("q").focus();
+});
+$("list").addEventListener("mousedown",e=>{const o=e.target.closest(".opt[data-i]");if(o){e.preventDefault();guess(+o.dataset.i);}});
+document.addEventListener("click",e=>{if(!e.target.closest(".search"))closeList()});
+$("skip").addEventListener("click",()=>{if(!over&&guesses.length){played++;streak=0}newRound()});
+$("again").addEventListener("click",newRound);
+
+/* ===== SİTE AYARLARI: yayınlamadan önce kendi bilgilerinle değiştir ===== */
+const SITE={ad:"Kim Bu Futbolcu?",sahip:"Yusuf Köroğlu",mail:"gamesrio999@gmail.com",url:"https://yusufkoroglu99.github.io/kim-bu-futbolcu/",konum:"İstanbul, Türkiye",tarih:"28 Kasım 2026"};
+const ADSENSE_CLIENT=""; // AdSense onaylanınca: "ca-pub-XXXXXXXXXXXXXXXX"
+
+/* ===== Ekran geçişi ===== */
+function homeStats(){$("hP").textContent=played;$("hW").textContent=wins;$("hS").textContent=streak;$("hN").textContent=P.length}
+const reduceMotion=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+let curView="home";
+function show(v){
+  const from=$(curView),to=$(v),instant=reduceMotion()||v===curView;
+  document.body.dataset.mode=v;sceneMode(v);
+  const swap=()=>{
+    from.classList.remove("view-out");
+    $("home").hidden=v!=="home";$("game").hidden=v!=="game";
+    window.scrollTo(0,0);homeStats();
+    if(!instant){to.classList.add("view-in");setTimeout(()=>to.classList.remove("view-in"),900)}
+  };
+  curView=v;
+  if(instant)swap();else{from.classList.add("view-out");setTimeout(swap,230)}
+}
+function startSolo(){show("game");if(!secret)newRound();else if(!over)focusQ()}
+$("play").addEventListener("click",()=>{sceneFx("kick");$("md").classList.add("show");$("mSolo").focus()});
+$("homeBtn").addEventListener("click",()=>{
+  if(MP.on){if(!confirm("Odadan ayrılırsan maç rakibe yazılır. Çıkılsın mı?"))return;mpLeave();return}
+  $("ov").classList.remove("show");show("home")});
+$("ov").addEventListener("click",e=>{if(e.target===$("ov")&&over){$("ov").classList.remove("show");$("q").disabled=false}});
+
+/* ===== Çerez yönetimi ===== */
+const CK="kbf_consent";let consent=null,adsLoaded=false;
+function readC(){try{return JSON.parse(localStorage.getItem(CK))}catch(e){return null}}
+function saveC(ads,an){consent={necessary:true,ads:!!ads,analytics:!!an,t:Date.now()};try{localStorage.setItem(CK,JSON.stringify(consent))}catch(e){}
+  $("cb").hidden=true;$("pm").classList.remove("show");applyConsent()}
+function applyConsent(){
+  if(consent&&consent.ads)loadAds();
+  if(consent&&(consent.analytics||consent.ads))enableGTM();else disableGTM();
+}
+/* GOOGLE TAG MANAGER (GTM-PZHFMWNC): Sayfada tek Google etiketi olarak yalnızca GTM yüklenir (gtag.js ayrıca YÜKLENMEZ).
+   GA4 (G-TQ6XK5149H) gibi ölçüm etiketlerini GTM panelinde bu kapsayıcının içine ekle; böylece çift sayım oluşmaz.
+   GTM yalnızca analitik VEYA reklam çerezlerine onay verildiyse yüklenir; onay yoksa/reddedildiyse hiç yüklenmez. */
+const GTM_ID="GTM-PZHFMWNC",GA_ID="G-TQ6XK5149H";let gtmLoaded=false;
+window.dataLayer=window.dataLayer||[];
+function gtag(){window.dataLayer.push(arguments)}
+function gtmConsent(c){
+  const a=c.analytics?"granted":"denied",d=c.ads?"granted":"denied";
+  gtag("consent","update",{analytics_storage:a,ad_storage:d,ad_user_data:d,ad_personalization:d});
+  window.dataLayer.push({event:"consent_update",analytics_consent:!!c.analytics,ads_consent:!!c.ads});
+}
+function enableGTM(){
+  window["ga-disable-"+GA_ID]=false;
+  if(!gtmLoaded){
+    gtmLoaded=true;
+    gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",wait_for_update:500});
+    gtag("js",new Date());
+    window.dataLayer.push({"gtm.start":new Date().getTime(),event:"gtm.js"});
+    const sc=document.createElement("script");sc.async=true;
+    sc.src="https://www.googletagmanager.com/gtm.js?id="+GTM_ID;
+    document.head.appendChild(sc);
+  }
+  gtmConsent(consent);
+}
+function disableGTM(){
+  window["ga-disable-"+GA_ID]=true; // GA4 etiketi yüklü olsa bile ölçümü durdurur
+  if(gtmLoaded)gtmConsent({analytics:false,ads:false}); // onay geri çekildi: GTM’e bildir
+  const names=["_ga","_ga_"+GA_ID.replace("G-",""),"_gid","_gat","_gcl_au","_gcl_aw"],host=location.hostname;
+  names.forEach(n=>{
+    document.cookie=n+"=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+    document.cookie=n+"=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain="+host;
+  });
+}
+/* ADSENSE: yalnızca reklam onayı varsa ve ADSENSE_CLIENT doluysa script yüklenir, boş yuvalar doldurulur. */
+function loadAds(){
+  if(adsLoaded||!ADSENSE_CLIENT)return;adsLoaded=true;
+  const sc=document.createElement("script");sc.async=true;sc.crossOrigin="anonymous";
+  sc.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADSENSE_CLIENT;
+  document.head.appendChild(sc);
+  document.querySelectorAll(".ad-slot[data-ad-unit]").forEach(el=>{
+    const u=el.getAttribute("data-ad-unit");if(!u)return;
+    el.innerHTML='<ins class="adsbygoogle" data-ad-client="'+ADSENSE_CLIENT+'" data-ad-slot="'+u+'" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+    try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}
+  });
+}
+function openPrefs(){$("pAds").checked=!!(consent&&consent.ads);$("pAn").checked=!!(consent&&consent.analytics);$("pm").classList.add("show");$("pSave").focus()}
+$("cAll").addEventListener("click",()=>saveC(true,true));
+$("cNec").addEventListener("click",()=>saveC(false,false));
+$("cPref").addEventListener("click",openPrefs);
+$("pSave").addEventListener("click",()=>saveC($("pAds").checked,$("pAn").checked));
+$("pAll").addEventListener("click",()=>saveC(true,true));
+$("pX").addEventListener("click",()=>$("pm").classList.remove("show"));
+
+/* ===== Yasal sayfalar ===== */
+const DOCS={
+gizlilik:{t:"Gizlilik Politikası",h:`<p><i>Son güncelleme: ${SITE.tarih}</i></p>
+<h3>1. Site sorumlusu</h3><p>${SITE.ad} (“Site”), ${SITE.konum} merkezli olarak ${SITE.sahip} tarafından yürütülen kişisel ve bağımsız bir web projesidir (${SITE.url}). Bu politika, Siteyi kullanırken hangi verilerin işlenebileceğini ve haklarını açıklar. Veri sorumlusu ${SITE.sahip}’dur; gizlilik ve veri talepleri için <a href="mailto:${SITE.mail}">${SITE.mail}</a> adresine yazabilirsin.</p>
+<h3>2. Üyelik ve kişisel bilgiler</h3><p>Oyunu oynamak için ad, soyad, e-posta veya başka bir üyelik bilgisi girmen gerekmez. Site bir kayıt veya giriş sistemi sunmaz ve sunucusuna kişisel veri göndermeni istemez.</p>
+<h3>3. Tarayıcı yerel depolaması (localStorage)</h3><p>Site, tarayıcının yerel depolama alanını (localStorage) çerez tercihini hatırlamak için kullanır. Oyun ilerlemesi ve istatistikleri (oynanan tur, galibiyet, seri) için de kullanılabilir. Bu bilgiler yalnızca senin cihazında ve tarayıcında kalır; bize gönderilmez. Tarayıcı verilerini silerek bunları istediğin zaman temizleyebilirsin.</p>
+<h3>4. Reklamlar ve üçüncü taraf teknolojiler</h3><p>Site ileride Google AdSense gibi reklam servislerini etkinleştirebilir. Bu servisler etkinleştirildiğinde Google ve reklam ortakları; çerezler, reklam kimlikleri, IP adresi, tarayıcı ve cihaz bilgileri gibi verileri reklam gösterimi, kişiselleştirme, ölçüm ve kötüye kullanımı önleme amacıyla işleyebilir. Reklam çerezleri yalnızca sen çerez bandında “Tümünü Kabul Et” dersen veya Tercihleri Yönet bölümünde reklam çerezlerine izin verirsen çalıştırılır. Google’ın verileri nasıl kullandığı için <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>, reklam kişiselleştirme ayarların için <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> adresine bakabilirsin.</p>
+<h3>4/B. Görsel efektler (three.js)</h3><p>3D arka plan efekti için three.js kütüphanesi Cloudflare’in cdnjs içerik dağıtım ağından (cdnjs.cloudflare.com) yüklenir. Bu istek sırasında IP adresin ve tarayıcı bilgin cdnjs’e iletilir. Tarayıcında veri tasarrufu modu açıksa kütüphane hiç yüklenmez.</p>
+<h3>4/C. Arkadaşınla Oyna (gerçek zamanlı mod)</h3><p>Bu modu seçersen tarayıcın oyun sunucumuzla WebSocket bağlantısı kurar. Bu sırada IP adresin, girdiğin takma ad ve oda kodu oyunun işlemesi için geçici olarak işlenir; maç ve oda verileri sunucu belleğinde tutulur, oda kapandığında silinir ve kalıcı olarak saklanmaz. Oda bilgisi, sayfayı yenilediğinde odaya dönebilmen için yalnızca bu sekmenin sessionStorage alanında tutulur. Takma adını gerçek adın olmak zorunda değildir.</p>
+<h3>4/A. Analitik ve etiket yönetimi (Google Tag Manager)</h3><p>Onay vermen halinde Site, ölçüm ve etiket yönetimi için Google Tag Manager (GTM-PZHFMWNC) kullanır. Bu kapsamda Google Analytics 4 (G-TQ6XK5149H) gibi etiketler çalıştırılabilir ve Google; sayfa görüntülemeleri, yaklaşık konum, cihaz ve tarayıcı bilgileri ile çerez tanımlayıcıları gibi verileri işleyebilir. Analitik veya reklam çerezlerine onay vermezsen ya da onayını geri çekersen etiketler çalışmaz. Ayrıntılar için Çerez Politikası’na bakabilirsin.</p>
+<h3>5. Hukuki sebep ve saklama</h3><p>Çerez tercihinin saklanması gibi zorunlu işlemler Sitenin çalışması için meşru menfaate, reklam ve analitik (Google Tag Manager, Google Analytics) teknolojileri ise açık rızana dayanır. Rızanı dilediğin zaman sayfa altındaki Çerez Ayarları bağlantısından geri çekebilirsin. Yerel depolamadaki veriler sen silene kadar tarayıcında kalır. Bana e-postayla ilettiğin bilgiler yalnızca talebini yanıtlamak için kullanılır ve talep sonuçlandıktan sonra makul bir süre içinde silinir.</p>
+<h3>6. Haklarının kullanımı</h3><p>6698 sayılı KVKK’nın 11. maddesi uyarınca verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltme veya silme isteme ve itiraz etme haklarına sahipsin. Başvurularını <a href="mailto:${SITE.mail}">${SITE.mail}</a> adresine iletebilirsin.</p>
+<h3>7. Çocuklar</h3><p>Site 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Bir çocuğun veri paylaştığını düşünen ebeveynler benimle iletişime geçebilir.</p>
+<h3>8. Değişiklikler</h3><p>Bu politika Sitede yapılan değişikliklere göre güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır.</p>`},
+cerez:{t:"Çerez Politikası",h:`<p><i>Son güncelleme: ${SITE.tarih}</i></p>
+<h3>Çerez ve yerel depolama nedir?</h3><p>Bu politika, ${SITE.url} adresindeki ${SITE.ad} sitesi için geçerlidir. Çerezler ve localStorage gibi benzer teknolojiler, bir sitenin tarayıcında sakladığı küçük veri kayıtlarıdır. Siteyi hatırlamak, işlevleri çalıştırmak ve reklam göstermek gibi amaçlarla kullanılırlar.</p>
+<h3>Zorunlu ve işlevsel kayıtlar</h3><p>Sitenin çalışması için gerekli olan kayıtlardır ve onay gerektirmez. Çerez tercihin tarayıcının localStorage alanında “${CK}” adıyla saklanır; bu kayıt olmazsa çerez bandı her ziyarette yeniden görünür. Oyun ilerlemesi ve istatistikler gibi işlevsel veriler de localStorage’da tutulabilir. Bu kayıtlar yalnızca senin cihazında kalır ve reklam amacıyla kullanılmaz.</p>
+<h3>Analitik çerezler ve Google Tag Manager</h3><p>Site, ölçüm ve etiket yönetimi için Google LLC’nin Google Tag Manager hizmetini (kapsayıcı kimliği GTM-PZHFMWNC) kullanır. Google Tag Manager üzerinden, ziyaretçi sayısı, sayfa görüntüleme ve cihaz/tarayıcı türü gibi toplu istatistikleri ölçen Google Analytics 4 (ölçüm kimliği G-TQ6XK5149H) gibi etiketler çalıştırılabilir; bu etiketler tarayıcında “_ga” ve “_ga_TQ6XK5149H” gibi çerezler yerleştirebilir. Google Tag Manager yalnızca çerez bandında analitik veya reklam çerezlerine onay verirsen (ör. “Tümünü Kabul Et” veya Tercihleri Yönet’te bu seçeneklerden birini açarsan) yüklenir. Reddedersen veya henüz seçim yapmadıysan hiçbir etiket çalışmaz ve ölçüm verisi gönderilmez. Onayını Çerez Ayarları bağlantısından geri çekersen Google Tag Manager’a onay durumunun değiştiği bildirilir, ölçüm durdurulur ve analitik çerezler silinir; sayfayı yenilediğinde etiket artık yüklenmez. Google’ın verileri nasıl işlediği için <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> sayfasına bakabilirsin.</p>
+<h3>Reklam çerezleri</h3><p>Google AdSense gibi reklam servisleri etkinleştirildiğinde Google ve ortakları reklam göstermek, ilgi alanlarına göre kişiselleştirmek, gösterim ve tıklamaları ölçmek ve kötüye kullanımı önlemek için kendi çerezlerini veya reklam kimliklerini yerleştirebilir. Bu çerezler yalnızca onayınla yüklenir. Ayrıntılar için <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">Google Çerez Politikası</a> ve <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info</a> sayfalarına bakabilirsin.</p>
+<h3>Tercihlerini nasıl yönetirsin?</h3><ul><li>İlk ziyarette çıkan çerez bandından “Tümünü Kabul Et”, “Yalnızca Zorunlu Çerezler” veya “Tercihleri Yönet” seçeneklerinden birini seçebilirsin. Seçimin localStorage’a kaydedilir.</li><li>Sayfanın altındaki <b>Çerez Ayarları</b> bağlantısından kararını istediğin zaman değiştirebilirsin.</li><li>Tarayıcı ayarlarından çerezleri ve site verilerini silebilirsin; bu durumda tercihin unutulur ve çerez bandı yeniden görünür.</li><li>Kişiselleştirilmiş reklamları <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> adresinden kapatabilirsin.</li></ul>`},
+kosullar:{t:"Kullanım Koşulları",h:`<p><i>Son güncelleme: ${SITE.tarih}</i></p>
+<h3>1. Kabul</h3><p>Siteyi kullanarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan lütfen Siteyi kullanma.</p>
+<h3>2. Hizmetin niteliği</h3><p>${SITE.ad} (${SITE.url}), ${SITE.konum} merkezli ${SITE.sahip} tarafından yönetilen, eğlence ve futbol bilgisi odaklı, ücretsiz ve kişisel bir web uygulamasıdır. Hizmeti dilediğim zaman değiştirme, kesintiye uğratma veya sonlandırma hakkım saklıdır.</p>
+<h3>3. Verilerin niteliği</h3><p>Oyunda yer alan futbolcu, kulüp, uyruk, yaş ve forma numarası bilgileri bilgilendirme ve oyun amaçlıdır. Veriler elle derlenmiştir; transferler ve değişiklikler nedeniyle güncel veya eksiksiz olmayabilir. Doğruluk garantisi verilmez. Hata fark edersen <a href="mailto:${SITE.mail}">${SITE.mail}</a> adresine bildirebilirsin.</p>
+<h3>4. Fikri mülkiyet ve içerik kullanımı</h3><p>Sitenin yazılımı, tasarımı, oyun mantığı ve özgün metinleri ${SITE.sahip}’a aittir. Yazılım ve içerikler izinsiz kopyalanamaz, çoğaltılamaz, yeniden yayımlanamaz veya ticari amaçla kullanılamaz. Futbolcu, kulüp ve lig adları ilgili hak sahiplerine aittir; Site bunlarla resmî bir bağlantı veya sponsorluk ilişkisi içinde değildir. Hak sahibiysen ve bir içeriğin kaldırılmasını istiyorsan e-posta ile ulaşman yeterlidir.</p>
+<h3>5. Yasak kullanım</h3><p>Siteye zarar verecek, otomatik araçlarla aşırı istek gönderecek, güvenlik önlemlerini aşmaya çalışacak veya reklamlara yapay tıklama yapacak kullanımlar yasaktır.</p>
+<h3>6. Sorumluluk sınırı</h3><p>Site “olduğu gibi” sunulur. Yasaların izin verdiği ölçüde, Sitenin kullanımından, kesintilerinden veya verilerdeki hatalardan doğan dolaylı zararlardan sorumlu tutulamam. Reklamların içeriğinden ve bağlantı verilen üçüncü taraf sitelerden ilgili taraflar sorumludur.</p>
+<h3>7. Uygulanacak hukuk</h3><p>Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Uyuşmazlıklarda İstanbul mahkemeleri ve icra daireleri yetkilidir.</p>`},
+hakkinda:{t:"Hakkında",h:`<p>${SITE.ad}, ${SITE.konum} merkezli ${SITE.sahip} tarafından geliştirilen ve yönetilen, kişisel ve bağımsız bir web projesidir (${SITE.url}). Eğlence ve futbol bilgisi odaklı, ücretsiz bir tarayıcı oyunudur.</p>
+<p>Fikir basit: gizli bir futbolcu seçilir, sen de 8 tahminde onu bulmaya çalışırsın. Her tahminde kulüp, uyruk, mevki, yaş ve forma numarası renklerle ve oklarla karşılaştırılır. Her yanlış tahminde ayrıca Oyuncu Dosyası’nda yeni bir ipucu açılır: eski bir kulüp, milli takım bilgisi ya da kariyerden bir ayrıntı gibi.</p>
+<p>Oyuncu havuzu Premier Lig, La Liga, Serie A, Ligue 1, Bundesliga, Süper Lig, Suudi Pro Lig ve MLS’ten, Messi ve Ronaldo gibi dünya yıldızlarını da içeren yüzlerce futbolcuyu kapsar ve zamanla genişletilir. Veriler bilgilendirme ve oyun amaçlıdır, elle derlenmiştir ve hatalı ya da güncel olmayan bilgiler içerebilir. Site, hiçbir kulüp, lig veya oyuncuyla resmî bağlantı içinde değildir.</p>
+<p>Siteyi ücretsiz tutmak için ileride reklam gösterilebilir. Reklam çerezleri her zaman senin onayına bağlıdır. Öneri ve hata bildirimlerin için <a href="mailto:${SITE.mail}">${SITE.mail}</a>.</p>`},
+iletisim:{t:"İletişim",h:`<p>${SITE.ad}, ${SITE.sahip} tarafından kişisel bir proje olarak yönetilmektedir. Konum: ${SITE.konum}.</p>
+<p>Oyunla ilgili öneri, hata bildirimi, telif talebi veya gizlilik ve kişisel veri talepleri için doğrudan şu adrese yazabilirsin:</p>
+<p><b><a href="mailto:${SITE.mail}">${SITE.mail}</a></b></p>
+<h3>Hangi konularda yazabilirsin?</h3><ul><li>Yanlış veya eski bir oyuncu bilgisi (oyuncu adı ve doğru bilgiyi yazman yeterli).</li><li>Oyuna eklenmesini istediğin futbolcular ve diğer öneriler.</li><li>Telif hakkı veya içerik kaldırma talepleri.</li><li>Gizlilik, çerez ve KVKK kapsamındaki veri talepleri.</li><li>Reklam ve iş birliği teklifleri.</li></ul>
+<p>Kişisel bir proje olduğu için yanıtlar birkaç iş günü sürebilir. Web sitesi: ${SITE.url}</p>`}
+};
+function openDoc(k){
+  if(k==="cerezayar")return openPrefs();
+  const d=DOCS[k];if(!d)return;$("lgT").textContent=d.t;$("lgB").innerHTML=d.h;$("lg").classList.add("show");$("lg").querySelector(".modal").scrollTop=0;$("lgX").focus();
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-doc]");if(a){e.preventDefault();openDoc(a.dataset.doc)}});
+$("lgX").addEventListener("click",()=>$("lg").classList.remove("show"));
+[$("lg"),$("pm")].forEach(o=>o.addEventListener("click",e=>{if(e.target===o)o.classList.remove("show")}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("lg").classList.remove("show");$("pm").classList.remove("show")}});
+
+/* ===== 3D SAHNE (Three.js) – katmanlı mimari: GL katmanı arkada (pointer-events yok), arayüz önde =====
+   Top, saha çizgileri ve stadyum ışığı tozu. DPR en fazla 2, sekme gizlenince durur, reduced-motion’da tek kare çizilir. */
+const GL={ready:false,mode:"home",kick:0,bad:0,win:0,mx:0,my:0,raf:0,bx:0,by:0,s:1,reduced:reduceMotion(),stop:()=>{},play:()=>{},dispose:()=>{},snap:()=>{}};
+function sceneMode(m){GL.mode=m;if(GL.ready&&GL.reduced)GL.snap()}
+function sceneFx(n){if(!GL.ready||GL.reduced)return;if(n==="kick")GL.kick=1;else if(n==="bad")GL.bad=1;else if(n==="win")GL.win=1}
+function initGL(){
+  if(typeof THREE==="undefined")return;
+  const cv=$("gl");let r;
+  try{r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:"low-power"})}catch(e){return}
+  const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,100);cam.position.set(0,1.6,7);
+  r.setPixelRatio(Math.min(window.devicePixelRatio||1,innerWidth<700?1.5:2));
+  sc.add(new THREE.AmbientLight(0xffffff,.55));
+  const sun=new THREE.SpotLight(0xffe2a0,1.6,40,.8,.6);sun.position.set(-4,8,5);sc.add(sun);
+  const rim=new THREE.PointLight(0x7CFFB0,.9,25);rim.position.set(4,2,3);sc.add(rim);
+  // Top: ikosfer + 12 koyu beşgen yama
+  const ball=new THREE.Group(),ig=new THREE.IcosahedronGeometry(1,1);
+  ball.add(new THREE.Mesh(ig,new THREE.MeshStandardMaterial({color:0xf4f7f2,roughness:.45,flatShading:true})));
+  ball.add(new THREE.LineSegments(new THREE.EdgesGeometry(ig),new THREE.LineBasicMaterial({color:0x1b2c22})));
+  const pg=new THREE.CircleGeometry(.36,5),pm=new THREE.MeshBasicMaterial({color:0x0c1410,side:THREE.DoubleSide}),vp=new THREE.IcosahedronGeometry(1,0).attributes.position,seen=[];
+  for(let i=0;i<vp.count;i++){
+    const p=new THREE.Vector3().fromBufferAttribute(vp,i);
+    if(seen.some(q=>q.distanceTo(p)<.01))continue;seen.push(p);
+    const m=new THREE.Mesh(pg,pm);m.position.copy(p).multiplyScalar(1.015);m.lookAt(p.clone().multiplyScalar(2));ball.add(m);
+  }
+  sc.add(ball);
+  // Saha çizgileri
+  const pitch=new THREE.Group(),lm=new THREE.LineBasicMaterial({color:0xcfe9d8,transparent:true,opacity:.35});
+  const ln=pts=>pitch.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts.map(a=>new THREE.Vector3(a[0],a[1],0))),lm));
+  const W=7,H=4.5,rect=(x1,y1,x2,y2)=>ln([[x1,y1],[x2,y1],[x2,y2],[x1,y2],[x1,y1]]);
+  rect(-W,-H,W,H);ln([[0,-H],[0,H]]);rect(-W,-1.8,-W+2.2,1.8);rect(W-2.2,-1.8,W,1.8);
+  const cc=[];for(let i=0;i<=64;i++)cc.push([Math.cos(i/64*Math.PI*2)*1.4,Math.sin(i/64*Math.PI*2)*1.4]);ln(cc);
+  pitch.rotation.x=-Math.PI/2.35;pitch.position.set(0,-2.4,-3);sc.add(pitch);
+  // Stadyum ışığı tozu
+  const N=110,pa=new Float32Array(N*3);
+  for(let i=0;i<N;i++){pa[i*3]=(Math.random()-.5)*14;pa[i*3+1]=(Math.random()-.5)*8;pa[i*3+2]=(Math.random()-.5)*8-1}
+  const dg=new THREE.BufferGeometry();dg.setAttribute("position",new THREE.BufferAttribute(pa,3));
+  const dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0xffe2a0,size:.045,transparent:true,opacity:.6,depthWrite:false}));sc.add(dust);
+  const tgt=()=>{const m=innerWidth<700;return GL.mode==="game"?{x:m?1.9:3.9,y:m?2.45:2.3,s:m?.4:.5}:{x:m?0:3.4,y:m?-2.3:.1,s:m?.85:1.1}};
+  const g0=tgt();GL.bx=g0.x;GL.by=g0.y;GL.s=g0.s;
+  function step(dt,t,snap){
+    const g=tgt(),k=snap?1:1-Math.exp(-dt*3.5);
+    GL.bx+=(g.x-GL.bx)*k;GL.by+=(g.y-GL.by)*k;GL.s+=(g.s-GL.s)*k;
+    GL.kick*=Math.exp(-dt*2.2);GL.bad*=Math.exp(-dt*3);GL.win*=Math.exp(-dt*1.4);
+    ball.position.set(GL.bx+Math.sin(t*55)*GL.bad*.18,GL.by+(snap?0:Math.sin(t*1.4)*.12)+GL.kick*.5,GL.kick*1.6);
+    ball.scale.setScalar(GL.s*(1+GL.win*.25+GL.kick*.2));
+    ball.rotation.y+=dt*(.5+GL.kick*6+GL.win*5);ball.rotation.x+=dt*.2;
+    sun.intensity=1.6+GL.win*2.5;rim.color.setHex(GL.bad>.05?0xe5534b:0x7CFFB0);
+    const a=dg.attributes.position.array;
+    for(let i=0;i<N;i++){a[i*3+1]+=dt*.15;if(a[i*3+1]>4)a[i*3+1]=-4}
+    dg.attributes.position.needsUpdate=true;dust.rotation.y+=dt*.03;
+    cam.position.x=GL.mx*.6;cam.position.y=1.6-GL.my*.4;cam.lookAt(0,0,0);
+  }
+  let last=0;
+  const loop=now=>{GL.raf=requestAnimationFrame(loop);const t=now/1000,dt=Math.min(t-last,.05);last=t;step(dt,t,false);r.render(sc,cam)};
+  GL.play=()=>{if(!GL.raf&&!GL.reduced&&!document.hidden){last=performance.now()/1000;GL.raf=requestAnimationFrame(loop)}};
+  GL.stop=()=>{cancelAnimationFrame(GL.raf);GL.raf=0};
+  GL.snap=()=>{step(0,0,true);r.render(sc,cam)};
+  const resize=()=>{r.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();if(!GL.raf)GL.snap()};
+  let rz=0;window.addEventListener("resize",()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(resize)});
+  window.addEventListener("pointermove",e=>{GL.mx=e.clientX/innerWidth-.5;GL.my=e.clientY/innerHeight-.5},{passive:true});
+  document.addEventListener("visibilitychange",()=>document.hidden?GL.stop():GL.play());
+  window.matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change",e=>{GL.reduced=e.matches;if(e.matches){GL.stop();GL.snap()}else GL.play()});
+  GL.dispose=()=>{
+    GL.stop();GL.ready=false;
+    sc.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>m.dispose())});
+    r.dispose();
+  };
+  window.addEventListener("pagehide",e=>{if(!e.persisted)GL.dispose()});
+  GL.ready=true;document.body.classList.add("gl-on");resize();GL.play();
+}
+function loadThree(){
+  const c=navigator.connection;if(c&&c.saveData)return; // veri tasarrufu: 3D yüklenmez
+  const sc=document.createElement("script");sc.async=true;
+  sc.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
+  sc.onload=initGL;sc.onerror=()=>console.info("three.js yüklenemedi, 3D efekt olmadan devam ediliyor.");
+  document.head.appendChild(sc);
+}
+/* Kartlarda hafif 3D eğim (yalnızca fare olan cihazlarda) */
+if(window.matchMedia("(hover:hover)").matches)document.querySelectorAll(".card").forEach(c=>{
+  c.addEventListener("pointermove",e=>{if(reduceMotion())return;const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform="perspective(600px) rotateY("+x*10+"deg) rotateX("+(-y*10)+"deg) translateY(-3px)"});
+  c.addEventListener("pointerleave",()=>{c.style.transform=""});
+});
+
+/* ===== ARKADAŞINLA OYNA (Socket.IO istemcisi) =====
+   Sunucu yetkilidir: gizli oyuncu, sıra, süre ve karşılaştırma sonuçları sunucudan gelir; istemci yalnızca gösterir.
+   MP_SERVER: boş bırakırsan sayfayı sunan sunucu kullanılır (aynı origin). Siteyi GitHub Pages’te, sunucuyu başka yerde
+   barındırıyorsan tam adresi yaz, örn. "https://kbf-sunucu.onrender.com" (sunucuda CORS_ORIGIN ortam değişkenini de ayarla). */
+const MP_SERVER="";
+const MP={on:false,sock:null,seat:-1,code:"",token:"",st:null,off:0,saved:null,prevLen:0,prevHints:0,msg:"",msgUntil:0,tick:0};
+const mpSave=()=>{try{sessionStorage.setItem("kbf_mp",JSON.stringify({code:MP.code,token:MP.token,nick:$("mpNick").value}))}catch(e){}};
+const mpLoad=()=>{try{return JSON.parse(sessionStorage.getItem("kbf_mp"))}catch(e){return null}};
+const mpClear=()=>{try{sessionStorage.removeItem("kbf_mp")}catch(e){}};
+const mpErr=t=>{$("mpErr").textContent=t||""};
+function loadIO(){return new Promise((res,rej)=>{
+  if(window.io)return res();
+  if(!MP_SERVER&&/github\.io$/.test(location.hostname))return rej(new Error("Çok oyunculu mod için sunucu adresi ayarlanmamış (MP_SERVER)."));
+  const sc=document.createElement("script");sc.src=MP_SERVER+"/socket.io/socket.io.js";sc.onload=res;sc.onerror=()=>rej(new Error("Oyun sunucusuna ulaşılamadı."));document.head.appendChild(sc);
+})}
+async function mpConnect(){
+  if(MP.sock)return;
+  await loadIO();
+  const so=MP.sock=window.io(MP_SERVER||undefined,{reconnection:true});
+  so.on("connect",()=>{const s=mpLoad();if(s&&s.code)so.emit("room:resume",{code:s.code,token:s.token},r=>{if(r&&r.ok)setSeat(r);else mpClear()})});
+  so.on("room:state",mpState);so.on("game:event",mpEvent);
+  so.on("room:closed",m=>{mpLeave(true);mpErr((m&&m.message)||"Oda kapatıldı.");$("lb").classList.add("show")});
+  so.on("disconnect",()=>mpNotice("Bağlantı koptu, yeniden bağlanılıyor…",60000));
+}
+function setSeat(r){MP.seat=r.seat;MP.code=r.code;MP.token=r.token;mpSave()}
+const nickVal=()=>($("mpNick").value.trim()||"Oyuncu");
+async function mpCreate(){mpErr("");try{await mpConnect()}catch(e){return mpErr(e.message)}
+  MP.sock.emit("room:create",{nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Oda açılamadı.");setSeat(r)})}
+async function mpJoin(){mpErr("");const code=$("mpCode").value.trim().toUpperCase();if(code.length<6)return mpErr("6 haneli oda kodunu gir.");
+  try{await mpConnect()}catch(e){return mpErr(e.message)}
+  MP.sock.emit("room:join",{code,nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Odaya katılınamadı.");setSeat(r)})}
+function showWait(st){
+  $("lbForm").hidden=true;$("lbWait").hidden=false;$("mpCodeShow").textContent=st.code;
+  if(!$("md").classList.contains("show"))$("lb").classList.add("show");
+}
+function mpState(st){
+  MP.st=st;MP.off=st.serverNow-Date.now();
+  if(st.phase==="lobby")return showWait(st);
+  if(!MP.on)mpEnter();
+  renderMP();
+}
+function mpEnter(){
+  MP.saved={secret,guesses,hints,over};MP.on=true;MP.prevLen=0;MP.prevHints=0;
+  document.body.classList.add("mp-on");$("mpbar").hidden=false;
+  $("lb").classList.remove("show");$("md").classList.remove("show");closeList();show("game");
+  clearInterval(MP.tick);MP.tick=setInterval(mpTick,100);
+}
+function mpLeave(skipEmit){
+  if(MP.sock&&!skipEmit&&MP.code)MP.sock.emit("room:leave");
+  mpClear();clearInterval(MP.tick);MP.code="";MP.seat=-1;MP.st=null;
+  if(MP.on){
+    MP.on=false;document.body.classList.remove("mp-on");$("mpbar").hidden=true;fx="";
+    if(MP.saved){({secret,guesses,hints,over}=MP.saved);MP.saved=null}else{guesses=[];hints=[]}
+    $("q").disabled=!!over;$("go").disabled=false;$("q").placeholder="Futbolcu veya kulüp adı yaz…";render();
+  }
+  $("me").classList.remove("show");$("lb").classList.remove("show");$("lbForm").hidden=false;$("lbWait").hidden=true;
+  if(curView==="game")show("home");
+}
+function mpNotice(t,ms){MP.msg=t;MP.msgUntil=Date.now()+(ms||3500);renderMsg();setTimeout(renderMsg,(ms||3500)+60)}
+function renderMsg(){
+  const st=MP.st;if(!MP.on||!st)return;
+  let t="";
+  if(Date.now()<MP.msgUntil)t=MP.msg;
+  else if(st.phase==="playing")t=st.turnSeat===MP.seat?"Sıra sende. Süre dolmadan bir futbolcu seç.":(st.players[st.turnSeat]?st.players[st.turnSeat].nick:"Rakip")+" tahmin yapıyor…";
+  else if(st.phase==="roundEnd"&&st.reveal)t="Gizli oyuncu: "+st.reveal.name+" ("+st.reveal.club+"). Yeni tur başlıyor…";
+  $("mpmsg").textContent=t;
+}
+function mpGuess(i){
+  const st=MP.st,p=P[i];
+  if(!st||!p)return;
+  if(st.phase!=="playing"||st.turnSeat!==MP.seat)return mpNotice("Şu an sıra sende değil.");
+  closeList();$("q").value="";
+  MP.sock.emit("game:guess",{name:p.name},r=>{if(r&&!r.ok)mpNotice(r.error)});
+}
+function mpEvent(e){
+  const st=MP.st,nm=s=>(st&&st.players[s]?st.players[s].nick:"Rakip");
+  if(e.type==="guess"){fx="bad";runFx();sceneFx("bad");mpNotice(nm(e.seat)+" yanlış tahmin etti: "+e.name)}
+  else if(e.type==="timeout"){mpNotice("Süre doldu! Sıra "+nm(1-e.seat)+"’de.")}
+  else if(e.type==="roundWin"){fx="win";sceneFx("win");mpNotice(nm(e.seat)+" doğru bildi: "+e.name+" (+1 puan)",4000)}
+  else if(e.type==="roundVoid"){mpNotice("Tur puansız bitti. Gizli oyuncu: "+e.name,4000)}
+  else if(e.type==="roundStart"&&e.round>1){mpNotice("Yeni tur başladı. İlk sıra: "+nm(e.seat))}
+  else if(e.type==="playerLeft"){mpNotice(nm(e.seat)+" bağlantısı koptu, geri dönmesi bekleniyor…",6000)}
+  else if(e.type==="playerBack"){mpNotice(nm(e.seat)+" geri döndü.")}
+}
+function mpTick(){
+  const st=MP.st;if(!st)return;
+  if(st.phase==="playing"&&st.deadline){
+    const rem=Math.max(0,st.deadline-(Date.now()+MP.off));
+    $("tmr").textContent=Math.ceil(rem/1000);$("tfill").style.width=(rem/st.turnMs*100)+"%";$("tbar").classList.toggle("low",rem<=5000);
+  }else{$("tmr").textContent="—";$("tfill").style.width="0%";$("tbar").classList.remove("low")}
+}
+function renderMP(){
+  const st=MP.st,me=MP.seat,mine=st.phase==="playing"&&st.turnSeat===me;
+  guesses=st.guesses.map(r=>P.find(p=>mkey(p.name)===mkey(r.name))).filter(Boolean); // arama önerilerinden elenir
+  let h='<div class="hd">Oyuncu</div><div class="hd">Kulüp</div><div class="hd">Uyruk</div><div class="hd">Mevki</div><div class="hd">Yaş</div><div class="hd">Forma</div>';
+  if(!st.guesses.length)h+='<div class="empty">Henüz tahmin yok. İlk sıradaki oyuncu bir futbolcu seçsin.</div>';
+  for(let k=st.guesses.length-1;k>=0;k--){
+    const g=st.guesses[k],c=g.c,fresh=k===st.guesses.length-1&&st.guesses.length>MP.prevLen,who=st.players[g.seat]?st.players[g.seat].nick:"";
+    h+=`<div class="row ${fresh?"fresh":""}"><div class="c n ${fresh?(g.ok?"win":"bad"):""}">${esc(g.name)}<small>${esc(who)}</small></div><div class="c ${c.club}" data-l="Kulüp">${esc(g.club)}<small>${esc(g.league)}</small></div><div class="c ${c.nat}" data-l="Uyruk">${esc(g.nats.join(" / "))}</div><div class="c ${c.pos}" data-l="Mevki">${esc(g.pozisyon)}</div><div class="c ${c.age}" data-l="Yaş">${g.age}<span class="arr">${c.ageA}</span></div><div class="c ${c.num}" data-l="Forma">${g.num===null||g.num===undefined?"—":g.num}<span class="arr">${c.numA}</span></div></div>`;
+  }
+  $("grid").innerHTML=h;
+  let l="";
+  st.hints.forEach((t,i)=>{l+=`<li class="${i===st.hints.length-1&&st.hints.length>MP.prevHints?"new":""}"><b>İpucu ${i+1}</b>${esc(t)}</li>`});
+  if(st.hints.length<st.hintTotal&&st.phase==="playing")l+='<li class="lock">Bir sonraki yanlış tahminde yeni ipucu açılacak.</li>';
+  $("hints").innerHTML=l;
+  [0,1].forEach(i=>{
+    const p=st.players[i],turn=st.phase==="playing"&&st.turnSeat===i;
+    $("pc"+i).className="pc"+(turn?" turn":"")+(p&&!p.connected?" off":"");
+    $("pc"+i).innerHTML=p?`<span>${esc(p.nick)}${i===me?" (Sen)":""}</span><b>${p.score}</b><small>${!p.connected?"Bağlantı yok":turn?"Sırada":"İlk "+st.target+" puan"}</small>`:"<span>Bekleniyor…</span><b>–</b>";
+  });
+  $("mproom").textContent="Oda "+st.code;
+  $("q").disabled=!mine;$("go").disabled=!mine;
+  $("q").placeholder=mine?"Futbolcu veya kulüp adı yaz…":"Rakibin sırası…";
+  if(!mine)closeList();
+  renderMsg();mpTick();
+  const end=st.phase==="ended";
+  if(end){
+    const won=st.winnerSeat===me,a=st.players[0],b=st.players[1];
+    $("meBox").className="modal "+(won?"w":"l");$("meT").textContent=won?"Maçı kazandın! 🏆":"Maçı kaybettin";
+    $("meN").textContent=(st.players[st.winnerSeat]?st.players[st.winnerSeat].nick:"")+" kazandı";
+    $("meS").textContent="Skor: "+(a?a.nick:"")+" "+(a?a.score:0)+" – "+(b?b.score:0)+" "+(b?b.nick:"")+(st.reveal?" · Son gizli oyuncu: "+st.reveal.name:"")+(st.note?" · "+st.note:"");
+    const opp=st.rematch[1-me],mineR=st.rematch[me],oppGone=!st.players[1-me]||!st.players[1-me].connected;
+    $("meAgain").disabled=mineR||oppGone;
+    $("meAgain").textContent=oppGone?"Rakip ayrıldı":mineR?"Rakip bekleniyor…":opp?"Rakip hazır – Tekrar Oyna":"Tekrar Oyna";
+  }
+  $("me").classList.toggle("show",end);
+  MP.prevLen=st.guesses.length;MP.prevHints=st.hints.length;
+}
+function openLobby(){$("md").classList.remove("show");$("lb").classList.add("show");const s=mpLoad();if(s&&s.nick&&!$("mpNick").value)$("mpNick").value=s.nick;$("mpNick").focus()}
+async function mpCopy(t,btn){
+  try{await navigator.clipboard.writeText(t)}catch(e){prompt("Kopyala:",t);return}
+  const o=btn.textContent;btn.textContent="Kopyalandı ✓";setTimeout(()=>{btn.textContent=o},1600);
+}
+$("mSolo").addEventListener("click",()=>{$("md").classList.remove("show");startSolo()});
+$("mFriend").addEventListener("click",openLobby);
+$("mX").addEventListener("click",()=>$("md").classList.remove("show"));
+$("lbX").addEventListener("click",()=>$("lb").classList.remove("show"));
+$("mpCreate").addEventListener("click",mpCreate);
+$("mpJoin").addEventListener("click",mpJoin);
+$("mpCode").addEventListener("keydown",e=>{if(e.key==="Enter")mpJoin()});
+$("mpCancel").addEventListener("click",()=>mpLeave());
+$("mpCopyCode").addEventListener("click",e=>mpCopy(MP.code,e.currentTarget));
+$("mpCopyLink").addEventListener("click",e=>mpCopy(location.origin+location.pathname+"?oda="+MP.code,e.currentTarget));
+$("meAgain").addEventListener("click",()=>{if(MP.sock)MP.sock.emit("room:rematch")});
+$("meNew").addEventListener("click",()=>{mpLeave();openLobby()});
+$("md").addEventListener("click",e=>{if(e.target===$("md"))$("md").classList.remove("show")});
+function mpInit(){
+  const q=new URLSearchParams(location.search).get("oda");
+  if(q&&/^[A-Za-z0-9]{6}$/.test(q)){$("mpCode").value=q.toUpperCase();openLobby();mpErr("Davet kodu girildi. Takma adını yazıp Katıl’a bas.")}
+  else if(mpLoad())mpConnect().catch(()=>{}); // sayfa yenilendiyse odaya geri dön
+}
+
+/* ===== Başlangıç: önce giriş ekranı ===== */
+consent=readC();
+if(consent)applyConsent();else $("cb").hidden=false;
+show("home");
+loadExternal();mpInit();
+(window.requestIdleCallback||function(f){setTimeout(f,400)})(loadThree);
+</script>
+</body>
+</html>
