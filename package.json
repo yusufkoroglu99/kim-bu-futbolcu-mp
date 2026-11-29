@@ -1,0 +1,18 @@
+{
+  "name": "kim-bu-futbolcu-server",
+  "version": "1.0.0",
+  "description": "Kim Bu Futbolcu? - Arkadaşınla Oyna (Express + Socket.IO)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}
