@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0c1410">
-<title>Kim Bu Futbolcu? – Ücretsiz Futbolcu Tahmin Oyunu</title>
-<meta name="description" content="Büyük 4 lig ve Süper Lig yıldızlarından gizli futbolcuyu 8 tahminde bul. Kulüp, uyruk, mevki, yaş ve forma numarası ipuçlarıyla ücretsiz Türkçe futbolcu tahmin oyunu.">
+<title>Maç Günü – Ücretsiz Futbol Oyunları</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231f9d55'/%3E%3Cstop offset='1' stop-color='%230c1410'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cg fill='none' stroke='%23e9f3ec' stroke-width='2.5' opacity='.9'%3E%3Crect x='9' y='14' width='46' height='36' rx='3'/%3E%3Cline x1='32' y1='14' x2='32' y2='50'/%3E%3Ccircle cx='32' cy='32' r='7'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d99a1c'/%3E%3C/svg%3E">
+<meta name="application-name" content="Maç Günü">
+<meta name="description" content="Maç Günü: ücretsiz futbol oyunları. Kim Bu Futbolcu? ve Yüzde Avı ile tek başına ya da arkadaşınla online oyna.">
 <link rel="canonical" href="https://yusufkoroglu99.github.io/kim-bu-futbolcu/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Kim Bu Futbolcu?">
-<meta property="og:title" content="Kim Bu Futbolcu? – Ücretsiz Futbolcu Tahmin Oyunu">
+<meta property="og:site_name" content="Maç Günü">
+<meta property="og:title" content="Maç Günü – Ücretsiz Futbol Oyunları">
 <meta property="og:description" content="Gizli futbolcuyu 8 tahminde bul! Her yanlışta yeni bir ipucu açılır.">
 <meta property="og:url" content="https://yusufkoroglu99.github.io/kim-bu-futbolcu/">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Maç Günü – Ücretsiz Futbol Oyunları">
 <meta name="author" content="Yusuf Köroğlu">
 <!-- ADSENSE (1/3) DOĞRULAMA KODU:
      Yöntem A (önerilen, çerez onayına uyumlu): Aşağıdaki JS bölümünde ADSENSE_CLIENT değişkenine kendi yayıncı kimliğini
@@ -215,7 +218,7 @@ input,select,textarea{font-size:16px}
 /* ===== 3D katman, geçişler, tipografi ===== */
 #gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;transition:opacity .6s ease}
 body[data-mode="home"] #gl{opacity:.95}
-body[data-mode="game"] #gl{opacity:.4}
+body[data-mode="game"] #gl,body[data-mode="game2"] #gl{opacity:.4}
 .wrap{position:relative;z-index:1}
 body.gl-on .hero .ball{display:none}
 .hero{position:relative}
@@ -258,21 +261,73 @@ body.mp-on #skip,body.mp-on .bar{display:none}
 .mpmsg{grid-column:1/-1;text-align:center;min-height:1.4em;color:var(--tx);font-weight:600}
 .code{font-size:clamp(38px,12vw,56px);font-weight:800;letter-spacing:8px;text-align:center;color:var(--ac);margin:4px 0 14px;font-variant-numeric:tabular-nums}
 @media (max-width:640px){.mpbar{grid-template-columns:1fr 1fr}.mid{grid-column:1/-1;order:3}.pc b{font-size:34px}.mpmsg{order:4}}
+/* ===== Ana sayfa oyun kartları + 2. oyun ===== */
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin:6px 0 26px}
+.gcard{display:flex;flex-direction:column;gap:10px;padding:22px;text-align:left;position:relative;overflow:hidden;transform-style:preserve-3d}
+.gcard::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.14),transparent 40%);pointer-events:none}
+.gcard::after{content:"";position:absolute;right:-30px;bottom:-30px;width:130px;height:130px;border-radius:50%;border:10px solid rgba(124,255,176,.10)}
+.gcard.g2c::after{border-color:rgba(217,154,28,.18)}
+.gcard .gn{display:inline-block;align-self:flex-start;background:var(--ac);color:var(--ac2);font-weight:800;border-radius:999px;padding:2px 12px;font-size:14px}
+.gcard.g2c .gn{background:var(--am);color:var(--amt)}
+.gcard b{font-size:28px;line-height:1.05;margin:0;color:var(--tx)}
+.gcard>span:not(.gn){flex:1;font-size:17px}
+.gcard .btn{margin-top:6px;width:100%}
+.sec{text-align:center;font-size:22px;margin:4px 0 0;color:var(--mu)}
+.g2pk.on{background:var(--ac);color:var(--ac2)}
+.g2q{background:var(--gl);border:1px solid var(--gb);border-radius:16px;padding:14px 16px;margin:0 0 12px;box-shadow:var(--sh);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.g2q small{color:var(--am);font-weight:700;text-transform:uppercase;letter-spacing:.6px}
+.g2q h2{margin:4px 0 0;font-size:clamp(20px,4.6vw,28px);line-height:1.2;overflow-wrap:anywhere}
+.g2board{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:8px}
+.g2i{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:10px;min-height:52px;padding:8px 14px;border-radius:12px;background:var(--gl);border:1px solid var(--gb);font-weight:700;font-size:19px;color:var(--mu);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.g2i .rk{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--panel2);color:var(--tx);font-size:15px}
+.g2i b{color:var(--ac);font-size:22px;min-width:2ch;text-align:right}
+.g2i.on{background:var(--gr);border-color:var(--gr);color:var(--grt)}
+.g2i.on.fresh{animation:flipIn .5s cubic-bezier(.2,.8,.2,1) both,glowWin .9s ease-out}
+.g2i.on b,.g2i.on .rk{color:var(--grt)}
+.g2i.on .rk{background:rgba(255,255,255,.22)}
+.g2i.miss{border-style:dashed;opacity:.8;color:var(--tx);animation:slideIn .4s ease both}
+.g2msg{min-height:1.5em;text-align:center;font-weight:700;margin:4px 0 10px}
+.g2shake{animation:shake .5s ease}
+#g2Lives{color:var(--bad);font-size:22px;letter-spacing:2px}
+#g2Next{width:100%;max-width:420px;display:block;margin:6px auto 0}
+#g2Sum{padding-left:20px}#g2Sum li{margin:8px 0}
+@media (max-width:640px){#game2{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}.g2i{font-size:18px}.gcard b{font-size:26px}}
+/* ===== Oyun içi kurallar paneli ===== */
+.rules{background:var(--gl);border:1px solid var(--gb);border-radius:16px;padding:4px 16px;margin:0 0 12px;box-shadow:var(--sh);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.rules summary{min-height:48px;display:flex;align-items:center;cursor:pointer;font-weight:700;font-size:18px;touch-action:manipulation}
+.rules[open] summary{border-bottom:1px solid var(--gb);margin-bottom:8px}
+.rules h3{color:var(--ac);font-size:18px;margin:12px 0 4px}
+.rules li,.rules p{color:var(--mu);line-height:1.5;font-size:17px}
+.rules ul{padding-left:20px;margin:6px 0}
+.rules .cards{margin:10px 0}
+/* ===== Yüzde Avı: sıralı tarama animasyonu ===== */
+@keyframes scanPulse{0%,100%{transform:none}50%{background:rgba(124,255,176,.3);border-color:var(--ac);transform:translateX(5px)}}
+@keyframes scanBad{0%{background:var(--bad);color:#fff;transform:translateX(0)}25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}100%{background:rgba(229,83,75,.28);border-color:var(--bad);transform:translateX(0)}}
+.g2i.scan{animation:scanPulse .24s ease both}
+.g2i.scanbad{animation:scanBad .4s ease both}
+#g2Form.busy .btn{opacity:.6;pointer-events:none}
+body.fh-on #g2Top .bar{display:none}
+#g2Form.busy .sbox{opacity:.65}
+.g2i .tx small{color:inherit;opacity:.75;font-weight:600;font-size:13px}
+/* ===== Marka / logo ===== */
+.logo{width:76px;height:76px;display:block;margin:0 auto 4px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.4));animation:logoIn .7s cubic-bezier(.2,.8,.2,1) both}
+.logo.sm{width:22px;height:22px;display:inline-block;vertical-align:-5px;margin:0 8px 0 0;filter:none;animation:none}
+.hero .tag{display:block;color:var(--am);font-weight:700;letter-spacing:4px;text-transform:uppercase;font-size:14px;margin:2px 0 10px}
+@keyframes logoIn{from{opacity:0;transform:scale(.7) rotate(-8deg)}to{opacity:1;transform:none}}
+body.fh-on #g2Next{display:none!important}
 </style>
 </head>
 <body data-mode="home">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mg-logo" viewBox="0 0 64 64"><defs><linearGradient id="mgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f9d55"/><stop offset="1" stop-color="#0c1410"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="url(#mgg)"/><g fill="none" stroke="#e9f3ec" stroke-width="2.5" opacity=".9"><rect x="9" y="14" width="46" height="36" rx="3"/><line x1="32" y1="14" x2="32" y2="50"/><circle cx="32" cy="32" r="7"/></g><circle cx="32" cy="32" r="5" fill="#d99a1c"/></symbol></svg>
 <canvas id="gl" aria-hidden="true"></canvas>
 <div class="wrap">
 <section id="home" aria-label="Karşılama ekranı">
-<div class="hero"><svg class="pl" viewBox="0 0 400 240" aria-hidden="true"><rect x="4" y="4" width="392" height="232"/><line x1="200" y1="4" x2="200" y2="236"/><circle cx="200" cy="120" r="38"/><rect x="4" y="68" width="62" height="104"/><rect x="334" y="68" width="62" height="104"/></svg><div class="ball" aria-hidden="true">⚽</div>
-<h1>Kim Bu Futbolcu?</h1>
-<p>Hoş geldin! Gizli futbolcuyu 8 tahminde bul. Her yanlış tahminde renk ve oklarla yaklaşırsın, üstüne Oyuncu Dosyası’nda yeni bir ipucu açılır.</p>
-<div class="hbtns"><button class="btn big" id="play" type="button">Oyna</button></div></div>
-<div class="cards">
-<div class="card"><b>1. Tahmin et</b><span>Arama kutusuna bir futbolcu yaz, listeden seç.</span></div>
-<div class="card"><b>2. Renkleri oku</b><span>Yeşil tam eşleşme, sarı aynı lig, gri farklı demektir.</span></div>
-<div class="card"><b>3. Oklara bak</b><span>Yaş ve forma numarasında ↑ gizli oyuncunun daha büyük, ↓ daha küçük olduğunu gösterir.</span></div>
-<div class="card"><b>4. İpucu aç</b><span>Her yanlışta Oyuncu Dosyası’na yeni bir bilgi eklenir.</span></div>
+<div class="hero"><svg class="pl" viewBox="0 0 400 240" aria-hidden="true"><rect x="4" y="4" width="392" height="232"/><line x1="200" y1="4" x2="200" y2="236"/><circle cx="200" cy="120" r="38"/><rect x="4" y="68" width="62" height="104"/><rect x="334" y="68" width="62" height="104"/></svg><svg class="logo" aria-hidden="true"><use href="#mg-logo"/></svg>
+<h1>Maç Günü</h1><span class="tag">Futbol oyunları</span>
+<p>Hoş geldin! Aşağıdan bir oyun seç: gizli futbolcuyu bul ya da 100 kişinin en çok verdiği cevapları tahmin et.</p></div>
+<div class="games">
+<article class="card gcard"><span class="gn">1. Oyun</span><b>Kim Bu Futbolcu?</b><span>Gizli futbolcuyu 8 tahminde bul. Her yanlışta renk, ok ve yeni bir ipucu. Tek başına ya da arkadaşınla sırayla oyna.</span><button class="btn big" id="play" type="button">Oyna</button></article>
+<article class="card gcard g2c"><span class="gn">2. Oyun</span><b>Yüzde Avı</b><span>100 kişiye sorduk: en çok verilen 5 cevabı bul. 3 hakkın var, her doğru cevap yüzdesi kadar puan getirir.</span><button class="btn big" id="play2" type="button">Oyna</button></article>
 </div>
 <div class="chips" aria-label="Oturum istatistikleri"><span>Oynanan <b id="hP">0</b></span><span>Kazanılan <b id="hW">0</b></span><span>Seri <b id="hS">0</b></span><span>Havuz <b id="hN">0</b> oyuncu</span></div>
 <!-- ===== REKLAM ALANI 1: GİRİŞ EKRANI ALTI (yatay) ===== ADSENSE (2/3): Yatay/duyarlı reklam birimi.
@@ -281,11 +336,53 @@ body.mp-on #skip,body.mp-on .bar{display:none}
      Elle kod yapıştırmak isterseniz bu div’in içindeki yer tutucuyu silip AdSense’in verdiği <ins class="adsbygoogle"> kodunu koyun. -->
 <div class="ad-slot" data-ad-unit="" aria-label="Reklam alanı"><div class="ad-ph">Reklam alanı (yatay, duyarlı)</div></div>
 </section>
+<div id="game2" hidden>
+<header><h1>Yüzde Avı<small>100 kişiye sorduk, en çok verilen 5 cevabı bul</small></h1>
+<div class="btns"><button class="btn alt" id="g2Home" type="button">Ana Sayfa</button></div></header>
+<div class="mpbar" id="fhbar" hidden>
+<div class="pc" id="fp0"></div>
+<div class="mid"><div class="tmr" id="ftmr" aria-label="Kalan süre">30</div><div class="tbar" id="ftbar"><i id="ftfill"></i></div><small id="froom"></small></div>
+<div class="pc" id="fp1"></div>
+<div class="mpmsg" id="fmsg" role="status" aria-live="polite"></div>
+</div>
+<details class="rules" id="rules2" open><summary>Nasıl oynanır? Kurallar</summary>
+<h3>Kurallar ve puanlama</h3>
+<ul><li>Her oyun 5 sorudan oluşur. Her sorunun 5 gizli cevabı vardır ve cevapların puanları toplam 100’dür.</li>
+<li>Cevabı yazıp gönder. Doğruysa cevap açılır ve yüzdesi kadar puan alırsın; yanlışsa 3 haktan biri gider. Büyük/küçük harf, Türkçe karakter ve küçük yazım hataları sorun olmaz.</li>
+<li>Tüm cevapları bulursan ya da hakların biterse soru kapanır; kalan cevaplar gösterilir. “Pas” dersen soru hak kaybetmeden kapanır.</li>
+<li>Daha önce sorulan sorular tarayıcında hatırlanır ve tüm sorular bitene kadar tekrar gelmez.</li></ul>
+</details>
+<section class="file" id="g2Intro"><h2>Oyuna hazır mısın?</h2>
+<p style="color:var(--mu)">5 soru, her soruda 3 hak. Cevabın puanı, ankette o cevabı veren kişi yüzdesidir.</p>
+<p id="g2Info" style="color:var(--mu);text-align:center"></p>
+<div class="hbtns"><button class="btn big" id="g2Start" type="button">Başla</button></div></section>
+<div id="g2Top" hidden><div class="bar"><span id="g2Round"></span><span id="g2Lives" aria-label="Kalan hak"></span><span class="stat" id="g2Score"></span></div>
+<div class="g2q"><small id="g2Cat"></small><h2 id="g2Q"></h2></div></div>
+<form class="search" id="g2Form" autocomplete="off" hidden><div class="sbox"><input id="g2In" type="text" role="combobox" aria-autocomplete="list" aria-controls="g2Sug" enterkeyhint="send" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="40" placeholder="Cevabını yaz…" aria-label="Cevap"><button class="btn" type="submit">Gönder</button><button class="btn alt" id="g2Pass" type="button">Pas</button></div><div class="list" id="g2Sug" role="listbox" hidden></div></form>
+<div id="g2Board" hidden><ol class="g2board" id="g2List"></ol><div class="g2msg" id="g2Msg" role="status" aria-live="polite"></div><button class="btn big" id="g2Next" type="button" hidden>Sonraki soru</button></div>
+<section class="file" id="g2End" hidden><h2>Oyun bitti</h2><div class="pn" id="g2Total" style="text-align:center;font-size:44px;font-weight:800;color:var(--ac)"></div><p id="g2Best" style="text-align:center;color:var(--mu)"></p><ol id="g2Sum"></ol>
+<div class="btns" style="margin-top:14px"><button class="btn" id="g2Again" type="button">Tekrar Oyna</button><button class="btn alt" id="g2Back" type="button">Ana Sayfaya Dön</button></div></section>
+</div>
 <div id="game" hidden>
 <header>
 <h1>Kim Bu Futbolcu?<small>Büyük 4 lig ve yıldızlar · 8 tahmin hakkın var</small></h1>
 <div class="btns"><button class="btn alt" id="homeBtn" type="button">Ana Sayfa</button><button class="btn alt" id="skip" type="button">Yeni oyuncu</button></div>
 </header>
+<details class="rules" id="rules1"><summary>Nasıl oynanır? Kurallar</summary>
+<div class="cards">
+<div class="card"><b>1. Tahmin et</b><span>Arama kutusuna bir futbolcu yaz, listeden seç.</span></div>
+<div class="card"><b>2. Renkleri oku</b><span>Yeşil tam eşleşme, sarı aynı lig, gri farklı demektir.</span></div>
+<div class="card"><b>3. Oklara bak</b><span>Yaş ve forma numarasında ↑ gizli oyuncunun daha büyük, ↓ daha küçük olduğunu gösterir.</span></div>
+<div class="card"><b>4. İpucu aç</b><span>Her yanlışta Oyuncu Dosyası’na yeni bir bilgi eklenir.</span></div>
+</div>
+<h3>Kim Bu Futbolcu? kuralları</h3>
+<ul><li>Her turda havuzdan rastgele ve daha önce sorulmamış bir futbolcu seçilir; havuz bitene kadar aynı oyuncu tekrar gelmez.</li>
+<li>Toplam 8 tahmin hakkın var. Gizli oyuncuyu bulursan tur kazanılır, hakların biterse kaybedilir.</li>
+<li>Kulüp: aynı kulüp yeşil, aynı ligdeki başka kulüp sarı, farklı lig gridir. Uyruk ve mevki aynıysa yeşil, değilse gridir.</li>
+<li>Yaş ve forma numarası eşitse yeşildir; değilse ok, gizli oyuncunun değerinin büyük (↑) ya da küçük (↓) olduğunu söyler.</li></ul>
+<h3>Puan ve ipucu mantığı</h3>
+<p>Oyunda ayrı bir puan tablosu yok; başarıyı oturum istatistiklerinden izlersin: oynanan tur, kazanılan tur ve üst üste kazanma serisi. Her yanlış tahmin Oyuncu Dosyası’nda yeni bir ipucu açar (en fazla 7). Ne kadar az tahminde bilirsen o kadar az ipucuna ihtiyaç duymuş olursun. İpuçları önce oyuncunun kariyerinden bir ayrıntı verir, sonra isim uzunluğu, soyadı harfi, doğum yılı aralığı, lig ve baş harfler gibi daha doğrudan bilgilere geçer.</p>
+</details>
 <div class="mpbar" id="mpbar" hidden>
 <div class="pc" id="pc0"></div>
 <div class="mid"><div class="tmr" id="tmr" aria-label="Kalan süre">30</div><div class="tbar" id="tbar"><i id="tfill"></i></div><small id="mproom"></small></div>
@@ -303,13 +400,6 @@ body.mp-on #skip,body.mp-on .bar{display:none}
 <div class="ad-slot" data-ad-unit="" aria-label="Reklam alanı"><div class="ad-ph">Reklam alanı (yatay, duyarlı)</div></div>
 </div>
 <section class="info" aria-label="Oyun rehberi">
-<h2>Oyun kuralları</h2>
-<ul><li>Her turda havuzdan rastgele ve daha önce sorulmamış bir futbolcu seçilir; havuz bitene kadar aynı oyuncu tekrar gelmez.</li>
-<li>Toplam 8 tahmin hakkın var. Gizli oyuncuyu bulursan tur kazanılır, hakların biterse kaybedilir.</li>
-<li>Kulüp: aynı kulüp yeşil, aynı ligdeki başka kulüp sarı, farklı lig gridir. Uyruk ve mevki aynıysa yeşil, değilse gridir.</li>
-<li>Yaş ve forma numarası eşitse yeşildir; değilse ok, gizli oyuncunun değerinin büyük (↑) ya da küçük (↓) olduğunu söyler.</li></ul>
-<h2>Puan ve ipucu mantığı</h2>
-<p>Oyunda ayrı bir puan tablosu yok; başarıyı oturum istatistiklerinden izlersin: oynanan tur, kazanılan tur ve üst üste kazanma serisi. Her yanlış tahmin Oyuncu Dosyası’nda yeni bir ipucu açar (en fazla 7). Ne kadar az tahminde bilirsen o kadar az ipucuna ihtiyaç duymuş olursun. İpuçları önce oyuncunun kariyerinden bir ayrıntı verir, sonra isim uzunluğu, soyadı harfi, doğum yılı aralığı, lig ve baş harfler gibi daha doğrudan bilgilere geçer.</p>
 <h2>Sıkça sorulan sorular</h2>
 <details><summary>Oyun ücretsiz mi, üyelik gerekiyor mu?</summary><p>Tamamen ücretsizdir ve üyelik istemez. Site reklamlarla desteklenebilir.</p></details>
 <details><summary>Hangi oyuncular havuzda?</summary><p>Premier Lig, La Liga, Serie A, Ligue 1, Bundesliga ve Süper Lig’in yanı sıra Suudi Pro Lig ve MLS’ten Lionel Messi, Cristiano Ronaldo gibi dünya yıldızlarını da içeren yüzlerce futbolcu yer alır.</p></details>
@@ -319,9 +409,15 @@ body.mp-on #skip,body.mp-on .bar{display:none}
 </section>
 <footer>
 <nav aria-label="Alt menü"><a href="#" data-doc="gizlilik">Gizlilik Politikası</a><a href="#" data-doc="cerez">Çerez Politikası</a><a href="#" data-doc="kosullar">Kullanım Koşulları</a><a href="#" data-doc="hakkinda">Hakkında</a><a href="#" data-doc="iletisim">İletişim</a><a href="#" data-doc="cerezayar">Çerez Ayarları</a></nav>
-<div>© 2026 Kim Bu Futbolcu? · Yusuf Köroğlu tarafından yönetilen kişisel bir projedir. Resmî olarak hiçbir futbol kulübü, lig veya oyuncuyla bağlantılı değildir.</div>
+<div><svg class="logo sm" aria-hidden="true"><use href="#mg-logo"/></svg>© 2026 Maç Günü · Yusuf Köroğlu tarafından yönetilen kişisel bir projedir. Resmî olarak hiçbir futbol kulübü, lig veya oyuncuyla bağlantılı değildir.</div>
 </footer>
 </div>
+<div class="ov" id="md2"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="md2T"><h2 id="md2T">Yüzde Avı: nasıl oynamak istersin?</h2>
+<div class="btns"><button class="btn big" id="mSolo2" type="button">Tek Kişi</button><button class="btn big alt" id="mFriend2" type="button">Arkadaşınla Oyna</button></div>
+<p style="color:var(--mu)">Arkadaşınla Oyna: aynı 3 soruyu sırayla cevaplarsınız. Doğru cevap yüzdesi kadar puan getirir, yanlış cevap 1 can götürür. Sorular otomatik gelir; 3 soru sonunda en çok puan alan kazanır.</p>
+<button class="btn alt" id="mX2" type="button">Vazgeç</button></div></div>
+<div class="ov" id="fe"><div class="modal" id="feBox" role="dialog" aria-modal="true" aria-labelledby="feT"><h2 id="feT"></h2><div class="pn" id="feN"></div><p class="sum" id="feS"></p><ol id="feL" style="text-align:left;padding-left:20px;margin:0 0 14px"></ol>
+<div class="btns"><button class="btn" id="feAgain" type="button">Tekrar Oyna</button><button class="btn alt" id="feNew" type="button">Yeni Oda</button><button class="btn alt" id="feHome" type="button">Ana Sayfa</button></div></div></div>
 <div class="ov" id="md"><div class="modal doc" role="dialog" aria-modal="true" aria-labelledby="mdT"><h2 id="mdT">Nasıl oynamak istersin?</h2>
 <div class="btns"><button class="btn big" id="mSolo" type="button">Tek Kişi</button><button class="btn big alt" id="mFriend" type="button">Arkadaşınla Oyna</button></div>
 <p style="color:var(--mu)">Arkadaşınla Oyna: aynı gizli futbolcuyu sırayla tahmin edersiniz. Her tahmin için 30 saniyen var, ilk 3 puana ulaşan kazanır.</p>
@@ -745,7 +841,7 @@ $("skip").addEventListener("click",()=>{if(!over&&guesses.length){played++;strea
 $("again").addEventListener("click",newRound);
 
 /* ===== SİTE AYARLARI: yayınlamadan önce kendi bilgilerinle değiştir ===== */
-const SITE={ad:"Kim Bu Futbolcu?",sahip:"Yusuf Köroğlu",mail:"gamesrio999@gmail.com",url:"https://yusufkoroglu99.github.io/kim-bu-futbolcu/",konum:"İstanbul, Türkiye",tarih:"28 Kasım 2026"};
+const SITE={ad:"Maç Günü",sahip:"Yusuf Köroğlu",mail:"gamesrio999@gmail.com",url:"https://yusufkoroglu99.github.io/kim-bu-futbolcu/",konum:"İstanbul, Türkiye",tarih:"28 Kasım 2026"};
 const ADSENSE_CLIENT=""; // AdSense onaylanınca: "ca-pub-XXXXXXXXXXXXXXXX"
 
 /* ===== Ekran geçişi ===== */
@@ -754,17 +850,18 @@ const reduceMotion=()=>window.matchMedia("(prefers-reduced-motion: reduce)").mat
 let curView="home";
 function show(v){
   const from=$(curView),to=$(v),instant=reduceMotion()||v===curView;
-  document.body.dataset.mode=v;sceneMode(v);
+  document.body.dataset.mode=v;sceneMode(v==="home"?"home":"game");
   const swap=()=>{
     from.classList.remove("view-out");
-    $("home").hidden=v!=="home";$("game").hidden=v!=="game";
+    ["home","game","game2"].forEach(id=>{$(id).hidden=v!==id});
     window.scrollTo(0,0);homeStats();
     if(!instant){to.classList.add("view-in");setTimeout(()=>to.classList.remove("view-in"),900)}
   };
   curView=v;
   if(instant)swap();else{from.classList.add("view-out");setTimeout(swap,230)}
 }
-function startSolo(){show("game");if(!secret)newRound();else if(!over)focusQ()}
+function startSolo(){try{if(!sessionStorage.getItem("kbf_r1")){$("rules1").open=true;sessionStorage.setItem("kbf_r1","1")}}catch(e){}
+  show("game");if(!secret)newRound();else if(!over)focusQ()}
 $("play").addEventListener("click",()=>{sceneFx("kick");$("md").classList.add("show");$("mSolo").focus()});
 $("homeBtn").addEventListener("click",()=>{
   if(MP.on){if(!confirm("Odadan ayrılırsan maç rakibe yazılır. Çıkılsın mı?"))return;mpLeave();return}
@@ -849,7 +946,7 @@ gizlilik:{t:"Gizlilik Politikası",h:`<p><i>Son güncelleme: ${SITE.tarih}</i></
 <h3>8. Değişiklikler</h3><p>Bu politika Sitede yapılan değişikliklere göre güncellenebilir. Güncel sürüm her zaman bu sayfada yayımlanır.</p>`},
 cerez:{t:"Çerez Politikası",h:`<p><i>Son güncelleme: ${SITE.tarih}</i></p>
 <h3>Çerez ve yerel depolama nedir?</h3><p>Bu politika, ${SITE.url} adresindeki ${SITE.ad} sitesi için geçerlidir. Çerezler ve localStorage gibi benzer teknolojiler, bir sitenin tarayıcında sakladığı küçük veri kayıtlarıdır. Siteyi hatırlamak, işlevleri çalıştırmak ve reklam göstermek gibi amaçlarla kullanılırlar.</p>
-<h3>Zorunlu ve işlevsel kayıtlar</h3><p>Sitenin çalışması için gerekli olan kayıtlardır ve onay gerektirmez. Çerez tercihin tarayıcının localStorage alanında “${CK}” adıyla saklanır; bu kayıt olmazsa çerez bandı her ziyarette yeniden görünür. Oyun ilerlemesi ve istatistikler gibi işlevsel veriler de localStorage’da tutulabilir. Bu kayıtlar yalnızca senin cihazında kalır ve reklam amacıyla kullanılmaz.</p>
+<h3>Zorunlu ve işlevsel kayıtlar</h3><p>Sitenin çalışması için gerekli olan kayıtlardır ve onay gerektirmez. Çerez tercihin tarayıcının localStorage alanında “${CK}” adıyla saklanır; bu kayıt olmazsa çerez bandı her ziyarette yeniden görünür. Oyun ilerlemesi ve istatistikler gibi işlevsel veriler de localStorage’da tutulabilir. 2. oyunda (Yüzde Avı) tekrar soru gelmemesi için daha önce sorulan soruların kimlikleri (“kbf_g2_seen”) ve en yüksek skor (“kbf_g2_best”) yine localStorage’da saklanır. Bu kayıtlar yalnızca senin cihazında kalır ve reklam amacıyla kullanılmaz.</p>
 <h3>Analitik çerezler ve Google Tag Manager</h3><p>Site, ölçüm ve etiket yönetimi için Google LLC’nin Google Tag Manager hizmetini (kapsayıcı kimliği GTM-PZHFMWNC) kullanır. Google Tag Manager üzerinden, ziyaretçi sayısı, sayfa görüntüleme ve cihaz/tarayıcı türü gibi toplu istatistikleri ölçen Google Analytics 4 (ölçüm kimliği G-TQ6XK5149H) gibi etiketler çalıştırılabilir; bu etiketler tarayıcında “_ga” ve “_ga_TQ6XK5149H” gibi çerezler yerleştirebilir. Google Tag Manager yalnızca çerez bandında analitik veya reklam çerezlerine onay verirsen (ör. “Tümünü Kabul Et” veya Tercihleri Yönet’te bu seçeneklerden birini açarsan) yüklenir. Reddedersen veya henüz seçim yapmadıysan hiçbir etiket çalışmaz ve ölçüm verisi gönderilmez. Onayını Çerez Ayarları bağlantısından geri çekersen Google Tag Manager’a onay durumunun değiştiği bildirilir, ölçüm durdurulur ve analitik çerezler silinir; sayfayı yenilediğinde etiket artık yüklenmez. Google’ın verileri nasıl işlediği için <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a> sayfasına bakabilirsin.</p>
 <h3>Reklam çerezleri</h3><p>Google AdSense gibi reklam servisleri etkinleştirildiğinde Google ve ortakları reklam göstermek, ilgi alanlarına göre kişiselleştirmek, gösterim ve tıklamaları ölçmek ve kötüye kullanımı önlemek için kendi çerezlerini veya reklam kimliklerini yerleştirebilir. Bu çerezler yalnızca onayınla yüklenir. Ayrıntılar için <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener noreferrer">Google Çerez Politikası</a> ve <a href="https://www.aboutads.info" target="_blank" rel="noopener noreferrer">aboutads.info</a> sayfalarına bakabilirsin.</p>
 <h3>Tercihlerini nasıl yönetirsin?</h3><ul><li>İlk ziyarette çıkan çerez bandından “Tümünü Kabul Et”, “Yalnızca Zorunlu Çerezler” veya “Tercihleri Yönet” seçeneklerinden birini seçebilirsin. Seçimin localStorage’a kaydedilir.</li><li>Sayfanın altındaki <b>Çerez Ayarları</b> bağlantısından kararını istediğin zaman değiştirebilirsin.</li><li>Tarayıcı ayarlarından çerezleri ve site verilerini silebilirsin; bu durumda tercihin unutulur ve çerez bandı yeniden görünür.</li><li>Kişiselleştirilmiş reklamları <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">adssettings.google.com</a> adresinden kapatabilirsin.</li></ul>`},
@@ -861,8 +958,9 @@ kosullar:{t:"Kullanım Koşulları",h:`<p><i>Son güncelleme: ${SITE.tarih}</i><
 <h3>5. Yasak kullanım</h3><p>Siteye zarar verecek, otomatik araçlarla aşırı istek gönderecek, güvenlik önlemlerini aşmaya çalışacak veya reklamlara yapay tıklama yapacak kullanımlar yasaktır.</p>
 <h3>6. Sorumluluk sınırı</h3><p>Site “olduğu gibi” sunulur. Yasaların izin verdiği ölçüde, Sitenin kullanımından, kesintilerinden veya verilerdeki hatalardan doğan dolaylı zararlardan sorumlu tutulamam. Reklamların içeriğinden ve bağlantı verilen üçüncü taraf sitelerden ilgili taraflar sorumludur.</p>
 <h3>7. Uygulanacak hukuk</h3><p>Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Uyuşmazlıklarda İstanbul mahkemeleri ve icra daireleri yetkilidir.</p>`},
-hakkinda:{t:"Hakkında",h:`<p>${SITE.ad}, ${SITE.konum} merkezli ${SITE.sahip} tarafından geliştirilen ve yönetilen, kişisel ve bağımsız bir web projesidir (${SITE.url}). Eğlence ve futbol bilgisi odaklı, ücretsiz bir tarayıcı oyunudur.</p>
-<p>Fikir basit: gizli bir futbolcu seçilir, sen de 8 tahminde onu bulmaya çalışırsın. Her tahminde kulüp, uyruk, mevki, yaş ve forma numarası renklerle ve oklarla karşılaştırılır. Her yanlış tahminde ayrıca Oyuncu Dosyası’nda yeni bir ipucu açılır: eski bir kulüp, milli takım bilgisi ya da kariyerden bir ayrıntı gibi.</p>
+hakkinda:{t:"Hakkında",h:`<p>${SITE.ad}, ${SITE.konum} merkezli ${SITE.sahip} tarafından geliştirilen ve yönetilen, kişisel ve bağımsız bir web projesidir (${SITE.url}). Eğlence ve futbol bilgisi odaklı, ücretsiz tarayıcı oyunlarından oluşan bir platformdur. Şu an Kim Bu Futbolcu? ve Yüzde Avı oyunları yer alır; yenileri eklenecektir.</p>
+<p>Kim Bu Futbolcu?’nda fikir basit: gizli bir futbolcu seçilir, sen de 8 tahminde onu bulmaya çalışırsın. Her tahminde kulüp, uyruk, mevki, yaş ve forma numarası renklerle ve oklarla karşılaştırılır. Her yanlış tahminde ayrıca Oyuncu Dosyası’nda yeni bir ipucu açılır: eski bir kulüp, milli takım bilgisi ya da kariyerden bir ayrıntı gibi.</p>
+<p>Yüzde Avı’nda ise 100 kişiye sorulmuş bir sorunun en çok verilen 5 cevabını bulmaya çalışırsın. Tek başına oynayabilir ya da arkadaşınla online, 3 soruluk bir kapışmaya girebilirsin.</p>
 <p>Oyuncu havuzu Premier Lig, La Liga, Serie A, Ligue 1, Bundesliga, Süper Lig, Suudi Pro Lig ve MLS’ten, Messi ve Ronaldo gibi dünya yıldızlarını da içeren yüzlerce futbolcuyu kapsar ve zamanla genişletilir. Veriler bilgilendirme ve oyun amaçlıdır, elle derlenmiştir ve hatalı ya da güncel olmayan bilgiler içerebilir. Site, hiçbir kulüp, lig veya oyuncuyla resmî bağlantı içinde değildir.</p>
 <p>Siteyi ücretsiz tutmak için ileride reklam gösterilebilir. Reklam çerezleri her zaman senin onayına bağlıdır. Öneri ve hata bildirimlerin için <a href="mailto:${SITE.mail}">${SITE.mail}</a>.</p>`},
 iletisim:{t:"İletişim",h:`<p>${SITE.ad}, ${SITE.sahip} tarafından kişisel bir proje olarak yönetilmektedir. Konum: ${SITE.konum}.</p>
@@ -982,16 +1080,17 @@ async function mpConnect(){
   if(MP.sock)return;
   await loadIO();
   const so=MP.sock=window.io(MP_SERVER||undefined,{reconnection:true});
-  so.on("connect",()=>{const s=mpLoad();if(s&&s.code)so.emit("room:resume",{code:s.code,token:s.token},r=>{if(r&&r.ok)setSeat(r);else mpClear()})});
+  so.on("connect",()=>{const f=fhLoad();if(f&&f.code)so.emit("fh:resume",{code:f.code,token:f.token},r=>{if(r&&r.ok)fhSetSeat(r);else fhClear()});const s=mpLoad();if(s&&s.code)so.emit("room:resume",{code:s.code,token:s.token},r=>{if(r&&r.ok)setSeat(r);else mpClear()})});
   so.on("room:state",mpState);so.on("game:event",mpEvent);
+  so.on("fh:state",fhState);so.on("fh:closed",m=>{fhLeave(true);mpErr((m&&m.message)||"Oda kapatıldı.");LOBBY.kind="fh";$("lb").classList.add("show")});
   so.on("room:closed",m=>{mpLeave(true);mpErr((m&&m.message)||"Oda kapatıldı.");$("lb").classList.add("show")});
   so.on("disconnect",()=>mpNotice("Bağlantı koptu, yeniden bağlanılıyor…",60000));
 }
 function setSeat(r){MP.seat=r.seat;MP.code=r.code;MP.token=r.token;mpSave()}
 const nickVal=()=>($("mpNick").value.trim()||"Oyuncu");
-async function mpCreate(){mpErr("");try{await mpConnect()}catch(e){return mpErr(e.message)}
+async function mpCreate(){if(LOBBY.kind==="fh")return fhCreate();mpErr("");try{await mpConnect()}catch(e){return mpErr(e.message)}
   MP.sock.emit("room:create",{nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Oda açılamadı.");setSeat(r)})}
-async function mpJoin(){mpErr("");const code=$("mpCode").value.trim().toUpperCase();if(code.length<6)return mpErr("6 haneli oda kodunu gir.");
+async function mpJoin(){if(LOBBY.kind==="fh")return fhJoin();mpErr("");const code=$("mpCode").value.trim().toUpperCase();if(code.length<6)return mpErr("6 haneli oda kodunu gir.");
   try{await mpConnect()}catch(e){return mpErr(e.message)}
   MP.sock.emit("room:join",{code,nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Odaya katılınamadı.");setSeat(r)})}
 function showWait(st){
@@ -1091,29 +1190,341 @@ function renderMP(){
   $("me").classList.toggle("show",end);
   MP.prevLen=st.guesses.length;MP.prevHints=st.hints.length;
 }
-function openLobby(){$("md").classList.remove("show");$("lb").classList.add("show");const s=mpLoad();if(s&&s.nick&&!$("mpNick").value)$("mpNick").value=s.nick;$("mpNick").focus()}
+const LOBBY={kind:"mp"}; // hangi oyun için oda kuruluyor: mp = Kim Bu Futbolcu?, fh = Yüzde Avı
+function openLobby(kind){LOBBY.kind=kind==="fh"?"fh":"mp";$("lbT").textContent=LOBBY.kind==="fh"?"Yüzde Avı: Arkadaşınla Oyna":"Arkadaşınla Oyna";$("md").classList.remove("show");$("md2").classList.remove("show");$("lb").classList.add("show");const s=mpLoad();if(s&&s.nick&&!$("mpNick").value)$("mpNick").value=s.nick;$("mpNick").focus()}
 async function mpCopy(t,btn){
   try{await navigator.clipboard.writeText(t)}catch(e){prompt("Kopyala:",t);return}
   const o=btn.textContent;btn.textContent="Kopyalandı ✓";setTimeout(()=>{btn.textContent=o},1600);
 }
 $("mSolo").addEventListener("click",()=>{$("md").classList.remove("show");startSolo()});
-$("mFriend").addEventListener("click",openLobby);
+$("mFriend").addEventListener("click",()=>openLobby("mp"));
 $("mX").addEventListener("click",()=>$("md").classList.remove("show"));
 $("lbX").addEventListener("click",()=>$("lb").classList.remove("show"));
 $("mpCreate").addEventListener("click",mpCreate);
 $("mpJoin").addEventListener("click",mpJoin);
 $("mpCode").addEventListener("keydown",e=>{if(e.key==="Enter")mpJoin()});
-$("mpCancel").addEventListener("click",()=>mpLeave());
-$("mpCopyCode").addEventListener("click",e=>mpCopy(MP.code,e.currentTarget));
-$("mpCopyLink").addEventListener("click",e=>mpCopy(location.origin+location.pathname+"?oda="+MP.code,e.currentTarget));
+$("mpCancel").addEventListener("click",()=>LOBBY.kind==="fh"?fhLeave():mpLeave());
+$("mpCopyCode").addEventListener("click",e=>mpCopy($("mpCodeShow").textContent,e.currentTarget));
+$("mpCopyLink").addEventListener("click",e=>mpCopy(location.origin+location.pathname+"?"+(LOBBY.kind==="fh"?"oda2":"oda")+"="+$("mpCodeShow").textContent,e.currentTarget));
 $("meAgain").addEventListener("click",()=>{if(MP.sock)MP.sock.emit("room:rematch")});
 $("meNew").addEventListener("click",()=>{mpLeave();openLobby()});
 $("md").addEventListener("click",e=>{if(e.target===$("md"))$("md").classList.remove("show")});
 function mpInit(){
-  const q=new URLSearchParams(location.search).get("oda");
-  if(q&&/^[A-Za-z0-9]{6}$/.test(q)){$("mpCode").value=q.toUpperCase();openLobby();mpErr("Davet kodu girildi. Takma adını yazıp Katıl’a bas.")}
-  else if(mpLoad())mpConnect().catch(()=>{}); // sayfa yenilendiyse odaya geri dön
+  const qs=new URLSearchParams(location.search),q=qs.get("oda"),q2=qs.get("oda2"),ok=c=>c&&/^[A-Za-z0-9]{6}$/.test(c);
+  if(ok(q2)){$("mpCode").value=q2.toUpperCase();openLobby("fh");mpErr("Davet kodu girildi. Takma adını yazıp Katıl’a bas.")} // Yüzde Avı daveti
+  else if(ok(q)){$("mpCode").value=q.toUpperCase();openLobby("mp");mpErr("Davet kodu girildi. Takma adını yazıp Katıl’a bas.")} // Kim Bu Futbolcu? daveti
+  else if(mpLoad()||fhLoad())mpConnect().catch(()=>{}); // sayfa yenilendiyse odaya geri dön
 }
+/* ===== 2. OYUN: YÜZDE AVI (questions.json) ===== */
+const G2={qs:null,pack:0, /* pack: 0 = tüm sorular (paket seçimi yok) */ run:null,KEY:"kbf_g2_seen",BEST:"kbf_g2_best",ROUNDS:5,LIVES:3};
+const lsGet=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}};
+const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const ck=s=>nrm(s).replace(/[^a-z0-9]/g,""); // büyük/küçük harf, Türkçe karakter, boşluk ve noktalama duyarsız anahtar
+function lev1(a,b){ // iki metin en fazla 1 düzenleme (ekleme/silme/değiştirme) farkında mı?
+  if(a===b)return true;const d=a.length-b.length;if(Math.abs(d)>1)return false;
+  let i=0,j=0,e=0;
+  while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++e>1)return false;if(d>0)i++;else if(d<0)j++;else{i++;j++}}
+  return e+(a.length-i)+(b.length-j)<=1;
+}
+async function g2Load(){
+  if(G2.qs)return G2.qs;
+  const r=await fetch("questions.json",{cache:"no-cache"});if(!r.ok)throw new Error("HTTP "+r.status);
+  const d=await r.json(),arr=Array.isArray(d)?d:(d.questions||[]);
+  G2.qs=arr.filter(q=>q&&q.id&&q.question&&Array.isArray(q.answers)&&q.answers.length>=2).map(q=>{
+    q.answers=q.answers.filter(a=>a&&a.display).map(a=>{a.points=Number(a.points)||0;a.keys=[...new Set([a.display].concat(a.aliases||[]).map(ck).filter(Boolean))];return a});
+    return q;
+  }).filter(q=>q.answers.length>=2);
+  if(!G2.qs.length)throw new Error("Geçerli soru yok");
+  return G2.qs;
+}
+function g2Match(q,txt){ // eşleşen cevabın sırası, yoksa -1
+  const k=ck(txt);if(k.length<2)return -1;
+  let hit=q.answers.findIndex(a=>a.keys.includes(k));
+  if(hit<0&&k.length>=5)hit=q.answers.findIndex(a=>a.keys.some(x=>x.length>=5&&lev1(k,x)));
+  return hit;
+}
+const g2Base=()=>G2.qs.filter(q=>!G2.pack||Number(q.pack)===G2.pack);
+function g2Pick(){
+  const base=g2Base(),seen=new Set(lsGet(G2.KEY,[]));
+  let pool=base.filter(q=>!seen.has(q.id));
+  if(pool.length<G2.ROUNDS){base.forEach(q=>seen.delete(q.id));lsSet(G2.KEY,[...seen]);pool=base.slice()} // paket bitti: takibi sıfırla
+  for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+  return pool.slice(0,Math.min(G2.ROUNDS,pool.length));
+}
+function g2Panels(p){ // p: intro | play | end
+  $("rules2").open=p==="intro";
+  $("g2Intro").hidden=p!=="intro";$("g2Top").hidden=p!=="play";$("g2Board").hidden=p!=="play";$("g2End").hidden=p!=="end";$("g2Form").hidden=true;
+}
+async function g2Open(){
+  show("game2");
+  if(G2.run&&!G2.run.finished){g2Panels("play");return g2Render()}
+  g2Panels("intro");$("g2Info").textContent="Sorular yükleniyor…";$("g2Start").disabled=true;
+  try{await g2Load();g2Intro()}catch(e){$("g2Info").textContent="Sorular yüklenemedi. Siteyi bir web sunucusundan (GitHub Pages veya npm start) açtığından ve questions.json dosyasının yanında durduğundan emin ol.";console.warn(e)}
+}
+function g2Intro(){
+  const seen=new Set(lsGet(G2.KEY,[])),fresh=G2.qs.filter(q=>!seen.has(q.id)).length;
+  $("g2Info").textContent=G2.qs.length+" soruluk havuzdan rastgele "+G2.ROUNDS+" soru seçilir · "+fresh+" yeni soru kaldı";$("g2Start").disabled=!G2.qs.length;
+}
+function g2Start(){
+  const list=g2Pick();if(!list.length)return;
+  G2.run={list,i:0,score:0,lives:G2.LIVES,found:new Set(),done:false,finished:false,busy:false,last:-1,results:[]};
+  g2Panels("play");g2Question();
+}
+function g2Question(){
+  const R=G2.run,q=R.list[R.i];R.lives=G2.LIVES;R.found=new Set();R.done=false;
+  const seen=new Set(lsGet(G2.KEY,[]));seen.add(q.id);lsSet(G2.KEY,[...seen]); // soru görüldü olarak işaretlenir
+  $("g2Msg").textContent="";g2Render();$("g2In").value="";g2CloseSug();
+  if(!reduceMotion())$("g2List").classList.remove("g2shake");
+}
+function g2Render(){
+  const R=G2.run,q=R.list[R.i];if(!R||!q)return;
+  $("g2Round").textContent="Soru "+(R.i+1)+"/"+R.list.length;
+  $("g2Lives").textContent="♥".repeat(R.lives)+"♡".repeat(G2.LIVES-R.lives);
+  $("g2Score").textContent="Skor "+R.score;
+  $("g2Cat").textContent=q.category||"";$("g2Q").textContent=q.question;
+  $("g2List").innerHTML=q.answers.map((a,i)=>{
+    const f=R.found.has(i),open=f||R.done;
+    return `<li class="g2i${f?" on":open?" miss":""}${f&&i===R.last?" fresh":""}"><span class="rk">${i+1}</span><span class="tx">${open?esc(a.display):"· · · · ·"}</span><b>${open?a.points:""}</b></li>`;
+  }).join("");
+  $("g2Form").hidden=R.done;$("g2Next").hidden=!R.done;
+  $("g2Next").textContent=R.i+1>=R.list.length?"Sonucu gör":"Sonraki soru";
+}
+function g2Close(why){ // soru kapandı: kalan cevaplar açılır
+  const R=G2.run,q=R.list[R.i];R.done=true;
+  const pts=[...R.found].reduce((t,i)=>t+q.answers[i].points,0);
+  R.results.push({q:q.question,found:R.found.size,total:q.answers.length,pts});
+  $("g2Msg").textContent=why;g2Render();$("g2Next").focus();
+}
+const g2Sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const G2_STEP=240; // satır başına kontrol süresi (ms); CSS’teki .g2i.scan animasyon süresiyle uyumlu
+const G2_END=220;  // son satırdan sonuç gösterimine kısa bekleme (ms)
+async function g2Submit(e){
+  e.preventDefault();g2CloseSug();
+  if(FH.on)return fhSubmit();
+  const R=G2.run;if(!R||R.done||R.busy)return; // animasyon sürerken yeni gönderim/pas kilitli
+  const txt=$("g2In").value.trim();if(!txt)return;
+  const q=R.list[R.i],hit=g2Match(q,txt);$("g2In").value="";
+  if(hit>=0&&R.found.has(hit)){$("g2Msg").textContent="Bu cevabı zaten buldun.";return}
+  R.busy=true;R.last=-1;$("g2In").readOnly=true;$("g2Form").classList.add("busy");$("g2Msg").textContent="Kontrol ediliyor…";
+  const rows=[...$("g2List").children],quick=reduceMotion(),stop=hit>=0?hit:rows.length-1;
+  try{
+    if(!quick)for(let i=0;i<=stop&&i<rows.length;i++){ // 1. satırdan başlayarak sırayla kontrol
+      if(G2.run!==R)return;
+      const row=rows[i],isFound=R.found.has(i);
+      row.classList.add(hit<0&&!isFound?"scanbad":"scan");
+      await g2Sleep(G2_STEP);
+      if(hit>=0)row.classList.remove("scan");
+    }
+    if(!quick)await g2Sleep(G2_END); // sonuçtan önce kısa duraklama
+    if(G2.run!==R)return;
+    R.busy=false;$("g2In").readOnly=false;$("g2Form").classList.remove("busy");
+    if(hit>=0){
+      R.found.add(hit);R.last=hit;R.score+=q.answers[hit].points;sceneFx("win");
+      $("g2Msg").textContent="Doğru bildin! “"+q.answers[hit].display+"” → +"+q.answers[hit].points+" puan";
+      g2Render();
+      if(R.found.size===q.answers.length)g2Close("Hepsini buldun, harika!");
+      return;
+    }
+    R.lives--;sceneFx("bad");$("g2Msg").textContent="Listede yok. Kalan hak: "+R.lives;
+    const l=$("g2List");l.classList.remove("g2shake");void l.offsetWidth;if(!quick)l.classList.add("g2shake");
+    g2Render();
+    if(R.lives<=0)g2Close("Hakların bitti. Kalan cevaplar açıldı.");
+  }finally{R.busy=false;$("g2In").readOnly=false;$("g2Form").classList.remove("busy")}
+}
+function g2Next(){
+  const R=G2.run;
+  if(R.i+1>=R.list.length)return g2Finish();
+  R.i++;g2Question();focusQ2();
+}
+const focusQ2=()=>{if(!window.matchMedia("(hover:none)").matches)$("g2In").focus()};
+function g2Finish(){
+  const R=G2.run;R.finished=true;g2Panels("end");
+  const max=R.list.length*100,best=Math.max(lsGet(G2.BEST,0),R.score),newBest=best>lsGet(G2.BEST,0)&&R.score>0;lsSet(G2.BEST,best);
+  $("g2Total").textContent=R.score+" / "+max;
+  $("g2Best").textContent=(newBest?"Yeni rekor! ":"")+"En yüksek skorun: "+best;
+  $("g2Sum").innerHTML=R.results.map(x=>`<li><b>${x.pts} puan</b> · ${x.found}/${x.total} cevap<br><span style="color:var(--mu)">${esc(x.q)}</span></li>`).join("");
+  sceneFx("win");window.scrollTo(0,0);
+}
+/* Yüzde Avı: oyuncu havuzundan (players.json yüklendiyse P içindeki hepsi, yüklenmediyse yerleşik liste) canlı öneri.
+   Öneri yalnızca yardımcıdır; havuz dışı serbest cevap yazıp göndermek her zaman mümkündür. */
+let g2Sel=-1,g2Ms=[],g2Nav=false;
+/* Efsane / eksik kalan isimler (oyuncu havuzunda ve soru cevaplarında yoksa öneri listesine eklenir) */
+const LEGENDS=("Pelé|Diego Maradona|Johan Cruyff|Franz Beckenbauer|Zinedine Zidane|Ronaldo Nazário|Ronaldinho|Paolo Maldini|Franco Baresi|Cafu|Roberto Carlos|Zico|Sócrates|Romário|Rivaldo|Kaká|Michel Platini|Eusébio|Ferenc Puskás|Alfredo Di Stéfano|Lev Yashin|Gordon Banks|Bobby Charlton|Bobby Moore|George Best|Denis Law|Kenny Dalglish|Ian Rush|Roy Keane|Paul Scholes|Ryan Giggs|Steven Gerrard|Frank Lampard|John Terry|Rio Ferdinand|Thierry Henry|Dennis Bergkamp|Patrick Vieira|Eric Cantona|Alan Shearer|Michael Owen|David Beckham|Wayne Rooney|Francesco Totti|Alessandro Del Piero|Roberto Baggio|Andrea Pirlo|Gianluigi Buffon|Fabio Cannavaro|Alessandro Nesta|Filippo Inzaghi|Andriy Shevchenko|Pavel Nedvěd|Hristo Stoichkov|Raúl|Iker Casillas|Xavi Hernández|Andrés Iniesta|Carles Puyol|David Villa|Fernando Torres|Xabi Alonso|Sergio Ramos|Luís Figo|Rui Costa|Samuel Eto’o|Didier Drogba|George Weah|Nwankwo Kanu|Jay-Jay Okocha|Yaya Touré|Philipp Lahm|Bastian Schweinsteiger|Oliver Kahn|Lothar Matthäus|Jürgen Klinsmann|Rudi Völler|Karl-Heinz Rummenigge|Gerd Müller|Gheorghe Hagi|Gheorghe Popescu|Davor Šuker|Zvonimir Boban|Zlatan Ibrahimović|Henrik Larsson|Michael Laudrup|Peter Schmeichel|Marco van Basten|Ruud Gullit|Frank Rijkaard|Patrick Kluivert|Clarence Seedorf|Edgar Davids|Ruud van Nistelrooy|Arjen Robben|Wesley Sneijder|Robin van Persie|Hakan Şükür|Rüştü Reçber|Emre Belözoğlu|Arda Turan|Tugay Kerimoğlu|Alex de Souza|Metin Oktay|Lefter Küçükandonyadis|Bülent Korkmaz|Sergen Yalçın|Hami Mandıralı|Tanju Çolak|Burak Yılmaz|Nihat Kahveci|Gökhan Töre|Hasan Şaş|Ogün Temizkanoğlu|Oğuzhan Özyakup|Selçuk İnan|Volkan Demirel|Zlatko Zahovič|Gheorghe Hagi|Jari Litmanen|Roberto Mancini|Diego Forlán|Luis Suárez|Edinson Cavani|Radamel Falcao|James Rodríguez|Carlos Valderrama|Hugo Sánchez|Gabriel Batistuta|Juan Román Riquelme|Javier Zanetti|Claudio Caniggia|Mario Kempes|Ariel Ortega|Paulo Dybala").split("|");
+function g2BuildPool(){
+  const seen=new Set(),out=[];
+  const tc=t=>t===t.toLocaleLowerCase("tr")?t.split(" ").map(w=>w?w[0].toLocaleUpperCase("tr")+w.slice(1):w).join(" "):t; // küçük harfli takma adları okunaklı göster
+  const add=(label,fill,sub,extra)=>{fill=fill||label;label=tc(label);const k=ck(label);if(!k||seen.has(k))return;seen.add(k);out.push({label,fill,sub,q:nrm(label+" "+(extra||""))})}; // tekrar edenler anahtarla elenir
+  P.forEach(p=>{if(searchSet&&!searchSet.has(p.sk)&&!(targetSet&&targetSet.has(p.mk)))return;add(p.name,p.ad,p.club,p.ad+" "+p.club+" "+p.league)});
+  LEGENDS.forEach(n=>add(n,n,"Efsane"));
+  (G2.qs||[]).forEach(q=>q.answers.forEach(a=>{add(a.display,a.display,"Cevap");(a.aliases||[]).forEach(x=>add(x,x,"Cevap"))}));
+  G2.pool=out;G2.poolP=P;G2.poolQ=G2.qs;
+}
+function g2DrawSug(){
+  if(!g2Ms.length){$("g2Sug").hidden=true;return}
+  $("g2Sug").hidden=false;
+  $("g2Sug").innerHTML=g2Ms.map((i,k)=>{const e=G2.pool[i];return `<div class="opt ${k===g2Sel?"on":""}" role="option" aria-selected="${k===g2Sel}" tabindex="-1" data-i="${i}">${esc(e.label)}<span>${esc(e.sub)}</span></div>`}).join("");
+}
+function g2CloseSug(){$("g2Sug").hidden=true;g2Sel=-1;g2Ms=[];g2Nav=false}
+function g2Suggest(){
+  const v=nrm($("g2In").value.trim());if(!v)return g2CloseSug();
+  if(!G2.pool||G2.poolP!==P||G2.poolQ!==G2.qs)g2BuildPool();
+  const toks=v.split(/\\s+/).filter(Boolean),sc=[];
+  G2.pool.forEach((e,i)=>{
+    if(!toks.every(t=>e.q.includes(t)))return;
+    const nm=nrm(e.label);sc.push([nm.startsWith(toks[0])?0:nm.includes(" "+toks[0])?1:2,e.label.length,i]); // baş harfi eşleşenler önde
+  });
+  sc.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  g2Ms=sc.slice(0,8).map(t=>t[2]);g2Sel=-1;g2Nav=false;g2DrawSug();
+}
+function g2Choose(i){const e=G2.pool[i];if(!e)return;$("g2In").value=e.fill;g2CloseSug();g2Submit({preventDefault(){}})} // seçilen öneri doğrudan gönderilir
+$("g2In").addEventListener("input",g2Suggest);
+$("g2In").addEventListener("keydown",e=>{
+  if(e.key==="Escape")return g2CloseSug();
+  if(!g2Ms.length)return;
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();g2Nav=true;g2Sel=(g2Sel+(e.key==="ArrowDown"?1:-1)+g2Ms.length)%g2Ms.length;g2DrawSug()}
+  else if(e.key==="Enter"&&g2Nav&&g2Sel>=0){e.preventDefault();g2Choose(g2Ms[g2Sel])} // oklarla seçildiyse Enter öneriyi gönderir, aksi halde yazılan metin gider
+});
+$("g2Sug").addEventListener("mousedown",e=>{const o=e.target.closest(".opt[data-i]");if(o){e.preventDefault();g2Choose(+o.dataset.i)}});
+document.addEventListener("click",e=>{if(!e.target.closest("#g2Form"))g2CloseSug()});
+$("play2").addEventListener("click",()=>{sceneFx("kick");$("md2").classList.add("show");$("mSolo2").focus()});
+$("mSolo2").addEventListener("click",()=>{$("md2").classList.remove("show");g2Open()});
+$("mFriend2").addEventListener("click",()=>openLobby("fh"));
+$("mX2").addEventListener("click",()=>$("md2").classList.remove("show"));
+$("md2").addEventListener("click",e=>{if(e.target===$("md2"))$("md2").classList.remove("show")});
+$("g2Home").addEventListener("click",()=>{if(FH.on){if(!confirm("Odadan ayrılırsan maç rakibe yazılır. Çıkılsın mı?"))return;return fhLeave()}show("home")});
+$("g2Back").addEventListener("click",()=>{G2.run=null;show("home")});
+$("g2Again").addEventListener("click",()=>{G2.run=null;g2Panels("intro");g2Intro()});
+$("g2Start").addEventListener("click",g2Start);
+$("g2Form").addEventListener("submit",g2Submit);
+$("g2Pass").addEventListener("click",()=>{if(FH.on){if(FH.st&&FH.st.phase==="playing"&&FH.st.turnSeat===FH.seat&&!FH.busy)MP.sock.emit("fh:pass");return}if(G2.run&&!G2.run.done&&!G2.run.busy)g2Close("Pas geçtin. Cevaplar açıldı.")});
+$("g2Next").addEventListener("click",g2Next);
+
+/* ===== YÜZDE AVI: ARKADAŞINLA OYNA (sunucu yetkili; istemci yalnızca gösterir) =====
+   Olaylar: fh:create / fh:join / fh:resume / fh:answer / fh:pass / fh:rematch / fh:leave  →  fh:state / fh:closed.
+   Gizli cevaplar sunucudan yalnızca bulununca ya da soru bitince gelir. Aynı soket (MP.sock) Kim Bu Futbolcu? ile paylaşılır, olaylar ayrıdır. */
+const FH={noteSeq:0,on:false,seat:-1,code:"",token:"",st:null,off:0,seq:0,busy:false,pending:null,freshSeq:0,msg:"",msgUntil:0,tick:0,q:0};
+const fhSave=()=>{try{sessionStorage.setItem("kbf_fh",JSON.stringify({code:FH.code,token:FH.token,nick:$("mpNick").value}))}catch(e){}};
+const fhLoad=()=>{try{return JSON.parse(sessionStorage.getItem("kbf_fh"))}catch(e){return null}};
+const fhClear=()=>{try{sessionStorage.removeItem("kbf_fh")}catch(e){}};
+function fhSetSeat(r){FH.seat=r.seat;FH.code=r.code;FH.token=r.token;fhSave()}
+async function fhCreate(){mpErr("");try{await mpConnect()}catch(e){return mpErr(e.message)}
+  MP.sock.emit("fh:create",{nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Oda açılamadı.");fhSetSeat(r)})}
+async function fhJoin(){mpErr("");const code=$("mpCode").value.trim().toUpperCase();if(code.length<6)return mpErr("6 haneli oda kodunu gir.");
+  try{await mpConnect()}catch(e){return mpErr(e.message)}
+  MP.sock.emit("fh:join",{code,nick:nickVal()},r=>{if(!r||!r.ok)return mpErr((r&&r.error)||"Odaya katılınamadı.");fhSetSeat(r)})}
+function fhState(st){
+  if(st.phase==="lobby"){FH.st=st;return showWait(st)}
+  if(FH.busy){FH.pending=st;return} // satır kontrol animasyonu sürerken en güncel durum bekletilir
+  fhApply(st);
+}
+async function fhApply(st){
+  const prev=FH.st,L=st.last;
+  FH.off=st.serverNow-Date.now();
+  if(!FH.on)fhEnter();
+  if(L&&L.seq>FH.seq&&L.type==="answer"&&prev&&prev.phase==="playing"&&prev.q&&st.q&&prev.q.n===st.q.n){
+    FH.seq=L.seq;FH.busy=true;$("g2In").disabled=true;
+    try{await fhScan(L,st)}finally{FH.busy=false}
+    $("g2Msg").textContent="";
+    FH.freshSeq=L.seq;
+  }else if(L&&L.seq>FH.seq){FH.seq=L.seq}
+  if(st.phase==="lobby")return;
+  fhNote(st,prev);FH.st=st;fhRender();FH.freshSeq=0;
+  if(FH.pending){const p=FH.pending;FH.pending=null;fhApply(p)}
+}
+async function fhScan(L,st){ // 1. satırdan başlayarak sıralı kontrol: yanlışta kırmızı, doğruda hedef satıra kadar
+  const rows=[...$("g2List").children],hit=L.hit,quick=reduceMotion(),stop=hit>=0?hit:rows.length-1,who=st.players[L.seat]?st.players[L.seat].nick:"";
+  $("g2Msg").textContent=who+" cevap verdi: “"+L.text+"” · kontrol ediliyor…";
+  if(quick)return;
+  for(let i=0;i<=stop&&i<rows.length;i++){
+    const found=rows[i].classList.contains("on");
+    rows[i].classList.add(hit<0&&!found?"scanbad":"scan");
+    await g2Sleep(G2_STEP);
+    if(hit>=0)rows[i].classList.remove("scan");
+  }
+  await g2Sleep(G2_END);
+  if(hit<0){const l=$("g2List");l.classList.remove("g2shake");void l.offsetWidth;l.classList.add("g2shake")}
+}
+function fhNote(st,prev){ // son hamleye göre durum mesajı
+  const L=st.last,me=FH.seat,nm=s=>st.players[s]?st.players[s].nick:"Rakip";
+  if(prev&&prev.q&&st.q&&prev.q.n!==st.q.n)$("g2In").value="";
+  if(!L||L.seq<=FH.noteSeq)return;FH.noteSeq=L.seq;
+  let t="";
+  if(L.type==="answer")t=L.hit>=0?(L.seat===me?"Doğru bildin! “"+st.board[L.hit].display+"” → +"+L.points+" puan":nm(L.seat)+" doğru bildi: “"+st.board[L.hit].display+"” (+"+L.points+")"):(L.seat===me?"Listede yok. Kalan hak: "+st.players[me].lives:nm(L.seat)+" yanlış cevap verdi: “"+L.text+"”");
+  else if(L.type==="timeout")t=(L.seat===me?"Süren doldu":nm(L.seat)+" süresini doldurdu")+". Kalan hak: "+st.players[L.seat].lives;
+  else if(L.type==="pass")t=nm(L.seat)+" pas geçti.";
+  fhNotice(t,4500);
+}
+function fhNotice(t,ms){FH.msg=t;FH.msgUntil=Date.now()+(ms||3500);fhMsg();setTimeout(fhMsg,(ms||3500)+60)}
+function fhMsg(){
+  const st=FH.st;if(!FH.on||!st)return;
+  let t="";
+  if(Date.now()<FH.msgUntil)t=FH.msg;
+  else if(st.phase==="playing")t=st.turnSeat===FH.seat?"Sıra sende. Bir cevap yaz ya da öneriden seç.":nick2(st.turnSeat)+" cevap veriyor…";
+  else if(st.phase==="qEnd"){const a=st.players[0],b=st.players[1];t="Soru bitti: "+st.note+" Bu soruda "+a.nick+" "+st.qPts[0]+" – "+st.qPts[1]+" "+b.nick+". "+(st.q.n>=st.q.total?"Maç sonucu hesaplanıyor…":"Sonraki soru birazdan otomatik başlıyor…")}
+  $("fmsg").textContent=t;
+}
+const nick2=s=>FH.st&&FH.st.players[s]?FH.st.players[s].nick:"Rakip";
+function fhEnter(){
+  FH.on=true;FH.noteSeq=0;document.body.classList.add("fh-on");$("fhbar").hidden=false;
+  $("lb").classList.remove("show");$("md2").classList.remove("show");g2CloseSug();
+  g2Panels("play");$("g2Form").hidden=false;$("rules2").open=false;$("g2End").hidden=true;$("g2Next").hidden=true; // online modda "Sonraki soru" butonu yok, sunucu otomatik ilerletir
+  g2Load().catch(()=>{}); // öneri havuzuna soru cevaplarını ekler; yüklenemezse oyuncu/efsane önerileri yine çalışır
+  show("game2");clearInterval(FH.tick);FH.tick=setInterval(fhTick,100);
+}
+function fhRender(){
+  const st=FH.st,me=FH.seat,mine=st.phase==="playing"&&st.turnSeat===me&&st.players[me].lives>0;
+  $("g2Cat").textContent=st.q.category||"";$("g2Q").textContent=st.q.question;$("froom").textContent="Oda "+st.code+" · Soru "+st.q.n+"/"+st.q.total;
+  $("g2List").innerHTML=st.board.map((b,i)=>{
+    const by=b.open?b.by:-1,fresh=FH.freshSeq&&st.last&&st.last.seq===FH.freshSeq&&st.last.hit===i;
+    return `<li class="g2i${by>=0?" on":b.open?" miss":""}${fresh?" fresh":""}"><span class="rk">${i+1}</span><span class="tx">${b.open?esc(b.display):"· · · · ·"}${by>=0?" <small>"+esc(nick2(by))+"</small>":""}</span><b>${b.open?b.points:""}</b></li>`;
+  }).join("");
+  [0,1].forEach(i=>{
+    const p=st.players[i],turn=st.phase==="playing"&&st.turnSeat===i;
+    $("fp"+i).className="pc"+(turn?" turn":"")+(p&&!p.connected?" off":"");
+    $("fp"+i).innerHTML=p?`<span>${esc(p.nick)}${i===me?" (Sen)":""}</span><b>${p.score}</b><small>${p.connected?"♥".repeat(p.lives)+"♡".repeat(Math.max(0,3-p.lives)):"Bağlantı yok"}</small>`:"<span>Bekleniyor…</span><b>–</b>";
+  });
+  $("g2In").disabled=!mine;$("g2Form").classList.toggle("busy",!mine);
+  $("g2In").placeholder=mine?"Cevabını yaz…":(st.players[me].lives<=0&&st.phase==="playing"?"Canın bitti, rakip oynuyor…":"Rakibin sırası…");
+  if(!mine)g2CloseSug();
+  fhMsg();fhTick();
+  const end=st.phase==="ended";
+  if(end){
+    const a=st.players[0],b=st.players[1],won=st.winnerSeat===me;
+    $("feBox").className="modal "+(st.tie?"":won?"w":"l");
+    $("feT").textContent=st.tie?"Berabere!":won?"Maçı kazandın! 🏆":"Maçı kaybettin";
+    $("feN").textContent=st.tie?"Skorlar eşit":nick2(st.winnerSeat)+" kazandı";
+    $("feL").innerHTML=(st.qlog||[]).map(x=>`<li>${esc(x.question)}<br><b>${esc(a.nick)} ${x.pts[0]}</b> · <b>${esc(b.nick)} ${x.pts[1]}</b></li>`).join("");
+    $("feS").textContent="Skor: "+a.nick+" "+a.score+" – "+b.score+" "+b.nick+(st.note?" · "+st.note:"");
+    const opp=st.rematch[1-me],mineR=st.rematch[me],gone=!st.players[1-me]||!st.players[1-me].connected;
+    $("feAgain").disabled=mineR||gone;$("feAgain").textContent=gone?"Rakip ayrıldı":mineR?"Rakip bekleniyor…":opp?"Rakip hazır – Tekrar Oyna":"Tekrar Oyna";
+  }
+  $("fe").classList.toggle("show",end);
+}
+function fhTick(){
+  const st=FH.st;if(!st)return;
+  if(st.phase==="playing"&&st.deadline){
+    const rem=Math.min(st.turnMs,Math.max(0,st.deadline-(Date.now()+FH.off))); // animasyon payı gösterilmez: en çok 30 sn
+    $("ftmr").textContent=Math.ceil(rem/1000);$("ftfill").style.width=(rem/st.turnMs*100)+"%";$("ftbar").classList.toggle("low",rem<=5000);
+  }else{$("ftmr").textContent="—";$("ftfill").style.width="0%";$("ftbar").classList.remove("low")}
+}
+function fhSubmit(){
+  const st=FH.st;if(!st||FH.busy)return;
+  if(st.phase!=="playing"||st.turnSeat!==FH.seat)return fhNotice("Şu an sıra sende değil.");
+  const txt=$("g2In").value.trim();if(!txt)return;
+  $("g2In").value="";MP.sock.emit("fh:answer",{text:txt},r=>{if(r&&!r.ok)fhNotice(r.error)});
+}
+function fhLeave(skipEmit){
+  if(MP.sock&&!skipEmit&&FH.code)MP.sock.emit("fh:leave");
+  fhClear();clearInterval(FH.tick);FH.code="";FH.seat=-1;FH.st=null;FH.pending=null;FH.busy=false;FH.seq=0;FH.noteSeq=0;
+  const was=FH.on;FH.on=false;document.body.classList.remove("fh-on");$("fhbar").hidden=true;$("fe").classList.remove("show");
+  $("g2In").disabled=false;$("g2Form").classList.remove("busy");$("g2In").placeholder="Cevabını yaz…";g2CloseSug();
+  $("lb").classList.remove("show");$("lbForm").hidden=false;$("lbWait").hidden=true;
+  if(was){if(G2.run&&!G2.run.finished){g2Panels("play");g2Render()}else{g2Panels("intro");if(G2.qs)g2Intro()}}
+  if(curView==="game2")show("home");
+}
+$("feAgain").addEventListener("click",()=>{if(MP.sock)MP.sock.emit("fh:rematch")});
+$("feNew").addEventListener("click",()=>{fhLeave();openLobby("fh")});
+$("feHome").addEventListener("click",()=>fhLeave());
 
 /* ===== Başlangıç: önce giriş ekranı ===== */
 consent=readC();
