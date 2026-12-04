@@ -1,0 +1,5389 @@
+[
+  {
+    "id": "tr-01",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig tarihinde akla ilk gelen 5 yabancı golcü kimdir?",
+    "answers": [
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza",
+          "alex sandro"
+        ],
+        "points": 34
+      },
+      {
+        "id": "jardel",
+        "display": "Mario Jardel",
+        "aliases": [
+          "jardel",
+          "mario jardel"
+        ],
+        "points": 22
+      },
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 18
+      },
+      {
+        "id": "gomez",
+        "display": "Mario Gomez",
+        "aliases": [
+          "mario gomez",
+          "gomez"
+        ],
+        "points": 14
+      },
+      {
+        "id": "icardi",
+        "display": "Mauro Icardi",
+        "aliases": [
+          "icardi",
+          "mauro icardi"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "tr-02",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda 'İmparator' lakabıyla anılan ilk akla gelen 5 isimden biri nedir? (Teknik direktör/futbolcu)",
+    "answers": [
+      {
+        "id": "fatih_terim",
+        "display": "Fatih Terim",
+        "aliases": [
+          "fatih terim",
+          "terim",
+          "imparator"
+        ],
+        "points": 68
+      },
+      {
+        "id": "galatasaray",
+        "display": "Galatasaray",
+        "aliases": [
+          "galatasaray",
+          "gs"
+        ],
+        "points": 12
+      },
+      {
+        "id": "milli_takim",
+        "display": "A Milli Takım",
+        "aliases": [
+          "milli takim",
+          "milli takım",
+          "turkiye",
+          "türkiye"
+        ],
+        "points": 9
+      },
+      {
+        "id": "fiorentina",
+        "display": "Fiorentina",
+        "aliases": [
+          "fiorentina"
+        ],
+        "points": 6
+      },
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "tr-03",
+    "pack": 1,
+    "category": "Derbi",
+    "question": "Galatasaray - Fenerbahçe derbisi denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza"
+        ],
+        "points": 30
+      },
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 24
+      },
+      {
+        "id": "fatih_terim",
+        "display": "Fatih Terim",
+        "aliases": [
+          "fatih terim",
+          "terim"
+        ],
+        "points": 18
+      },
+      {
+        "id": "aykut_kocaman",
+        "display": "Aykut Kocaman",
+        "aliases": [
+          "aykut kocaman",
+          "aykut"
+        ],
+        "points": 15
+      },
+      {
+        "id": "tanju_colak",
+        "display": "Tanju Çolak",
+        "aliases": [
+          "tanju colak",
+          "tanju çolak",
+          "tanju"
+        ],
+        "points": 13
+      }
+    ]
+  },
+  {
+    "id": "tr-04",
+    "pack": 1,
+    "category": "Milli Takım",
+    "question": "A Milli Takım'ın 2002 Dünya Kupası üçüncülüğü kadrosundan akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "hakan_sukur",
+        "display": "Hakan Şükür",
+        "aliases": [
+          "hakan sukur",
+          "hakan şükür",
+          "kral hakan"
+        ],
+        "points": 31
+      },
+      {
+        "id": "rustu_recber",
+        "display": "Rüştü Reçber",
+        "aliases": [
+          "rustu recber",
+          "rüştü reçber",
+          "rustu",
+          "rüştü"
+        ],
+        "points": 24
+      },
+      {
+        "id": "ilhan_mansiz",
+        "display": "İlhan Mansız",
+        "aliases": [
+          "ilhan mansiz",
+          "ilhan mansız",
+          "ilhan"
+        ],
+        "points": 19
+      },
+      {
+        "id": "hasan_sas",
+        "display": "Hasan Şaş",
+        "aliases": [
+          "hasan sas",
+          "hasan şaş",
+          "hasan"
+        ],
+        "points": 15
+      },
+      {
+        "id": "emre_belozoglu",
+        "display": "Emre Belözoğlu",
+        "aliases": [
+          "emre belozoglu",
+          "emre belözoğlu",
+          "emre"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "tr-05",
+    "pack": 1,
+    "category": "Milli Takım",
+    "question": "A Milli Takım'ın EURO 2008 yarı final yürüyüşü denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "arda_turan",
+        "display": "Arda Turan",
+        "aliases": [
+          "arda turan",
+          "arda"
+        ],
+        "points": 32
+      },
+      {
+        "id": "nihat_kahveci",
+        "display": "Nihat Kahveci",
+        "aliases": [
+          "nihat kahveci",
+          "nihat"
+        ],
+        "points": 25
+      },
+      {
+        "id": "tuncay_sanli",
+        "display": "Tuncay Şanlı",
+        "aliases": [
+          "tuncay sanli",
+          "tuncay şanlı",
+          "tuncay"
+        ],
+        "points": 16
+      },
+      {
+        "id": "semih_senturk",
+        "display": "Semih Şentürk",
+        "aliases": [
+          "semih senturk",
+          "semih şentürk",
+          "nobetci golcu",
+          "nöbetçi golcü"
+        ],
+        "points": 15
+      },
+      {
+        "id": "volkan_demirel",
+        "display": "Volkan Demirel",
+        "aliases": [
+          "volkan demirel",
+          "volkan"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "tr-06",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de unutulmaz yerli golcüler denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "hakan_sukur",
+        "display": "Hakan Şükür",
+        "aliases": [
+          "hakan sukur",
+          "hakan şükür"
+        ],
+        "points": 33
+      },
+      {
+        "id": "tanju_colak",
+        "display": "Tanju Çolak",
+        "aliases": [
+          "tanju colak",
+          "tanju çolak"
+        ],
+        "points": 24
+      },
+      {
+        "id": "burak_yilmaz",
+        "display": "Burak Yılmaz",
+        "aliases": [
+          "burak yilmaz",
+          "burak yılmaz",
+          "kral burak"
+        ],
+        "points": 18
+      },
+      {
+        "id": "metin_oktay",
+        "display": "Metin Oktay",
+        "aliases": [
+          "metin oktay",
+          "tacsize kral",
+          "taçsız kral"
+        ],
+        "points": 15
+      },
+      {
+        "id": "umut_bulut_or_cengiz",
+        "display": "Cenk Tosun",
+        "aliases": [
+          "cenk tosun",
+          "cenk"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-07",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de şampiyonluk yaşamış Anadolu kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "trabzonspor",
+        "display": "Trabzonspor",
+        "aliases": [
+          "trabzonspor",
+          "ts"
+        ],
+        "points": 52
+      },
+      {
+        "id": "bursaspor",
+        "display": "Bursaspor",
+        "aliases": [
+          "bursaspor",
+          "bursa"
+        ],
+        "points": 24
+      },
+      {
+        "id": "basaksehir",
+        "display": "İstanbul Başakşehir",
+        "aliases": [
+          "basaksehir",
+          "başakşehir",
+          "istanbul basaksehir",
+          "istanbul başakşehir"
+        ],
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": "tr-08",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de oynadığı dönem büyük ses getiren 5 süperstar yabancı kimdir?",
+    "answers": [
+      {
+        "id": "quaresma",
+        "display": "Ricardo Quaresma",
+        "aliases": [
+          "quaresma",
+          "ricardo quaresma",
+          "q7"
+        ],
+        "points": 28
+      },
+      {
+        "id": "sneijder",
+        "display": "Wesley Sneijder",
+        "aliases": [
+          "sneijder",
+          "wesley sneijder"
+        ],
+        "points": 23
+      },
+      {
+        "id": "falcao",
+        "display": "Radamel Falcao",
+        "aliases": [
+          "falcao",
+          "radamel falcao"
+        ],
+        "points": 18
+      },
+      {
+        "id": "roberto_carlos",
+        "display": "Roberto Carlos",
+        "aliases": [
+          "roberto carlos",
+          "carlos"
+        ],
+        "points": 17
+      },
+      {
+        "id": "anelka",
+        "display": "Nicolas Anelka",
+        "aliases": [
+          "anelka",
+          "nicolas anelka"
+        ],
+        "points": 14
+      }
+    ]
+  },
+  {
+    "id": "tr-09",
+    "pack": 1,
+    "category": "Beşiktaş",
+    "question": "Beşiktaş'ın siyah-beyazlı efsaneleri denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "metin_tekin",
+        "display": "Metin Tekin",
+        "aliases": [
+          "metin tekin",
+          "sari firtina",
+          "sarı fırtına"
+        ],
+        "points": 26
+      },
+      {
+        "id": "ali_gultiken",
+        "display": "Ali Gültiken",
+        "aliases": [
+          "ali gultiken",
+          "ali gültiken"
+        ],
+        "points": 21
+      },
+      {
+        "id": "feyyaz_ucar",
+        "display": "Feyyaz Uçar",
+        "aliases": [
+          "feyyaz ucar",
+          "feyyaz uçar",
+          "kibariye"
+        ],
+        "points": 20
+      },
+      {
+        "id": "sergen_yalcin",
+        "display": "Sergen Yalçın",
+        "aliases": [
+          "sergen yalcin",
+          "sergen yalçın",
+          "sergen"
+        ],
+        "points": 19
+      },
+      {
+        "id": "oguzhan_veya_tolga",
+        "display": "Atiba Hutchinson",
+        "aliases": [
+          "atiba",
+          "atiba hutchinson"
+        ],
+        "points": 14
+      }
+    ]
+  },
+  {
+    "id": "tr-10",
+    "pack": 1,
+    "category": "Fenerbahçe",
+    "question": "Fenerbahçe tarihinde akla ilk gelen 5 ikonik isim kimdir?",
+    "answers": [
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza"
+        ],
+        "points": 36
+      },
+      {
+        "id": "lefter",
+        "display": "Lefter Küçükandonyadis",
+        "aliases": [
+          "lefter",
+          "lefter kucukandonyadis",
+          "lefter küçükandonyadis",
+          "ordinaryus"
+        ],
+        "points": 23
+      },
+      {
+        "id": "can_bartu",
+        "display": "Can Bartu",
+        "aliases": [
+          "can bartu",
+          "sinyor"
+        ],
+        "points": 15
+      },
+      {
+        "id": "aykut_kocaman",
+        "display": "Aykut Kocaman",
+        "aliases": [
+          "aykut kocaman",
+          "aykut"
+        ],
+        "points": 14
+      },
+      {
+        "id": "volkan_demirel",
+        "display": "Volkan Demirel",
+        "aliases": [
+          "volkan demirel",
+          "volkan"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "tr-11",
+    "pack": 1,
+    "category": "Galatasaray",
+    "question": "Galatasaray tarihinde akla ilk gelen 5 ikonik isim kimdir?",
+    "answers": [
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 32
+      },
+      {
+        "id": "metin_oktay",
+        "display": "Metin Oktay",
+        "aliases": [
+          "metin oktay"
+        ],
+        "points": 24
+      },
+      {
+        "id": "fatih_terim",
+        "display": "Fatih Terim",
+        "aliases": [
+          "fatih terim",
+          "terim"
+        ],
+        "points": 19
+      },
+      {
+        "id": "muslera",
+        "display": "Fernando Muslera",
+        "aliases": [
+          "muslera",
+          "fernando muslera"
+        ],
+        "points": 14
+      },
+      {
+        "id": "icardi",
+        "display": "Mauro Icardi",
+        "aliases": [
+          "icardi",
+          "mauro icardi"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "tr-12",
+    "pack": 1,
+    "category": "Trabzonspor",
+    "question": "Trabzonspor tarihinde akla ilk gelen 5 efsane isim kimdir?",
+    "answers": [
+      {
+        "id": "senol_gunes",
+        "display": "Şenol Güneş",
+        "aliases": [
+          "senol gunes",
+          "şenol güneş",
+          "senol",
+          "şenol"
+        ],
+        "points": 30
+      },
+      {
+        "id": "fatih_tekke",
+        "display": "Fatih Tekke",
+        "aliases": [
+          "fatih tekke",
+          "sultan"
+        ],
+        "points": 22
+      },
+      {
+        "id": "hami_mandirali",
+        "display": "Hami Mandıralı",
+        "aliases": [
+          "hami mandirali",
+          "hami mandıralı",
+          "hami"
+        ],
+        "points": 20
+      },
+      {
+        "id": "ozkan_sumer",
+        "display": "Özkan Sümer",
+        "aliases": [
+          "ozkan sumer",
+          "özkan sümer"
+        ],
+        "points": 15
+      },
+      {
+        "id": "burak_yilmaz",
+        "display": "Burak Yılmaz",
+        "aliases": [
+          "burak yilmaz",
+          "burak yılmaz"
+        ],
+        "points": 13
+      }
+    ]
+  },
+  {
+    "id": "tr-13",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda '10 numara' denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 32
+      },
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza"
+        ],
+        "points": 29
+      },
+      {
+        "id": "sergen_yalcin",
+        "display": "Sergen Yalçın",
+        "aliases": [
+          "sergen yalcin",
+          "sergen yalçın",
+          "sergen"
+        ],
+        "points": 17
+      },
+      {
+        "id": "mesut_ozil",
+        "display": "Mesut Özil",
+        "aliases": [
+          "mesut ozil",
+          "mesut özil",
+          "mesut"
+        ],
+        "points": 12
+      },
+      {
+        "id": "emre_akbaba_or_arda",
+        "display": "Arda Güler",
+        "aliases": [
+          "arda guler",
+          "arda güler"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-14",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda akla ilk gelen 5 kaleci kimdir?",
+    "answers": [
+      {
+        "id": "rustu_recber",
+        "display": "Rüştü Reçber",
+        "aliases": [
+          "rustu recber",
+          "rüştü reçber",
+          "rustu",
+          "rüştü"
+        ],
+        "points": 34
+      },
+      {
+        "id": "volkan_demirel",
+        "display": "Volkan Demirel",
+        "aliases": [
+          "volkan demirel",
+          "volkan"
+        ],
+        "points": 25
+      },
+      {
+        "id": "muslera",
+        "display": "Fernando Muslera",
+        "aliases": [
+          "muslera",
+          "fernando muslera"
+        ],
+        "points": 20
+      },
+      {
+        "id": "tugay_or_turgay",
+        "display": "Turgay Şeren",
+        "aliases": [
+          "turgay seren",
+          "turgay şeren",
+          "berlin panteri"
+        ],
+        "points": 11
+      },
+      {
+        "id": "ugurcan_cakir",
+        "display": "Uğurcan Çakır",
+        "aliases": [
+          "ugurcan cakir",
+          "uğurcan çakır",
+          "ugurcan",
+          "uğurcan"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-15",
+    "pack": 1,
+    "category": "Milli Takım",
+    "question": "A Milli Takım'ın son jenerasyonunda parlayan, akla ilk gelen 5 genç/yıldız isim kimdir?",
+    "answers": [
+      {
+        "id": "arda_guler",
+        "display": "Arda Güler",
+        "aliases": [
+          "arda guler",
+          "arda güler"
+        ],
+        "points": 36
+      },
+      {
+        "id": "kenan_yildiz",
+        "display": "Kenan Yıldız",
+        "aliases": [
+          "kenan yildiz",
+          "kenan yıldız",
+          "kenan"
+        ],
+        "points": 26
+      },
+      {
+        "id": "hakan_calhanoglu",
+        "display": "Hakan Çalhanoğlu",
+        "aliases": [
+          "hakan calhanoglu",
+          "hakan çalhanoğlu",
+          "calhanoglu",
+          "çalhanoğlu"
+        ],
+        "points": 20
+      },
+      {
+        "id": "ferdi_kadioglu",
+        "display": "Ferdi Kadıoğlu",
+        "aliases": [
+          "ferdi kadioglu",
+          "ferdi kadıoğlu",
+          "ferdi"
+        ],
+        "points": 10
+      },
+      {
+        "id": "baris_alper_yilmaz",
+        "display": "Barış Alper Yılmaz",
+        "aliases": [
+          "baris alper yilmaz",
+          "barış alper yılmaz",
+          "baris alper",
+          "barış alper"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "tr-16",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Avrupa'nın büyük kulüplerinde oynamış Türk futbolcular denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "hakan_calhanoglu",
+        "display": "Hakan Çalhanoğlu",
+        "aliases": [
+          "hakan calhanoglu",
+          "hakan çalhanoğlu"
+        ],
+        "points": 29
+      },
+      {
+        "id": "arda_guler",
+        "display": "Arda Güler",
+        "aliases": [
+          "arda guler",
+          "arda güler"
+        ],
+        "points": 25
+      },
+      {
+        "id": "arda_turan",
+        "display": "Arda Turan",
+        "aliases": [
+          "arda turan"
+        ],
+        "points": 20
+      },
+      {
+        "id": "nuri_sahin",
+        "display": "Nuri Şahin",
+        "aliases": [
+          "nuri sahin",
+          "nuri şahin",
+          "nuri"
+        ],
+        "points": 14
+      },
+      {
+        "id": "nihat_kahveci",
+        "display": "Nihat Kahveci",
+        "aliases": [
+          "nihat kahveci"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "tr-17",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de frikik golleriyle akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza"
+        ],
+        "points": 31
+      },
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 27
+      },
+      {
+        "id": "selcuk_inan",
+        "display": "Selçuk İnan",
+        "aliases": [
+          "selcuk inan",
+          "selçuk inan",
+          "selcuk",
+          "selçuk"
+        ],
+        "points": 18
+      },
+      {
+        "id": "roberto_carlos",
+        "display": "Roberto Carlos",
+        "aliases": [
+          "roberto carlos"
+        ],
+        "points": 13
+      },
+      {
+        "id": "hami_mandirali",
+        "display": "Hami Mandıralı",
+        "aliases": [
+          "hami mandirali",
+          "hami mandıralı"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "tr-18",
+    "pack": 1,
+    "category": "Derbi",
+    "question": "Beşiktaş - Galatasaray veya Fenerbahçe - Beşiktaş derbilerinde akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "sergen_yalcin",
+        "display": "Sergen Yalçın",
+        "aliases": [
+          "sergen yalcin",
+          "sergen yalçın",
+          "sergen"
+        ],
+        "points": 29
+      },
+      {
+        "id": "quaresma",
+        "display": "Ricardo Quaresma",
+        "aliases": [
+          "quaresma",
+          "ricardo quaresma"
+        ],
+        "points": 22
+      },
+      {
+        "id": "burak_yilmaz",
+        "display": "Burak Yılmaz",
+        "aliases": [
+          "burak yilmaz",
+          "burak yılmaz"
+        ],
+        "points": 18
+      },
+      {
+        "id": "pascal_nouma",
+        "display": "Pascal Nouma",
+        "aliases": [
+          "pascal nouma",
+          "nouma"
+        ],
+        "points": 17
+      },
+      {
+        "id": "feyyaz_ucar",
+        "display": "Feyyaz Uçar",
+        "aliases": [
+          "feyyaz ucar",
+          "feyyaz uçar"
+        ],
+        "points": 14
+      }
+    ]
+  },
+  {
+    "id": "tr-19",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda 'Çubuklu' veya 'Parçalı' forma kültürünün en bilinen 5 sembolünden biri nedir? (Forma/kültür)",
+    "answers": [
+      {
+        "id": "cubuklu",
+        "display": "Çubuklu Forma",
+        "aliases": [
+          "cubuklu",
+          "cubuklu forma",
+          "çubuklu",
+          "çubuklu forma"
+        ],
+        "points": 32
+      },
+      {
+        "id": "parcali",
+        "display": "Parçalı Forma",
+        "aliases": [
+          "parcali",
+          "parcali forma",
+          "parçalı",
+          "parçalı forma"
+        ],
+        "points": 31
+      },
+      {
+        "id": "kartal_pencesi",
+        "display": "Kartal Pençesi",
+        "aliases": [
+          "kartal pencesi",
+          "kartal pençesi",
+          "kartal"
+        ],
+        "points": 15
+      },
+      {
+        "id": "bordo_mavi",
+        "display": "Bordo Mavi",
+        "aliases": [
+          "bordo mavi",
+          "bordo-mavi"
+        ],
+        "points": 12
+      },
+      {
+        "id": "ay_yildiz",
+        "display": "Ay Yıldız",
+        "aliases": [
+          "ay yildiz",
+          "ay yıldız"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-20",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de iz bırakmış teknik direktörler denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "fatih_terim",
+        "display": "Fatih Terim",
+        "aliases": [
+          "fatih terim",
+          "terim"
+        ],
+        "points": 35
+      },
+      {
+        "id": "senol_gunes",
+        "display": "Şenol Güneş",
+        "aliases": [
+          "senol gunes",
+          "şenol güneş"
+        ],
+        "points": 23
+      },
+      {
+        "id": "mustafa_denizli",
+        "display": "Mustafa Denizli",
+        "aliases": [
+          "mustafa denizli",
+          "denizli"
+        ],
+        "points": 17
+      },
+      {
+        "id": "aykut_kocaman",
+        "display": "Aykut Kocaman",
+        "aliases": [
+          "aykut kocaman"
+        ],
+        "points": 13
+      },
+      {
+        "id": "ersun_yanal",
+        "display": "Ersun Yanal",
+        "aliases": [
+          "ersun yanal",
+          "ersun"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "tr-21",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda penaltı kurtarmalarıyla akla ilk gelen 5 kaleci kimdir?",
+    "answers": [
+      {
+        "id": "muslera",
+        "display": "Fernando Muslera",
+        "aliases": [
+          "muslera",
+          "fernando muslera"
+        ],
+        "points": 30
+      },
+      {
+        "id": "volkan_demirel",
+        "display": "Volkan Demirel",
+        "aliases": [
+          "volkan demirel",
+          "volkan"
+        ],
+        "points": 26
+      },
+      {
+        "id": "rustu_recber",
+        "display": "Rüştü Reçber",
+        "aliases": [
+          "rustu recber",
+          "rüştü reçber"
+        ],
+        "points": 21
+      },
+      {
+        "id": "mert_gunok",
+        "display": "Mert Günok",
+        "aliases": [
+          "mert gunok",
+          "mert günok",
+          "mert"
+        ],
+        "points": 13
+      },
+      {
+        "id": "altay_bayindir",
+        "display": "Altay Bayındır",
+        "aliases": [
+          "altay bayindir",
+          "altay bayındır",
+          "altay"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-22",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig'de son dakikada atılan dramatik gollerle akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "semih_senturk",
+        "display": "Semih Şentürk",
+        "aliases": [
+          "semih senturk",
+          "semih şentürk",
+          "semih"
+        ],
+        "points": 28
+      },
+      {
+        "id": "icardi",
+        "display": "Mauro Icardi",
+        "aliases": [
+          "icardi",
+          "mauro icardi"
+        ],
+        "points": 24
+      },
+      {
+        "id": "umut_bulut",
+        "display": "Umut Bulut",
+        "aliases": [
+          "umut bulut",
+          "umut"
+        ],
+        "points": 17
+      },
+      {
+        "id": "webo",
+        "display": "Pierre Webó",
+        "aliases": [
+          "webo",
+          "pierre webo",
+          "pierre webó"
+        ],
+        "points": 16
+      },
+      {
+        "id": "sow",
+        "display": "Moussa Sow",
+        "aliases": [
+          "sow",
+          "moussa sow"
+        ],
+        "points": 15
+      }
+    ]
+  },
+  {
+    "id": "tr-23",
+    "pack": 1,
+    "category": "Milli Takım",
+    "question": "A Milli Takım'ın EURO 2024 çeyrek final yolculuğunda akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "arda_guler",
+        "display": "Arda Güler",
+        "aliases": [
+          "arda guler",
+          "arda güler"
+        ],
+        "points": 33
+      },
+      {
+        "id": "mert_gunok",
+        "display": "Mert Günok",
+        "aliases": [
+          "mert gunok",
+          "mert günok"
+        ],
+        "points": 26
+      },
+      {
+        "id": "merih_demiral",
+        "display": "Merih Demiral",
+        "aliases": [
+          "merih demiral",
+          "merih"
+        ],
+        "points": 18
+      },
+      {
+        "id": "hakan_calhanoglu",
+        "display": "Hakan Çalhanoğlu",
+        "aliases": [
+          "hakan calhanoglu",
+          "hakan çalhanoğlu"
+        ],
+        "points": 13
+      },
+      {
+        "id": "kenan_yildiz",
+        "display": "Kenan Yıldız",
+        "aliases": [
+          "kenan yildiz",
+          "kenan yıldız"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "tr-24",
+    "pack": 1,
+    "category": "Türk Futbolu",
+    "question": "Türk futbolunda 'Çalım' ve 'Bire bir' denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "quaresma",
+        "display": "Ricardo Quaresma",
+        "aliases": [
+          "quaresma",
+          "ricardo quaresma"
+        ],
+        "points": 32
+      },
+      {
+        "id": "hasan_sas",
+        "display": "Hasan Şaş",
+        "aliases": [
+          "hasan sas",
+          "hasan şaş"
+        ],
+        "points": 21
+      },
+      {
+        "id": "arda_turan",
+        "display": "Arda Turan",
+        "aliases": [
+          "arda turan"
+        ],
+        "points": 17
+      },
+      {
+        "id": "emre_mor",
+        "display": "Emre Mor",
+        "aliases": [
+          "emre mor"
+        ],
+        "points": 16
+      },
+      {
+        "id": "kenan_yildiz",
+        "display": "Kenan Yıldız",
+        "aliases": [
+          "kenan yildiz",
+          "kenan yıldız"
+        ],
+        "points": 14
+      }
+    ]
+  },
+  {
+    "id": "tr-25",
+    "pack": 1,
+    "category": "Süper Lig",
+    "question": "Süper Lig tarihinde en çok iz bırakan Brezilyalı futbolcular denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "alex",
+        "display": "Alex de Souza",
+        "aliases": [
+          "alex",
+          "alex de souza"
+        ],
+        "points": 38
+      },
+      {
+        "id": "mario_jardel",
+        "display": "Mario Jardel",
+        "aliases": [
+          "jardel",
+          "mario jardel"
+        ],
+        "points": 20
+      },
+      {
+        "id": "taffarel",
+        "display": "Cláudio Taffarel",
+        "aliases": [
+          "taffarel",
+          "claudio taffarel",
+          "cláudio taffarel"
+        ],
+        "points": 16
+      },
+      {
+        "id": "marcio_nobre",
+        "display": "Mércio / Márcio Nobre",
+        "aliases": [
+          "nobre",
+          "marcio nobre",
+          "márcio nobre"
+        ],
+        "points": 14
+      },
+      {
+        "id": "talisca",
+        "display": "Anderson Talisca",
+        "aliases": [
+          "talisca",
+          "anderson talisca"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "ucl-01",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "c. ronaldo",
+          "cristiano ronaldo",
+          "cr7"
+        ],
+        "points": 38
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "leo messi",
+          "lionel messi"
+        ],
+        "points": 31
+      },
+      {
+        "id": "benzema",
+        "display": "Karim Benzema",
+        "aliases": [
+          "benzema",
+          "karim benzema"
+        ],
+        "points": 12
+      },
+      {
+        "id": "zidane",
+        "display": "Zinedine Zidane",
+        "aliases": [
+          "zidane",
+          "zinedine zidane",
+          "zizou"
+        ],
+        "points": 10
+      },
+      {
+        "id": "lewandowski",
+        "display": "Robert Lewandowski",
+        "aliases": [
+          "lewandowski",
+          "robert lewandowski",
+          "lewa"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "ucl-02",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi tarihinde en çok kupa kazanan kulüpler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 48
+      },
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 18
+      },
+      {
+        "id": "bayern_munich",
+        "display": "Bayern Münih",
+        "aliases": [
+          "bayern munih",
+          "bayern münih",
+          "bayern",
+          "bayern munich"
+        ],
+        "points": 13
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 12
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "ucl-03",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde unutulmaz geri dönüşler ve mucize geceler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 36
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 22
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 21
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd",
+          "manu"
+        ],
+        "points": 11
+      },
+      {
+        "id": "ajax",
+        "display": "Ajax",
+        "aliases": [
+          "ajax"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-04",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde Türkiye'yi temsil eden takımlar arasında Avrupa geceleriyle akla ilk gelen 5 kulüp hangisidir?",
+    "answers": [
+      {
+        "id": "galatasaray",
+        "display": "Galatasaray",
+        "aliases": [
+          "galatasaray",
+          "gs"
+        ],
+        "points": 44
+      },
+      {
+        "id": "fenerbahce",
+        "display": "Fenerbahçe",
+        "aliases": [
+          "fenerbahce",
+          "fenerbahçe",
+          "fb"
+        ],
+        "points": 22
+      },
+      {
+        "id": "besiktas",
+        "display": "Beşiktaş",
+        "aliases": [
+          "besiktas",
+          "beşiktaş",
+          "bjk"
+        ],
+        "points": 19
+      },
+      {
+        "id": "trabzonspor",
+        "display": "Trabzonspor",
+        "aliases": [
+          "trabzonspor",
+          "ts"
+        ],
+        "points": 9
+      },
+      {
+        "id": "basaksehir",
+        "display": "İstanbul Başakşehir",
+        "aliases": [
+          "basaksehir",
+          "başakşehir",
+          "istanbul basaksehir",
+          "istanbul başakşehir"
+        ],
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "ucl-05",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde 'Hat-Trick' denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo",
+          "cr7"
+        ],
+        "points": 41
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 32
+      },
+      {
+        "id": "neymar",
+        "display": "Neymar Jr.",
+        "aliases": [
+          "neymar",
+          "neymar jr"
+        ],
+        "points": 10
+      },
+      {
+        "id": "lukas_moura",
+        "display": "Lucas Moura",
+        "aliases": [
+          "lucas moura",
+          "moura"
+        ],
+        "points": 9
+      },
+      {
+        "id": "benzema",
+        "display": "Karim Benzema",
+        "aliases": [
+          "benzema",
+          "karim benzema"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "ucl-06",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nin ikonik teknik direktörleri denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "ancelotti",
+        "display": "Carlo Ancelotti",
+        "aliases": [
+          "ancelotti",
+          "carlo ancelotti"
+        ],
+        "points": 33
+      },
+      {
+        "id": "guardiola",
+        "display": "Pep Guardiola",
+        "aliases": [
+          "guardiola",
+          "pep guardiola",
+          "pep"
+        ],
+        "points": 27
+      },
+      {
+        "id": "zidane",
+        "display": "Zinedine Zidane",
+        "aliases": [
+          "zidane",
+          "zinedine zidane"
+        ],
+        "points": 17
+      },
+      {
+        "id": "alex_ferguson",
+        "display": "Sir Alex Ferguson",
+        "aliases": [
+          "alex ferguson",
+          "ferguson",
+          "sir alex ferguson"
+        ],
+        "points": 13
+      },
+      {
+        "id": "mourinho",
+        "display": "José Mourinho",
+        "aliases": [
+          "mourinho",
+          "jose mourinho",
+          "josé mourinho"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-07",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi finalinde unutulmaz gol atmış 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "zidane",
+        "display": "Zinedine Zidane",
+        "aliases": [
+          "zidane",
+          "zinedine zidane"
+        ],
+        "points": 31
+      },
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo"
+        ],
+        "points": 24
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 19
+      },
+      {
+        "id": "gareth_bale",
+        "display": "Gareth Bale",
+        "aliases": [
+          "gareth bale",
+          "bale"
+        ],
+        "points": 15
+      },
+      {
+        "id": "sergio_ramos",
+        "display": "Sergio Ramos",
+        "aliases": [
+          "sergio ramos",
+          "ramos"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "ucl-08",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde Türk futbolcuların unutulmaz performansları denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "burak_yilmaz",
+        "display": "Burak Yılmaz",
+        "aliases": [
+          "burak yilmaz",
+          "burak yılmaz"
+        ],
+        "points": 28
+      },
+      {
+        "id": "hakan_calhanoglu",
+        "display": "Hakan Çalhanoğlu",
+        "aliases": [
+          "hakan calhanoglu",
+          "hakan çalhanoğlu"
+        ],
+        "points": 24
+      },
+      {
+        "id": "arda_turan",
+        "display": "Arda Turan",
+        "aliases": [
+          "arda turan"
+        ],
+        "points": 20
+      },
+      {
+        "id": "tuncay_sanli",
+        "display": "Tuncay Şanlı",
+        "aliases": [
+          "tuncay sanli",
+          "tuncay şanlı"
+        ],
+        "points": 16
+      },
+      {
+        "id": "arda_guler",
+        "display": "Arda Güler",
+        "aliases": [
+          "arda guler",
+          "arda güler"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "ucl-09",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi tarihinde kaleciler denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "neuer",
+        "display": "Manuel Neuer",
+        "aliases": [
+          "neuer",
+          "manuel neuer"
+        ],
+        "points": 32
+      },
+      {
+        "id": "casillas",
+        "display": "Iker Casillas",
+        "aliases": [
+          "casillas",
+          "iker casillas"
+        ],
+        "points": 28
+      },
+      {
+        "id": "courtois",
+        "display": "Thibaut Courtois",
+        "aliases": [
+          "courtois",
+          "thibaut courtois"
+        ],
+        "points": 18
+      },
+      {
+        "id": "buffon",
+        "display": "Gianluigi Buffon",
+        "aliases": [
+          "buffon",
+          "gianluigi buffon"
+        ],
+        "points": 12
+      },
+      {
+        "id": "alisson",
+        "display": "Alisson Becker",
+        "aliases": [
+          "alisson",
+          "alisson becker"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-10",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde 'Kupa Kulağı' (Büyük Kulaklı Kupa) ile özdeşleşen 5 sembolik kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 45
+      },
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 18
+      },
+      {
+        "id": "bayern_munich",
+        "display": "Bayern Münih",
+        "aliases": [
+          "bayern munih",
+          "bayern münih",
+          "bayern"
+        ],
+        "points": 14
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 13
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-11",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde son yıllarda en çok adından söz ettiren 5 golcü/yıldız kimdir?",
+    "answers": [
+      {
+        "id": "haaland",
+        "display": "Erling Haaland",
+        "aliases": [
+          "haaland",
+          "erling haaland"
+        ],
+        "points": 33
+      },
+      {
+        "id": "mbappe",
+        "display": "Kylian Mbappé",
+        "aliases": [
+          "mbappe",
+          "mbappé",
+          "kylian mbappe",
+          "kylian mbappé"
+        ],
+        "points": 30
+      },
+      {
+        "id": "vinicius_jr",
+        "display": "Vinícius Júnior",
+        "aliases": [
+          "vinicius",
+          "vinícius",
+          "vinicius jr",
+          "vini jr"
+        ],
+        "points": 20
+      },
+      {
+        "id": "bellingham",
+        "display": "Jude Bellingham",
+        "aliases": [
+          "bellingham",
+          "jude bellingham"
+        ],
+        "points": 10
+      },
+      {
+        "id": "kane",
+        "display": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "points": 7
+      }
+    ]
+  },
+  {
+    "id": "ucl-12",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde 'Zor Grup' veya 'Ölüm Grubu' denince akla gelen 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "dortmund",
+        "display": "Borussia Dortmund",
+        "aliases": [
+          "dortmund",
+          "borussia dortmund",
+          "bvb"
+        ],
+        "points": 26
+      },
+      {
+        "id": "psg",
+        "display": "Paris Saint-Germain",
+        "aliases": [
+          "psg",
+          "paris saint-germain",
+          "paris saint germain"
+        ],
+        "points": 24
+      },
+      {
+        "id": "napoli",
+        "display": "Napoli",
+        "aliases": [
+          "napoli"
+        ],
+        "points": 18
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 17
+      },
+      {
+        "id": "galatasaray",
+        "display": "Galatasaray",
+        "aliases": [
+          "galatasaray",
+          "gs"
+        ],
+        "points": 15
+      }
+    ]
+  },
+  {
+    "id": "ucl-13",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi eleme turlarında rakipleri en çok korkutan 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo"
+        ],
+        "points": 42
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 28
+      },
+      {
+        "id": "benzema",
+        "display": "Karim Benzema",
+        "aliases": [
+          "benzema",
+          "karim benzema"
+        ],
+        "points": 13
+      },
+      {
+        "id": "mbappe",
+        "display": "Kylian Mbappé",
+        "aliases": [
+          "mbappe",
+          "mbappé",
+          "kylian mbappe"
+        ],
+        "points": 9
+      },
+      {
+        "id": "salah",
+        "display": "Mohamed Salah",
+        "aliases": [
+          "salah",
+          "mohamed salah"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "ucl-14",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde orta saha maestrosu denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "modric",
+        "display": "Luka Modrić",
+        "aliases": [
+          "modric",
+          "modrić",
+          "luka modric",
+          "luka modrić"
+        ],
+        "points": 31
+      },
+      {
+        "id": "iniesta",
+        "display": "Andrés Iniesta",
+        "aliases": [
+          "iniesta",
+          "andres iniesta",
+          "andrés iniesta"
+        ],
+        "points": 26
+      },
+      {
+        "id": "kroos",
+        "display": "Toni Kroos",
+        "aliases": [
+          "kroos",
+          "toni kroos"
+        ],
+        "points": 20
+      },
+      {
+        "id": "xavi",
+        "display": "Xavi Hernández",
+        "aliases": [
+          "xavi",
+          "xavi hernandez"
+        ],
+        "points": 14
+      },
+      {
+        "id": "de_bruyne",
+        "display": "Kevin De Bruyne",
+        "aliases": [
+          "de bruyne",
+          "kevin de bruyne",
+          "kdb"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "ucl-15",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi tarihinde hiç kupa kazanamamış ama akla ilk gelen 5 kulüp hangisidir?",
+    "answers": [
+      {
+        "id": "psg",
+        "display": "Paris Saint-Germain",
+        "aliases": [
+          "psg",
+          "paris saint-germain"
+        ],
+        "points": 34
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 24
+      },
+      {
+        "id": "atletico_madrid",
+        "display": "Atlético Madrid",
+        "aliases": [
+          "atletico madrid",
+          "atlético madrid",
+          "atletico"
+        ],
+        "points": 21
+      },
+      {
+        "id": "manchester_city",
+        "display": "Manchester City",
+        "aliases": [
+          "manchester city",
+          "man city",
+          "city"
+        ],
+        "points": 12
+      },
+      {
+        "id": "tottenham",
+        "display": "Tottenham Hotspur",
+        "aliases": [
+          "tottenham",
+          "tottenham hotspur",
+          "spurs"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "ucl-16",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde unutulmaz ikililer / hücum hatları denince akla ilk gelen 5 ikiliden biri nedir? (İsim veya ikili)",
+    "answers": [
+      {
+        "id": "ronaldo_benzema",
+        "display": "Ronaldo - Benzema",
+        "aliases": [
+          "ronaldo benzema",
+          "ronaldo - benzema",
+          "bbc"
+        ],
+        "points": 32
+      },
+      {
+        "id": "messi_suarez",
+        "display": "Messi - Suárez",
+        "aliases": [
+          "messi suarez",
+          "messi - suarez",
+          "msn"
+        ],
+        "points": 29
+      },
+      {
+        "id": "robben_ribery",
+        "display": "Robben - Ribéry",
+        "aliases": [
+          "robben ribery",
+          "robben - ribery",
+          "robben"
+        ],
+        "points": 20
+      },
+      {
+        "id": "xavi_iniesta",
+        "display": "Xavi - Iniesta",
+        "aliases": [
+          "xavi iniesta",
+          "xavi - iniesta"
+        ],
+        "points": 11
+      },
+      {
+        "id": "salah_mane",
+        "display": "Salah - Mané",
+        "aliases": [
+          "salah mane",
+          "salah - mane"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "ucl-17",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde İngiliz kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 33
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 25
+      },
+      {
+        "id": "manchester_city",
+        "display": "Manchester City",
+        "aliases": [
+          "manchester city",
+          "man city"
+        ],
+        "points": 18
+      },
+      {
+        "id": "chelsea",
+        "display": "Chelsea",
+        "aliases": [
+          "chelsea"
+        ],
+        "points": 15
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "ucl-18",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde İtalyan kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 38
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 25
+      },
+      {
+        "id": "juventus",
+        "display": "Juventus",
+        "aliases": [
+          "juventus",
+          "juve"
+        ],
+        "points": 24
+      },
+      {
+        "id": "napoli",
+        "display": "Napoli",
+        "aliases": [
+          "napoli"
+        ],
+        "points": 8
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "ucl-19",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde Alman kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "bayern_munich",
+        "display": "Bayern Münih",
+        "aliases": [
+          "bayern munih",
+          "bayern münih",
+          "bayern",
+          "bayern munich"
+        ],
+        "points": 54
+      },
+      {
+        "id": "borussia_dortmund",
+        "display": "Borussia Dortmund",
+        "aliases": [
+          "borussia dortmund",
+          "dortmund",
+          "bvb"
+        ],
+        "points": 26
+      },
+      {
+        "id": "bayer_leverkusen",
+        "display": "Bayer Leverkusen",
+        "aliases": [
+          "bayer leverkusen",
+          "leverkusen"
+        ],
+        "points": 9
+      },
+      {
+        "id": "rb_leipzig",
+        "display": "RB Leipzig",
+        "aliases": [
+          "rb leipzig",
+          "leipzig"
+        ],
+        "points": 6
+      },
+      {
+        "id": "schalke",
+        "display": "Schalke 04",
+        "aliases": [
+          "schalke",
+          "schalke 04"
+        ],
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "ucl-20",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde genç yaşta sahne alıp parlayan 5 yıldız isim kimdir?",
+    "answers": [
+      {
+        "id": "lamine_yamal",
+        "display": "Lamine Yamal",
+        "aliases": [
+          "lamine yamal",
+          "yamal"
+        ],
+        "points": 30
+      },
+      {
+        "id": "mbappe",
+        "display": "Kylian Mbappé",
+        "aliases": [
+          "mbappe",
+          "mbappé",
+          "kylian mbappe"
+        ],
+        "points": 27
+      },
+      {
+        "id": "haaland",
+        "display": "Erling Haaland",
+        "aliases": [
+          "haaland",
+          "erling haaland"
+        ],
+        "points": 20
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 13
+      },
+      {
+        "id": "bellingham",
+        "display": "Jude Bellingham",
+        "aliases": [
+          "bellingham",
+          "jude bellingham"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-21",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi tarihinde stoper / savunma lideri denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "sergio_ramos",
+        "display": "Sergio Ramos",
+        "aliases": [
+          "sergio ramos",
+          "ramos"
+        ],
+        "points": 37
+      },
+      {
+        "id": "maldini",
+        "display": "Paolo Maldini",
+        "aliases": [
+          "maldini",
+          "paolo maldini"
+        ],
+        "points": 25
+      },
+      {
+        "id": "van_dijk",
+        "display": "Virgil van Dijk",
+        "aliases": [
+          "van dijk",
+          "virgil van dijk"
+        ],
+        "points": 15
+      },
+      {
+        "id": "puyol",
+        "display": "Carles Puyol",
+        "aliases": [
+          "puyol",
+          "carles puyol"
+        ],
+        "points": 13
+      },
+      {
+        "id": "chiellini",
+        "display": "Giorgio Chiellini",
+        "aliases": [
+          "chiellini",
+          "giorgio chiellini"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-22",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde sürpriz yarı final / final koşularıyla akla ilk gelen 5 takımdan biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "ajax",
+        "display": "Ajax",
+        "aliases": [
+          "ajax"
+        ],
+        "points": 35
+      },
+      {
+        "id": "tottenham",
+        "display": "Tottenham Hotspur",
+        "aliases": [
+          "tottenham",
+          "spurs"
+        ],
+        "points": 22
+      },
+      {
+        "id": "monaco",
+        "display": "AS Monaco",
+        "aliases": [
+          "monaco",
+          "as monaco"
+        ],
+        "points": 18
+      },
+      {
+        "id": "porto",
+        "display": "FC Porto",
+        "aliases": [
+          "porto",
+          "fc porto"
+        ],
+        "points": 14
+      },
+      {
+        "id": "atalanta",
+        "display": "Atalanta",
+        "aliases": [
+          "atalanta"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "ucl-23",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde frikik ve uzaktan şut golleriyle akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo"
+        ],
+        "points": 36
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 25
+      },
+      {
+        "id": "juninho",
+        "display": "Juninho Pernambucano",
+        "aliases": [
+          "juninho",
+          "juninho pernambucano"
+        ],
+        "points": 16
+      },
+      {
+        "id": "roberto_carlos",
+        "display": "Roberto Carlos",
+        "aliases": [
+          "roberto carlos"
+        ],
+        "points": 13
+      },
+      {
+        "id": "de_bruyne",
+        "display": "Kevin De Bruyne",
+        "aliases": [
+          "de bruyne",
+          "kevin de bruyne"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "ucl-24",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi'nde 'Klasik / Büyük Rekabet' denince akla ilk gelen 5 eşleşmeden veya takımdan biri nedir? (Takım)",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 38
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 30
+      },
+      {
+        "id": "bayern_munich",
+        "display": "Bayern Münih",
+        "aliases": [
+          "bayern munih",
+          "bayern münih",
+          "bayern"
+        ],
+        "points": 14
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 10
+      },
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "ucl-25",
+    "pack": 2,
+    "category": "Şampiyonlar Ligi",
+    "question": "Şampiyonlar Ligi tarihinde Brezilyalı efsaneler denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "ronaldinho",
+        "display": "Ronaldinho",
+        "aliases": [
+          "ronaldinho",
+          "ronaldo gaucho"
+        ],
+        "points": 28
+      },
+      {
+        "id": "kaka",
+        "display": "Kaká",
+        "aliases": [
+          "kaka",
+          "kaká",
+          "ricardo kaka"
+        ],
+        "points": 24
+      },
+      {
+        "id": "neymar",
+        "display": "Neymar Jr.",
+        "aliases": [
+          "neymar",
+          "neymar jr"
+        ],
+        "points": 20
+      },
+      {
+        "id": "r9",
+        "display": "Ronaldo Nazário",
+        "aliases": [
+          "ronaldo nazario",
+          "ronaldo nazário",
+          "r9",
+          "fenomeno"
+        ],
+        "points": 16
+      },
+      {
+        "id": "marcelo",
+        "display": "Marcelo",
+        "aliases": [
+          "marcelo"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "uel-01",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi (ve UEFA Kupası) denince Türk futbolunda akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "galatasaray",
+        "display": "Galatasaray",
+        "aliases": [
+          "galatasaray",
+          "gs"
+        ],
+        "points": 54
+      },
+      {
+        "id": "fenerbahce",
+        "display": "Fenerbahçe",
+        "aliases": [
+          "fenerbahce",
+          "fenerbahçe",
+          "fb"
+        ],
+        "points": 22
+      },
+      {
+        "id": "besiktas",
+        "display": "Beşiktaş",
+        "aliases": [
+          "besiktas",
+          "beşiktaş",
+          "bjk"
+        ],
+        "points": 14
+      },
+      {
+        "id": "trabzonspor",
+        "display": "Trabzonspor",
+        "aliases": [
+          "trabzonspor",
+          "ts"
+        ],
+        "points": 6
+      },
+      {
+        "id": "basaksehir",
+        "display": "İstanbul Başakşehir",
+        "aliases": [
+          "basaksehir",
+          "başakşehir",
+          "istanbul basaksehir",
+          "istanbul başakşehir"
+        ],
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "uel-02",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi tarihinde en çok kupa kazanan kulüp denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 56
+      },
+      {
+        "id": "atletico_madrid",
+        "display": "Atlético Madrid",
+        "aliases": [
+          "atletico madrid",
+          "atlético madrid",
+          "atletico"
+        ],
+        "points": 15
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 11
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 10
+      },
+      {
+        "id": "porto",
+        "display": "FC Porto",
+        "aliases": [
+          "porto",
+          "fc porto"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "uel-03",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Galatasaray'ın 2000 UEFA Kupası zaferi denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 32
+      },
+      {
+        "id": "fatih_terim",
+        "display": "Fatih Terim",
+        "aliases": [
+          "fatih terim",
+          "terim"
+        ],
+        "points": 27
+      },
+      {
+        "id": "hakan_sukur",
+        "display": "Hakan Şükür",
+        "aliases": [
+          "hakan sukur",
+          "hakan şükür"
+        ],
+        "points": 18
+      },
+      {
+        "id": "taffarel",
+        "display": "Cláudio Taffarel",
+        "aliases": [
+          "taffarel",
+          "claudio taffarel",
+          "cláudio taffarel"
+        ],
+        "points": 13
+      },
+      {
+        "id": "popescu",
+        "display": "Gheorghe Popescu",
+        "aliases": [
+          "popescu",
+          "gheorghe popescu"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-04",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde son yıllarda kupa kaldıran veya finale çıkan 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 30
+      },
+      {
+        "id": "atalanta",
+        "display": "Atalanta",
+        "aliases": [
+          "atalanta"
+        ],
+        "points": 22
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 19
+      },
+      {
+        "id": "bayer_leverkusen",
+        "display": "Bayer Leverkusen",
+        "aliases": [
+          "bayer leverkusen",
+          "leverkusen"
+        ],
+        "points": 16
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 13
+      }
+    ]
+  },
+  {
+    "id": "uel-05",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Fenerbahçe'nin 2012-13 Avrupa Ligi yarı final yürüyüşünde akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "aykut_kocaman",
+        "display": "Aykut Kocaman",
+        "aliases": [
+          "aykut kocaman",
+          "aykut"
+        ],
+        "points": 27
+      },
+      {
+        "id": "sow",
+        "display": "Moussa Sow",
+        "aliases": [
+          "sow",
+          "moussa sow"
+        ],
+        "points": 22
+      },
+      {
+        "id": "webo",
+        "display": "Pierre Webó",
+        "aliases": [
+          "webo",
+          "pierre webo",
+          "pierre webó"
+        ],
+        "points": 19
+      },
+      {
+        "id": "volkan_demirel",
+        "display": "Volkan Demirel",
+        "aliases": [
+          "volkan demirel",
+          "volkan"
+        ],
+        "points": 17
+      },
+      {
+        "id": "kuyt",
+        "display": "Dirk Kuyt",
+        "aliases": [
+          "kuyt",
+          "dirk kuyt"
+        ],
+        "points": 15
+      }
+    ]
+  },
+  {
+    "id": "uel-06",
+    "pack": 3,
+    "category": "Konferans Ligi",
+    "question": "Konferans Ligi (UEFA Conference League) denince akla ilk gelen 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 32
+      },
+      {
+        "id": "west_ham",
+        "display": "West Ham United",
+        "aliases": [
+          "west ham",
+          "west ham united"
+        ],
+        "points": 24
+      },
+      {
+        "id": "olympiacos",
+        "display": "Olympiacos",
+        "aliases": [
+          "olympiacos",
+          "olympiakos"
+        ],
+        "points": 19
+      },
+      {
+        "id": "fiorentina",
+        "display": "Fiorentina",
+        "aliases": [
+          "fiorentina"
+        ],
+        "points": 15
+      },
+      {
+        "id": "chelsea",
+        "display": "Chelsea",
+        "aliases": [
+          "chelsea"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-07",
+    "pack": 3,
+    "category": "Konferans Ligi",
+    "question": "Konferans Ligi'nde Türkiye'den öne çıkan ve çeyrek final / son turlar heyecanı yaşatan 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "fenerbahce",
+        "display": "Fenerbahçe",
+        "aliases": [
+          "fenerbahce",
+          "fenerbahçe",
+          "fb"
+        ],
+        "points": 42
+      },
+      {
+        "id": "basaksehir",
+        "display": "İstanbul Başakşehir",
+        "aliases": [
+          "basaksehir",
+          "başakşehir",
+          "istanbul basaksehir",
+          "istanbul başakşehir"
+        ],
+        "points": 25
+      },
+      {
+        "id": "besiktas",
+        "display": "Beşiktaş",
+        "aliases": [
+          "besiktas",
+          "beşiktaş",
+          "bjk"
+        ],
+        "points": 17
+      },
+      {
+        "id": "trabzonspor",
+        "display": "Trabzonspor",
+        "aliases": [
+          "trabzonspor",
+          "ts"
+        ],
+        "points": 10
+      },
+      {
+        "id": "sivasspor",
+        "display": "Sivasspor",
+        "aliases": [
+          "sivasspor",
+          "sivas"
+        ],
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "uel-08",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde unutulmaz golcü performanslarıyla akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "falcao",
+        "display": "Radamel Falcao",
+        "aliases": [
+          "falcao",
+          "radamel falcao"
+        ],
+        "points": 38
+      },
+      {
+        "id": "aubameyang",
+        "display": "Pierre-Emerick Aubameyang",
+        "aliases": [
+          "aubameyang",
+          "pierre-emerick aubameyang",
+          "auba"
+        ],
+        "points": 21
+      },
+      {
+        "id": "lukaku",
+        "display": "Romelu Lukaku",
+        "aliases": [
+          "lukaku",
+          "romelu lukaku"
+        ],
+        "points": 15
+      },
+      {
+        "id": "immobile_or_bacca",
+        "display": "Ciro Immobile",
+        "aliases": [
+          "immobile",
+          "ciro immobile"
+        ],
+        "points": 14
+      },
+      {
+        "id": "rashford",
+        "display": "Marcus Rashford",
+        "aliases": [
+          "rashford",
+          "marcus rashford"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "uel-09",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Beşiktaş'ın Avrupa kupalarında (Avrupa Ligi / UEFA) akla ilk gelen 5 yıldızından biri nedir? (Futbolcu)",
+    "answers": [
+      {
+        "id": "quaresma",
+        "display": "Ricardo Quaresma",
+        "aliases": [
+          "quaresma",
+          "ricardo quaresma"
+        ],
+        "points": 38
+      },
+      {
+        "id": "aboubakar",
+        "display": "Vincent Aboubakar",
+        "aliases": [
+          "aboubakar",
+          "vincent aboubakar"
+        ],
+        "points": 24
+      },
+      {
+        "id": "talisca",
+        "display": "Anderson Talisca",
+        "aliases": [
+          "talisca",
+          "anderson talisca"
+        ],
+        "points": 16
+      },
+      {
+        "id": "gomez",
+        "display": "Mario Gomez",
+        "aliases": [
+          "mario gomez",
+          "gomez"
+        ],
+        "points": 12
+      },
+      {
+        "id": "atiba",
+        "display": "Atiba Hutchinson",
+        "aliases": [
+          "atiba",
+          "atiba hutchinson"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-10",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde 'Sürpriz / Peri Masalı' denince akla ilk gelen 5 takımdan biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "eintracht_frankfurt",
+        "display": "Eintracht Frankfurt",
+        "aliases": [
+          "frankfurt",
+          "eintracht frankfurt"
+        ],
+        "points": 33
+      },
+      {
+        "id": "atalanta",
+        "display": "Atalanta",
+        "aliases": [
+          "atalanta"
+        ],
+        "points": 25
+      },
+      {
+        "id": "bayer_leverkusen",
+        "display": "Bayer Leverkusen",
+        "aliases": [
+          "bayer leverkusen",
+          "leverkusen"
+        ],
+        "points": 18
+      },
+      {
+        "id": "villarreal",
+        "display": "Villarreal",
+        "aliases": [
+          "villarreal"
+        ],
+        "points": 14
+      },
+      {
+        "id": "bodo_glimt_or_rangers",
+        "display": "Rangers",
+        "aliases": [
+          "rangers",
+          "glasgow rangers"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-11",
+    "pack": 3,
+    "category": "Konferans Ligi",
+    "question": "Konferans Ligi'nin ilk şampiyonu ve o final gecesi denince akla ilk gelen 5 unsur/isimden biri nedir?",
+    "answers": [
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 38
+      },
+      {
+        "id": "mourinho",
+        "display": "José Mourinho",
+        "aliases": [
+          "mourinho",
+          "jose mourinho",
+          "josé mourinho"
+        ],
+        "points": 28
+      },
+      {
+        "id": "zaniolo",
+        "display": "Nicolò Zaniolo",
+        "aliases": [
+          "zaniolo",
+          "nicolo zaniolo",
+          "nicolò zaniolo"
+        ],
+        "points": 14
+      },
+      {
+        "id": "feyenoord",
+        "display": "Feyenoord",
+        "aliases": [
+          "feyenoord"
+        ],
+        "points": 12
+      },
+      {
+        "id": "tiran",
+        "display": "Tiran",
+        "aliases": [
+          "tiran",
+          "tirana"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "uel-12",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde İngiliz kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 32
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 24
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 18
+      },
+      {
+        "id": "chelsea",
+        "display": "Chelsea",
+        "aliases": [
+          "chelsea"
+        ],
+        "points": 15
+      },
+      {
+        "id": "west_ham",
+        "display": "West Ham United",
+        "aliases": [
+          "west ham",
+          "west ham united"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "uel-13",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde İtalyan kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 33
+      },
+      {
+        "id": "atalanta",
+        "display": "Atalanta",
+        "aliases": [
+          "atalanta"
+        ],
+        "points": 24
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 18
+      },
+      {
+        "id": "juventus",
+        "display": "Juventus",
+        "aliases": [
+          "juventus",
+          "juve"
+        ],
+        "points": 14
+      },
+      {
+        "id": "fiorentina",
+        "display": "Fiorentina",
+        "aliases": [
+          "fiorentina"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "uel-14",
+    "pack": 3,
+    "category": "Avrupa Kupaları",
+    "question": "Avrupa kupalarında Türk takımlarının deplasman atmosferiyle öne çıkan 5 rakip/ülke veya takımdan biri nedir? (Takım)",
+    "answers": [
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 28
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 22
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 19
+      },
+      {
+        "id": "dortmund",
+        "display": "Borussia Dortmund",
+        "aliases": [
+          "dortmund",
+          "borussia dortmund",
+          "bvb"
+        ],
+        "points": 17
+      },
+      {
+        "id": "ajax",
+        "display": "Ajax",
+        "aliases": [
+          "ajax"
+        ],
+        "points": 14
+      }
+    ]
+  },
+  {
+    "id": "uel-15",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde teknik direktör denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "unai_emery",
+        "display": "Unai Emery",
+        "aliases": [
+          "unai emery",
+          "emery"
+        ],
+        "points": 42
+      },
+      {
+        "id": "mourinho",
+        "display": "José Mourinho",
+        "aliases": [
+          "mourinho",
+          "jose mourinho",
+          "josé mourinho"
+        ],
+        "points": 24
+      },
+      {
+        "id": "gasperini",
+        "display": "Gian Piero Gasperini",
+        "aliases": [
+          "gasperini",
+          "gian piero gasperini"
+        ],
+        "points": 13
+      },
+      {
+        "id": "klop_or_xabi",
+        "display": "Xabi Alonso",
+        "aliases": [
+          "xabi alonso",
+          "alonso"
+        ],
+        "points": 11
+      },
+      {
+        "id": "lopetegui_or_simeone",
+        "display": "Diego Simeone",
+        "aliases": [
+          "diego simeone",
+          "simeone"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-16",
+    "pack": 3,
+    "category": "Konferans Ligi",
+    "question": "Konferans Ligi'nde İtalyan takımlarının varlığı denince akla ilk gelen 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "fiorentina",
+        "display": "Fiorentina",
+        "aliases": [
+          "fiorentina"
+        ],
+        "points": 46
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 32
+      },
+      {
+        "id": "lazio",
+        "display": "Lazio",
+        "aliases": [
+          "lazio"
+        ],
+        "points": 10
+      },
+      {
+        "id": "napoli_or_torino",
+        "display": "Juventus",
+        "aliases": [
+          "juventus",
+          "juve"
+        ],
+        "points": 7
+      },
+      {
+        "id": "bologna_or_atalanta",
+        "display": "Atalanta",
+        "aliases": [
+          "atalanta"
+        ],
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "uel-17",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde penaltı veya dramatik finaller denince akla ilk gelen 5 takımdan biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 40
+      },
+      {
+        "id": "villarreal",
+        "display": "Villarreal",
+        "aliases": [
+          "villarreal"
+        ],
+        "points": 23
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 15
+      },
+      {
+        "id": "frankfurt",
+        "display": "Eintracht Frankfurt",
+        "aliases": [
+          "frankfurt",
+          "eintracht frankfurt"
+        ],
+        "points": 12
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-18",
+    "pack": 3,
+    "category": "Avrupa Kupaları",
+    "question": "Türk takımlarının Avrupa'da eleme turlarında yaşadığı unutulmaz gecelerden akla ilk gelen 5 takımdan biri nedir? (Rakip/Kulüp)",
+    "answers": [
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 30
+      },
+      {
+        "id": "juventus",
+        "display": "Juventus",
+        "aliases": [
+          "juventus",
+          "juve"
+        ],
+        "points": 24
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 19
+      },
+      {
+        "id": "chelsea",
+        "display": "Chelsea",
+        "aliases": [
+          "chelsea"
+        ],
+        "points": 15
+      },
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "uel-19",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde İspanyol kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 44
+      },
+      {
+        "id": "atletico_madrid",
+        "display": "Atlético Madrid",
+        "aliases": [
+          "atletico madrid",
+          "atlético madrid",
+          "atletico"
+        ],
+        "points": 24
+      },
+      {
+        "id": "villarreal",
+        "display": "Villarreal",
+        "aliases": [
+          "villarreal"
+        ],
+        "points": 14
+      },
+      {
+        "id": "real_betis",
+        "display": "Real Betis",
+        "aliases": [
+          "real betis",
+          "betis"
+        ],
+        "points": 10
+      },
+      {
+        "id": "real_sociedad",
+        "display": "Real Sociedad",
+        "aliases": [
+          "real sociedad",
+          "sociedad"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "uel-20",
+    "pack": 3,
+    "category": "Konferans Ligi",
+    "question": "Konferans Ligi'nde parlayan veya kupa sevinci yaşayan yıldız/isimlerden akla ilk gelen 5 tanesi nedir?",
+    "answers": [
+      {
+        "id": "mourinho",
+        "display": "José Mourinho",
+        "aliases": [
+          "mourinho",
+          "jose mourinho",
+          "josé mourinho"
+        ],
+        "points": 32
+      },
+      {
+        "id": "el_kaabi",
+        "display": "Ayoub El Kaabi",
+        "aliases": [
+          "el kaabi",
+          "ayoub el kaabi",
+          "kaabi"
+        ],
+        "points": 26
+      },
+      {
+        "id": "bowen",
+        "display": "Jarrod Bowen",
+        "aliases": [
+          "bowen",
+          "jarrod bowen"
+        ],
+        "points": 17
+      },
+      {
+        "id": "dybala_veya_abraham",
+        "display": "Tammy Abraham",
+        "aliases": [
+          "tammy abraham",
+          "abraham"
+        ],
+        "points": 13
+      },
+      {
+        "id": "cole_palmer",
+        "display": "Cole Palmer",
+        "aliases": [
+          "cole palmer",
+          "palmer"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "uel-21",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde Alman kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "eintracht_frankfurt",
+        "display": "Eintracht Frankfurt",
+        "aliases": [
+          "frankfurt",
+          "eintracht frankfurt"
+        ],
+        "points": 34
+      },
+      {
+        "id": "bayer_leverkusen",
+        "display": "Bayer Leverkusen",
+        "aliases": [
+          "bayer leverkusen",
+          "leverkusen"
+        ],
+        "points": 30
+      },
+      {
+        "id": "rb_leipzig",
+        "display": "RB Leipzig",
+        "aliases": [
+          "rb leipzig",
+          "leipzig"
+        ],
+        "points": 14
+      },
+      {
+        "id": "wolfsburg_veya_hoffenheim",
+        "display": "VfB Stuttgart",
+        "aliases": [
+          "stuttgart",
+          "vfb stuttgart"
+        ],
+        "points": 12
+      },
+      {
+        "id": "freiburg",
+        "display": "SC Freiburg",
+        "aliases": [
+          "freiburg",
+          "sc freiburg"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-22",
+    "pack": 3,
+    "category": "Avrupa Kupaları",
+    "question": "Avrupa kupalarında 'Perşembe Gecesi' denince akla ilk gelen 5 unsur/takımdan biri nedir?",
+    "answers": [
+      {
+        "id": "avrupa_ligi",
+        "display": "Avrupa Ligi",
+        "aliases": [
+          "avrupa ligi",
+          "europa league",
+          "uefa avrupa ligi"
+        ],
+        "points": 45
+      },
+      {
+        "id": "konferans_ligi",
+        "display": "Konferans Ligi",
+        "aliases": [
+          "konferans ligi",
+          "conference league"
+        ],
+        "points": 22
+      },
+      {
+        "id": "galatasaray",
+        "display": "Galatasaray",
+        "aliases": [
+          "galatasaray",
+          "gs"
+        ],
+        "points": 13
+      },
+      {
+        "id": "fenerbahce",
+        "display": "Fenerbahçe",
+        "aliases": [
+          "fenerbahce",
+          "fenerbahçe",
+          "fb"
+        ],
+        "points": 11
+      },
+      {
+        "id": "besiktas",
+        "display": "Beşiktaş",
+        "aliases": [
+          "besiktas",
+          "beşiktaş",
+          "bjk"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "uel-23",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde Fransız kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "marseille",
+        "display": "Marsilya",
+        "aliases": [
+          "marsilya",
+          "marseille",
+          "olympique marseille"
+        ],
+        "points": 38
+      },
+      {
+        "id": "lyon",
+        "display": "Olympique Lyon",
+        "aliases": [
+          "lyon",
+          "olympique lyon"
+        ],
+        "points": 28
+      },
+      {
+        "id": "rennes",
+        "display": "Stade Rennais",
+        "aliases": [
+          "rennes",
+          "stade rennais"
+        ],
+        "points": 13
+      },
+      {
+        "id": "lille",
+        "display": "LOSC Lille",
+        "aliases": [
+          "lille",
+          "losc lille"
+        ],
+        "points": 11
+      },
+      {
+        "id": "monaco",
+        "display": "AS Monaco",
+        "aliases": [
+          "monaco",
+          "as monaco"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "uel-24",
+    "pack": 3,
+    "category": "Avrupa Ligi",
+    "question": "Avrupa Ligi'nde Hollanda ve Portekiz kulüpleri denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "porto",
+        "display": "FC Porto",
+        "aliases": [
+          "porto",
+          "fc porto"
+        ],
+        "points": 31
+      },
+      {
+        "id": "ajax",
+        "display": "Ajax",
+        "aliases": [
+          "ajax"
+        ],
+        "points": 25
+      },
+      {
+        "id": "benfica",
+        "display": "SL Benfica",
+        "aliases": [
+          "benfica",
+          "sl benfica"
+        ],
+        "points": 18
+      },
+      {
+        "id": "sporting",
+        "display": "Sporting CP",
+        "aliases": [
+          "sporting",
+          "sporting cp",
+          "sporting lizbon"
+        ],
+        "points": 14
+      },
+      {
+        "id": "feyenoord",
+        "display": "Feyenoord",
+        "aliases": [
+          "feyenoord"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "uel-25",
+    "pack": 3,
+    "category": "Avrupa Kupaları",
+    "question": "Avrupa'da Türk kulüplerinin en çok öne çıkan Avrupa golcülerinden akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "hakan_sukur",
+        "display": "Hakan Şükür",
+        "aliases": [
+          "hakan sukur",
+          "hakan şükür"
+        ],
+        "points": 30
+      },
+      {
+        "id": "burak_yilmaz",
+        "display": "Burak Yılmaz",
+        "aliases": [
+          "burak yilmaz",
+          "burak yılmaz"
+        ],
+        "points": 24
+      },
+      {
+        "id": "hagi",
+        "display": "Gheorghe Hagi",
+        "aliases": [
+          "hagi",
+          "gheorghe hagi"
+        ],
+        "points": 18
+      },
+      {
+        "id": "sow",
+        "display": "Moussa Sow",
+        "aliases": [
+          "sow",
+          "moussa sow"
+        ],
+        "points": 15
+      },
+      {
+        "id": "quaresma",
+        "display": "Ricardo Quaresma",
+        "aliases": [
+          "quaresma",
+          "ricardo quaresma"
+        ],
+        "points": 13
+      }
+    ]
+  },
+  {
+    "id": "top5-01",
+    "pack": 4,
+    "category": "Premier League",
+    "question": "Premier League denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo",
+          "cr7"
+        ],
+        "points": 31
+      },
+      {
+        "id": "henry",
+        "display": "Thierry Henry",
+        "aliases": [
+          "henry",
+          "thierry henry"
+        ],
+        "points": 27
+      },
+      {
+        "id": "de_bruyne",
+        "display": "Kevin De Bruyne",
+        "aliases": [
+          "de bruyne",
+          "kevin de bruyne",
+          "kdb"
+        ],
+        "points": 16
+      },
+      {
+        "id": "rooney",
+        "display": "Wayne Rooney",
+        "aliases": [
+          "rooney",
+          "wayne rooney"
+        ],
+        "points": 14
+      },
+      {
+        "id": "salah",
+        "display": "Mohamed Salah",
+        "aliases": [
+          "salah",
+          "mohamed salah"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "top5-02",
+    "pack": 4,
+    "category": "La Liga",
+    "question": "La Liga ve El Clásico denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi",
+          "leo messi"
+        ],
+        "points": 41
+      },
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo",
+          "cr7"
+        ],
+        "points": 36
+      },
+      {
+        "id": "zidane",
+        "display": "Zinedine Zidane",
+        "aliases": [
+          "zidane",
+          "zinedine zidane"
+        ],
+        "points": 9
+      },
+      {
+        "id": "ronaldinho",
+        "display": "Ronaldinho",
+        "aliases": [
+          "ronaldinho"
+        ],
+        "points": 8
+      },
+      {
+        "id": "benzema",
+        "display": "Karim Benzema",
+        "aliases": [
+          "benzema",
+          "karim benzema"
+        ],
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "top5-03",
+    "pack": 4,
+    "category": "Serie A",
+    "question": "Serie A tarihinde akla ilk gelen 5 ikonik futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "maldini",
+        "display": "Paolo Maldini",
+        "aliases": [
+          "maldini",
+          "paolo maldini"
+        ],
+        "points": 28
+      },
+      {
+        "id": "del_piero",
+        "display": "Alessandro Del Piero",
+        "aliases": [
+          "del piero",
+          "alessandro del piero",
+          "pinturicchio"
+        ],
+        "points": 22
+      },
+      {
+        "id": "totti",
+        "display": "Francesco Totti",
+        "aliases": [
+          "totti",
+          "francesco totti",
+          "il capitano"
+        ],
+        "points": 21
+      },
+      {
+        "id": "buffon",
+        "display": "Gianluigi Buffon",
+        "aliases": [
+          "buffon",
+          "gianluigi buffon"
+        ],
+        "points": 17
+      },
+      {
+        "id": "kaka",
+        "display": "Kaká",
+        "aliases": [
+          "kaka",
+          "kaká",
+          "ricardo kaka"
+        ],
+        "points": 12
+      }
+    ]
+  },
+  {
+    "id": "top5-04",
+    "pack": 4,
+    "category": "Bundesliga",
+    "question": "Bundesliga denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "lewandowski",
+        "display": "Robert Lewandowski",
+        "aliases": [
+          "lewandowski",
+          "robert lewandowski",
+          "lewa"
+        ],
+        "points": 34
+      },
+      {
+        "id": "thomas_muller",
+        "display": "Thomas Müller",
+        "aliases": [
+          "muller",
+          "müller",
+          "thomas muller",
+          "thomas müller"
+        ],
+        "points": 24
+      },
+      {
+        "id": "robben",
+        "display": "Arjen Robben",
+        "aliases": [
+          "robben",
+          "arjen robben"
+        ],
+        "points": 17
+      },
+      {
+        "id": "haaland",
+        "display": "Erling Haaland",
+        "aliases": [
+          "haaland",
+          "erling haaland"
+        ],
+        "points": 14
+      },
+      {
+        "id": "ribery",
+        "display": "Franck Ribéry",
+        "aliases": [
+          "ribery",
+          "ribéry",
+          "franck ribery",
+          "franck ribéry"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-05",
+    "pack": 4,
+    "category": "Ligue 1",
+    "question": "Ligue 1 tarihinde akla ilk gelen 5 yıldız/efsane futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "mbappe",
+        "display": "Kylian Mbappé",
+        "aliases": [
+          "mbappe",
+          "mbappé",
+          "kylian mbappe",
+          "kylian mbappé"
+        ],
+        "points": 36
+      },
+      {
+        "id": "neymar",
+        "display": "Neymar Jr.",
+        "aliases": [
+          "neymar",
+          "neymar jr"
+        ],
+        "points": 23
+      },
+      {
+        "id": "ibrahimovic",
+        "display": "Zlatan Ibrahimović",
+        "aliases": [
+          "ibrahimovic",
+          "ibrahimović",
+          "zlatan"
+        ],
+        "points": 18
+      },
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 12
+      },
+      {
+        "id": "benzema_veya_henry",
+        "display": "Thierry Henry",
+        "aliases": [
+          "henry",
+          "thierry henry"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-06",
+    "pack": 4,
+    "category": "Premier League",
+    "question": "Premier League'de şampiyonluk veya efsanevi kadrolarla akla ilk gelen 5 kulüp hangisidir?",
+    "answers": [
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 34
+      },
+      {
+        "id": "manchester_city",
+        "display": "Manchester City",
+        "aliases": [
+          "manchester city",
+          "man city"
+        ],
+        "points": 25
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 22
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 11
+      },
+      {
+        "id": "chelsea",
+        "display": "Chelsea",
+        "aliases": [
+          "chelsea"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "top5-07",
+    "pack": 4,
+    "category": "La Liga",
+    "question": "La Liga tarihinde kulüpler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 45
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 41
+      },
+      {
+        "id": "atletico_madrid",
+        "display": "Atlético Madrid",
+        "aliases": [
+          "atletico madrid",
+          "atlético madrid",
+          "atletico"
+        ],
+        "points": 9
+      },
+      {
+        "id": "sevilla",
+        "display": "Sevilla",
+        "aliases": [
+          "sevilla"
+        ],
+        "points": 3
+      },
+      {
+        "id": "valencia",
+        "display": "Valencia",
+        "aliases": [
+          "valencia"
+        ],
+        "points": 2
+      }
+    ]
+  },
+  {
+    "id": "top5-08",
+    "pack": 4,
+    "category": "Serie A",
+    "question": "Serie A'da kulüpler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "juventus",
+        "display": "Juventus",
+        "aliases": [
+          "juventus",
+          "juve"
+        ],
+        "points": 33
+      },
+      {
+        "id": "milan",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 27
+      },
+      {
+        "id": "inter",
+        "display": "Inter",
+        "aliases": [
+          "inter",
+          "inter milan"
+        ],
+        "points": 23
+      },
+      {
+        "id": "napoli",
+        "display": "Napoli",
+        "aliases": [
+          "napoli"
+        ],
+        "points": 10
+      },
+      {
+        "id": "roma",
+        "display": "AS Roma",
+        "aliases": [
+          "roma",
+          "as roma"
+        ],
+        "points": 7
+      }
+    ]
+  },
+  {
+    "id": "top5-09",
+    "pack": 4,
+    "category": "Bundesliga",
+    "question": "Bundesliga'da kulüpler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "bayern_munich",
+        "display": "Bayern Münih",
+        "aliases": [
+          "bayern munih",
+          "bayern münih",
+          "bayern",
+          "bayern munich"
+        ],
+        "points": 58
+      },
+      {
+        "id": "borussia_dortmund",
+        "display": "Borussia Dortmund",
+        "aliases": [
+          "borussia dortmund",
+          "dortmund",
+          "bvb"
+        ],
+        "points": 26
+      },
+      {
+        "id": "bayer_leverkusen",
+        "display": "Bayer Leverkusen",
+        "aliases": [
+          "bayer leverkusen",
+          "leverkusen"
+        ],
+        "points": 8
+      },
+      {
+        "id": "rb_leipzig",
+        "display": "RB Leipzig",
+        "aliases": [
+          "rb leipzig",
+          "leipzig"
+        ],
+        "points": 4
+      },
+      {
+        "id": "schalke",
+        "display": "Schalke 04",
+        "aliases": [
+          "schalke",
+          "schalke 04"
+        ],
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": "top5-10",
+    "pack": 4,
+    "category": "Ligue 1",
+    "question": "Ligue 1'de kulüpler denince akla ilk gelen 5 takım hangisidir?",
+    "answers": [
+      {
+        "id": "psg",
+        "display": "Paris Saint-Germain",
+        "aliases": [
+          "psg",
+          "paris saint-germain",
+          "paris saint germain"
+        ],
+        "points": 54
+      },
+      {
+        "id": "marseille",
+        "display": "Marsilya",
+        "aliases": [
+          "marsilya",
+          "marseille",
+          "olympique marseille"
+        ],
+        "points": 17
+      },
+      {
+        "id": "lyon",
+        "display": "Olympique Lyon",
+        "aliases": [
+          "lyon",
+          "olympique lyon"
+        ],
+        "points": 13
+      },
+      {
+        "id": "monaco",
+        "display": "AS Monaco",
+        "aliases": [
+          "monaco",
+          "as monaco"
+        ],
+        "points": 10
+      },
+      {
+        "id": "lille",
+        "display": "LOSC Lille",
+        "aliases": [
+          "lille",
+          "losc lille"
+        ],
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "top5-11",
+    "pack": 4,
+    "category": "Premier League",
+    "question": "Premier League'de gol krallığı ve bitiricilik denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "haaland",
+        "display": "Erling Haaland",
+        "aliases": [
+          "haaland",
+          "erling haaland"
+        ],
+        "points": 32
+      },
+      {
+        "id": "salah",
+        "display": "Mohamed Salah",
+        "aliases": [
+          "salah",
+          "mohamed salah"
+        ],
+        "points": 24
+      },
+      {
+        "id": "harry_kane",
+        "display": "Harry Kane",
+        "aliases": [
+          "harry kane",
+          "kane"
+        ],
+        "points": 18
+      },
+      {
+        "id": "henry",
+        "display": "Thierry Henry",
+        "aliases": [
+          "henry",
+          "thierry henry"
+        ],
+        "points": 15
+      },
+      {
+        "id": "aguero",
+        "display": "Sergio Agüero",
+        "aliases": [
+          "aguero",
+          "agüero",
+          "sergio aguero"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-12",
+    "pack": 4,
+    "category": "La Liga",
+    "question": "La Liga'da orta saha ve oyun aklı denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "iniesta",
+        "display": "Andrés Iniesta",
+        "aliases": [
+          "iniesta",
+          "andres iniesta",
+          "andrés iniesta"
+        ],
+        "points": 31
+      },
+      {
+        "id": "xavi",
+        "display": "Xavi Hernández",
+        "aliases": [
+          "xavi",
+          "xavi hernandez"
+        ],
+        "points": 26
+      },
+      {
+        "id": "modric",
+        "display": "Luka Modrić",
+        "aliases": [
+          "modric",
+          "modrić",
+          "luka modric"
+        ],
+        "points": 22
+      },
+      {
+        "id": "kroos",
+        "display": "Toni Kroos",
+        "aliases": [
+          "kroos",
+          "toni kroos"
+        ],
+        "points": 13
+      },
+      {
+        "id": "bellingham",
+        "display": "Jude Bellingham",
+        "aliases": [
+          "bellingham",
+          "jude bellingham"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "top5-13",
+    "pack": 4,
+    "category": "Serie A",
+    "question": "Serie A'da unutulmaz yabancı yıldızlar denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "ibrahimovic",
+        "display": "Zlatan Ibrahimović",
+        "aliases": [
+          "ibrahimovic",
+          "ibrahimović",
+          "zlatan"
+        ],
+        "points": 30
+      },
+      {
+        "id": "kaka",
+        "display": "Kaká",
+        "aliases": [
+          "kaka",
+          "kaká",
+          "ricardo kaka"
+        ],
+        "points": 25
+      },
+      {
+        "id": "ronaldo_r9",
+        "display": "Ronaldo Nazário",
+        "aliases": [
+          "ronaldo nazario",
+          "ronaldo nazário",
+          "r9",
+          "fenomeno"
+        ],
+        "points": 21
+      },
+      {
+        "id": "cristiano_ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo",
+          "cr7"
+        ],
+        "points": 14
+      },
+      {
+        "id": "osimhen",
+        "display": "Victor Osimhen",
+        "aliases": [
+          "osimhen",
+          "victor osimhen"
+        ],
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": "top5-14",
+    "pack": 4,
+    "category": "5 Büyük Lig",
+    "question": "5 Büyük Lig'de teknik direktör denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "guardiola",
+        "display": "Pep Guardiola",
+        "aliases": [
+          "guardiola",
+          "pep guardiola",
+          "pep"
+        ],
+        "points": 34
+      },
+      {
+        "id": "klopp",
+        "display": "Jürgen Klopp",
+        "aliases": [
+          "klopp",
+          "jurgen klopp",
+          "jürgen klopp"
+        ],
+        "points": 23
+      },
+      {
+        "id": "ancelotti",
+        "display": "Carlo Ancelotti",
+        "aliases": [
+          "ancelotti",
+          "carlo ancelotti"
+        ],
+        "points": 18
+      },
+      {
+        "id": "mourinho",
+        "display": "José Mourinho",
+        "aliases": [
+          "mourinho",
+          "jose mourinho",
+          "josé mourinho"
+        ],
+        "points": 14
+      },
+      {
+        "id": "alex_ferguson",
+        "display": "Sir Alex Ferguson",
+        "aliases": [
+          "alex ferguson",
+          "ferguson"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-15",
+    "pack": 4,
+    "category": "Premier League",
+    "question": "Premier League'de kanat ve çalım denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo"
+        ],
+        "points": 33
+      },
+      {
+        "id": "salah",
+        "display": "Mohamed Salah",
+        "aliases": [
+          "salah",
+          "mohamed salah"
+        ],
+        "points": 24
+      },
+      {
+        "id": "eden_hazard",
+        "display": "Eden Hazard",
+        "aliases": [
+          "hazard",
+          "eden hazard"
+        ],
+        "points": 19
+      },
+      {
+        "id": "saka",
+        "display": "Bukayo Saka",
+        "aliases": [
+          "saka",
+          "bukayo saka"
+        ],
+        "points": 13
+      },
+      {
+        "id": "mane",
+        "display": "Sadio Mané",
+        "aliases": [
+          "mane",
+          "mané",
+          "sadio mane"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-16",
+    "pack": 4,
+    "category": "La Liga",
+    "question": "La Liga'da son yıllarda parlayan genç/yeni nesil yıldızlardan akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "lamine_yamal",
+        "display": "Lamine Yamal",
+        "aliases": [
+          "lamine yamal",
+          "yamal"
+        ],
+        "points": 38
+      },
+      {
+        "id": "bellingham",
+        "display": "Jude Bellingham",
+        "aliases": [
+          "bellingham",
+          "jude bellingham"
+        ],
+        "points": 26
+      },
+      {
+        "id": "vinicius_jr",
+        "display": "Vinícius Júnior",
+        "aliases": [
+          "vinicius",
+          "vinícius",
+          "vinicius jr",
+          "vini jr"
+        ],
+        "points": 21
+      },
+      {
+        "id": "mbappe",
+        "display": "Kylian Mbappé",
+        "aliases": [
+          "mbappe",
+          "mbappé",
+          "kylian mbappe"
+        ],
+        "points": 9
+      },
+      {
+        "id": "pedri_veya_gavi",
+        "display": "Pedri",
+        "aliases": [
+          "pedri"
+        ],
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": "top5-17",
+    "pack": 4,
+    "category": "5 Büyük Lig",
+    "question": "5 Büyük Lig'de 'Derbi / Rekabet' denince akla ilk gelen 5 eşleşme veya takım/isimden biri nedir? (Takım)",
+    "answers": [
+      {
+        "id": "real_madrid",
+        "display": "Real Madrid",
+        "aliases": [
+          "real madrid",
+          "real"
+        ],
+        "points": 30
+      },
+      {
+        "id": "barcelona",
+        "display": "Barcelona",
+        "aliases": [
+          "barcelona",
+          "barca",
+          "barça"
+        ],
+        "points": 29
+      },
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 16
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 14
+      },
+      {
+        "id": "milan_veya_inter",
+        "display": "AC Milan",
+        "aliases": [
+          "milan",
+          "ac milan"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-18",
+    "pack": 4,
+    "category": "Bundesliga",
+    "question": "Bundesliga tarihinde kaleci denince akla ilk gelen 5 isim kimdir?",
+    "answers": [
+      {
+        "id": "neuer",
+        "display": "Manuel Neuer",
+        "aliases": [
+          "neuer",
+          "manuel neuer"
+        ],
+        "points": 54
+      },
+      {
+        "id": "oliver_kahn",
+        "display": "Oliver Kahn",
+        "aliases": [
+          "oliver kahn",
+          "kahn"
+        ],
+        "points": 29
+      },
+      {
+        "id": "lehmann_veya_ter_stegen",
+        "display": "Marc-André ter Stegen",
+        "aliases": [
+          "ter stegen",
+          "marc-andre ter stegen"
+        ],
+        "points": 7
+      },
+      {
+        "id": "kobel",
+        "display": "Gregor Kobel",
+        "aliases": [
+          "kobel",
+          "gregor kobel"
+        ],
+        "points": 5
+      },
+      {
+        "id": "weidenfeller",
+        "display": "Roman Weidenfeller",
+        "aliases": [
+          "weidenfeller",
+          "roman weidenfeller"
+        ],
+        "points": 5
+      }
+    ]
+  },
+  {
+    "id": "top5-19",
+    "pack": 4,
+    "category": "Serie A",
+    "question": "Serie A'da 'Savunma ve Taktiğin Başkenti' denince akla ilk gelen 5 efsane savunmacı/isimden biri nedir?",
+    "answers": [
+      {
+        "id": "maldini",
+        "display": "Paolo Maldini",
+        "aliases": [
+          "maldini",
+          "paolo maldini"
+        ],
+        "points": 40
+      },
+      {
+        "id": "cannavaro",
+        "display": "Fabio Cannavaro",
+        "aliases": [
+          "cannavaro",
+          "fabio cannavaro"
+        ],
+        "points": 21
+      },
+      {
+        "id": "chiellini",
+        "display": "Giorgio Chiellini",
+        "aliases": [
+          "chiellini",
+          "giorgio chiellini"
+        ],
+        "points": 16
+      },
+      {
+        "id": "nesta",
+        "display": "Alessandro Nesta",
+        "aliases": [
+          "nesta",
+          "alessandro nesta"
+        ],
+        "points": 14
+      },
+      {
+        "id": "bonucci",
+        "display": "Leonardo Bonucci",
+        "aliases": [
+          "bonucci",
+          "leonardo bonucci"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "top5-20",
+    "pack": 4,
+    "category": "Premier League",
+    "question": "Premier League'de 'Hafta Sonu Klasikleri / Atmosfer' denince akla ilk gelen 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "liverpool",
+        "display": "Liverpool",
+        "aliases": [
+          "liverpool"
+        ],
+        "points": 32
+      },
+      {
+        "id": "manchester_united",
+        "display": "Manchester United",
+        "aliases": [
+          "manchester united",
+          "man utd"
+        ],
+        "points": 25
+      },
+      {
+        "id": "arsenal",
+        "display": "Arsenal",
+        "aliases": [
+          "arsenal"
+        ],
+        "points": 17
+      },
+      {
+        "id": "manchester_city",
+        "display": "Manchester City",
+        "aliases": [
+          "manchester city",
+          "man city"
+        ],
+        "points": 15
+      },
+      {
+        "id": "newcastle",
+        "display": "Newcastle United",
+        "aliases": [
+          "newcastle",
+          "newcastle united"
+        ],
+        "points": 11
+      }
+    ]
+  },
+  {
+    "id": "top5-21",
+    "pack": 4,
+    "category": "5 Büyük Lig",
+    "question": "5 Büyük Lig'de 'Gol Makinesi / Sezon Rekorları' denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 34
+      },
+      {
+        "id": "ronaldo",
+        "display": "Cristiano Ronaldo",
+        "aliases": [
+          "ronaldo",
+          "cristiano ronaldo"
+        ],
+        "points": 31
+      },
+      {
+        "id": "lewandowski",
+        "display": "Robert Lewandowski",
+        "aliases": [
+          "lewandowski",
+          "robert lewandowski"
+        ],
+        "points": 15
+      },
+      {
+        "id": "haaland",
+        "display": "Erling Haaland",
+        "aliases": [
+          "haaland",
+          "erling haaland"
+        ],
+        "points": 12
+      },
+      {
+        "id": "suarez",
+        "display": "Luis Suárez",
+        "aliases": [
+          "suarez",
+          "suárez",
+          "luis suarez"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "top5-22",
+    "pack": 4,
+    "category": "La Liga",
+    "question": "La Liga'da 'Sihirbaz / Yaratıcı Hücumcu' denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "messi",
+        "display": "Lionel Messi",
+        "aliases": [
+          "messi",
+          "lionel messi"
+        ],
+        "points": 40
+      },
+      {
+        "id": "ronaldinho",
+        "display": "Ronaldinho",
+        "aliases": [
+          "ronaldinho"
+        ],
+        "points": 26
+      },
+      {
+        "id": "iniesta",
+        "display": "Andrés Iniesta",
+        "aliases": [
+          "iniesta",
+          "andres iniesta"
+        ],
+        "points": 16
+      },
+      {
+        "id": "isco_veya_modric",
+        "display": "Luka Modrić",
+        "aliases": [
+          "modric",
+          "modrić",
+          "luka modric"
+        ],
+        "points": 10
+      },
+      {
+        "id": "neymar",
+        "display": "Neymar Jr.",
+        "aliases": [
+          "neymar",
+          "neymar jr"
+        ],
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": "top5-23",
+    "pack": 4,
+    "category": "Bundesliga",
+    "question": "Bundesliga'da unutulmaz Alman yıldızlar denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "thomas_muller",
+        "display": "Thomas Müller",
+        "aliases": [
+          "muller",
+          "müller",
+          "thomas muller",
+          "thomas müller"
+        ],
+        "points": 32
+      },
+      {
+        "id": "neuer",
+        "display": "Manuel Neuer",
+        "aliases": [
+          "neuer",
+          "manuel neuer"
+        ],
+        "points": 24
+      },
+      {
+        "id": "kimmich",
+        "display": "Joshua Kimmich",
+        "aliases": [
+          "kimmich",
+          "joshua kimmich"
+        ],
+        "points": 16
+      },
+      {
+        "id": "marco_reus",
+        "display": "Marco Reus",
+        "aliases": [
+          "reus",
+          "marco reus"
+        ],
+        "points": 15
+      },
+      {
+        "id": "ballack_veya_lahm",
+        "display": "Philipp Lahm",
+        "aliases": [
+          "lahm",
+          "philipp lahm"
+        ],
+        "points": 13
+      }
+    ]
+  },
+  {
+    "id": "top5-24",
+    "pack": 4,
+    "category": "Ligue 1",
+    "question": "Ligue 1'de Fransız / genç yıldız fabrikası denince akla ilk gelen 5 kulüpten biri nedir? (Kulüp)",
+    "answers": [
+      {
+        "id": "monaco",
+        "display": "AS Monaco",
+        "aliases": [
+          "monaco",
+          "as monaco"
+        ],
+        "points": 35
+      },
+      {
+        "id": "lyon",
+        "display": "Olympique Lyon",
+        "aliases": [
+          "lyon",
+          "olympique lyon"
+        ],
+        "points": 27
+      },
+      {
+        "id": "psg",
+        "display": "Paris Saint-Germain",
+        "aliases": [
+          "psg",
+          "paris saint-germain"
+        ],
+        "points": 18
+      },
+      {
+        "id": "lille",
+        "display": "LOSC Lille",
+        "aliases": [
+          "lille",
+          "losc lille"
+        ],
+        "points": 11
+      },
+      {
+        "id": "rennes",
+        "display": "Stade Rennais",
+        "aliases": [
+          "rennes",
+          "stade rennais"
+        ],
+        "points": 9
+      }
+    ]
+  },
+  {
+    "id": "top5-25",
+    "pack": 4,
+    "category": "5 Büyük Lig",
+    "question": "5 Büyük Lig'de 'Kaptan / Kulüple Özdeşleşmiş İsim' denince akla ilk gelen 5 futbolcu kimdir?",
+    "answers": [
+      {
+        "id": "maldini",
+        "display": "Paolo Maldini",
+        "aliases": [
+          "maldini",
+          "paolo maldini"
+        ],
+        "points": 31
+      },
+      {
+        "id": "totti",
+        "display": "Francesco Totti",
+        "aliases": [
+          "totti",
+          "francesco totti"
+        ],
+        "points": 27
+      },
+      {
+        "id": "gerrard",
+        "display": "Steven Gerrard",
+        "aliases": [
+          "gerrard",
+          "steven gerrard"
+        ],
+        "points": 20
+      },
+      {
+        "id": "puyol",
+        "display": "Carles Puyol",
+        "aliases": [
+          "puyol",
+          "carles puyol"
+        ],
+        "points": 13
+      },
+      {
+        "id": "thomas_muller",
+        "display": "Thomas Müller",
+        "aliases": [
+          "muller",
+          "müller",
+          "thomas muller",
+          "thomas müller"
+        ],
+        "points": 9
+      }
+    ]
+  }
+]
